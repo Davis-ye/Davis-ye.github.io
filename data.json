@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-11-29T21:27:25.759Z",
+  "updatedAt": "2026-11-30T02:51:16.180Z",
   "hero": {
     "id": "story-0",
-    "league": "Football",
-    "dot": "#AFC4AC",
+    "league": "Premier League",
+    "dot": "#9CC0F0",
     "source": "BBC Sport",
-    "time": "Nov 29",
-    "headline": "Watch highlights as Hearts beat Celtic in Scottish Premiership",
-    "excerpt": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in…",
-    "link": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo?at_medium=RSS&amp;at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb8d/live/b2cb4400-ec3a-11f1-a094-5fdc692f3e33.jpg"
+    "time": "Nov 30",
+    "headline": "Did 'brilliant' Maddison mean to score direct from corner?",
+    "excerpt": "Match of the Day's Shay Given analyses James Maddison's performance for Tottenham in their 2-0…",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c9zr51lmpj88o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4150/live/472abd20-ec53-11f1-99b6-a35a62fa4264.jpg"
   },
   "topStories": [
     {
@@ -17,14 +17,157 @@
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
+      "time": "Nov 30",
+      "headline": "Did Gabriel foul Donnarumma on Arsenal equaliser?",
+      "excerpt": "Match of the Day's Shay Given believes that Arsenal's second goal should not have stood,…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cqvg2mx322z5o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dcf/live/b2b54d30-ec49-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "id": "story-2",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Nov 30",
+      "headline": "'Clear as day!' - pundits baffled by Gyokeres handball call",
+      "excerpt": "Match of the Day's Gabby Logan, Conor Coady and Shay Given question the decision not…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/ck4gnjw29lw8o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a67e/live/be7ed6a0-ec48-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "story-3",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Nov 29",
+      "headline": "Has Scotland got another three-team title race on its hands?",
+      "excerpt": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77cc/live/96c76120-ec4a-11f1-a094-5fdc692f3e33.png"
+    },
+    {
+      "id": "story-4",
+      "league": "La Liga",
+      "dot": "#E3B4F5",
+      "source": "The Guardian",
+      "time": "Nov 29",
+      "headline": "European football: Barcelona thrash Deportivo, Dortmund slip to Leverkusen loss",
+      "excerpt": "<ul><li><p>Deportivo 1-5 Barcelona, Dortmund 1-2 Leverkusen</p></li><li><p>Como outclass Juventus, Napoli held at Sassuolo</p></li></ul><p>Raphinha hit a ⁠second-half…",
+      "link": "https://www.theguardian.com/football/2026/nov/29/european-football-barcelona-deportivo-juventus-como-napoli-dortmund",
+      "image": "https://i.guim.co.uk/img/media/03841a046e0ada6a0d87af8b845ae3209140f44f/446_116_3492_2793/master/3492.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=34480406d4f7bf78a9336b3d069c8a8b"
+    },
+    {
+      "id": "story-5",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Nov 29",
+      "headline": "Erling Haaland gives cryptic message after his dad&#8217;s X-rated reaction to VAR controversy",
+      "excerpt": "",
+      "link": "https://talksport.com/football/4737964/erling-haaland-man-city-arsenal-penalty-var/",
+      "image": null
+    },
+    {
+      "id": "story-6",
+      "league": "La Liga",
+      "dot": "#E3B4F5",
+      "source": "101 Great Goals",
+      "time": "Nov 29",
+      "headline": "European round-up: Como thrash Juventus as Leverkusen end Dortmund&#8217;s unbeaten run",
+      "excerpt": "Catch up on Sunday's European football action, including a big win for Como, drama in…",
+      "link": "https://www.101greatgoals.com/football/european-round-como-juventus-leverkusen-dortmund/",
+      "image": null
+    },
+    {
+      "id": "story-7",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "talkSPORT",
+      "time": "Nov 29",
+      "headline": "Ex-Tottenham loanee Randal Kolo Muani sent off for brutal slap of opponent&#8217;s face",
+      "excerpt": "",
+      "link": "https://talksport.com/football/4737785/tottenham-randal-kolo-muani-juventus-red-card-slap/",
+      "image": null
+    },
+    {
+      "id": "story-8",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Nov 29",
+      "headline": "Gyökeres hands us the perfect finale to a Premier League age of rage classic | Barney Ronay",
+      "excerpt": "<p>Humdinger between Arsenal and Manchester City was the ideal game for now, with everything happening…",
+      "link": "https://www.theguardian.com/football/2026/nov/29/arsenal-manchester-city-viktor-gyokeres-handball-penalty-premier-league",
+      "image": "https://i.guim.co.uk/img/media/e68732064693785d8c835c8d30061e62baf96a9c/153_0_1128_902/master/1128.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b35ab2db7dc4903e1c2fe49a4b1bc6a7"
+    },
+    {
+      "id": "story-9",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Nov 29",
+      "headline": "109-year-old Sirius win Swedish title for first time on dramatic final day",
+      "excerpt": "Swedish club Sirius win the country's top flight league, Allsvenskan, for the first time in…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9p835mr6vrgo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2eef/live/b455e730-ec30-11f1-8af5-9744093ca9e9.jpg"
+    },
+    {
+      "id": "story-10",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Nov 29",
+      "headline": "Who has made Troy's Premier League team of the week?",
+      "excerpt": "After every round of Premier League matches this season, Troy Deeney gives us his team…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm3egp9x124lo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddc7/live/5308b390-ec3f-11f1-99b6-a35a62fa4264.png"
+    },
+    {
+      "id": "story-11",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Nov 29",
+      "headline": "NFL round-up: 49ers beat Seahawks in thrilling comeback",
+      "excerpt": "",
+      "link": "https://www.skysports.com/nfl/live-blog/12040/13618010/nfl-2026-results-and-highlights-new-york-giants-jacksonville-jaguars-and-cincinnati-bengals-win-as-kirk-cousins-beats-former-team",
+      "image": null
+    },
+    {
+      "id": "story-12",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Nov 29",
+      "headline": "Watch highlights as Hearts beat Celtic in Scottish Premiership",
+      "excerpt": "Watch highlights as Heart of Midlothian defeat Celtic 3-1 to move into third place in…",
+      "link": "https://www.bbc.co.uk/sport/videos/cmrlg2n5egpxo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dff/live/1856ea00-ec3f-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "id": "story-13",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Nov 29",
+      "headline": "Elliot Anderson says Arsenal ‘protected’ by officials after City denied late penalty",
+      "excerpt": "<ul><li><p>Midfielder fumes after ‘blatant’ handball</p></li><li><p>Manchester City demand ‘full explanation’</p></li></ul><p>Manchester City have demanded a “full explanation”…",
+      "link": "https://www.theguardian.com/football/2026/nov/29/elliot-anderson-says-arsenal-protected-by-officials-after-manchester-city-denied-late-penalty",
+      "image": "https://i.guim.co.uk/img/media/1c3b2c6a7b44663cce564110bcf356e8214bb8d8/255_0_2546_2037/master/2546.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5a7e2db016bee8750f5df6f5bf9c20d2"
+    },
+    {
+      "id": "story-14",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
       "time": "Nov 29",
       "headline": "Richarlison on Man Utd's radar for January - Monday's gossip",
       "excerpt": "Manchester United target Richarlison in January, Chelsea do not want Alejandro Garnacho to return from…",
       "link": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/530b/live/cda33060-ec32-11f1-8af5-9744093ca9e9.png"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/327f/live/fbb07170-ec41-11f1-99b6-a35a62fa4264.png"
     },
     {
-      "id": "story-2",
+      "id": "story-15",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -35,7 +178,7 @@
       "image": null
     },
     {
-      "id": "story-3",
+      "id": "story-16",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -46,7 +189,7 @@
       "image": null
     },
     {
-      "id": "story-4",
+      "id": "story-17",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -57,7 +200,7 @@
       "image": null
     },
     {
-      "id": "story-5",
+      "id": "story-18",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -68,7 +211,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg"
     },
     {
-      "id": "story-6",
+      "id": "story-19",
       "league": "La Liga",
       "dot": "#E3B4F5",
       "source": "101 Great Goals",
@@ -79,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-20",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -87,10 +230,10 @@
       "headline": "Arsenal not at their best - but do they have realistic title rivals?",
       "excerpt": "BBC Sport looks at if there is still a title race following Arsenal's draw with…",
       "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb1d/live/6d361a00-ec35-11f1-99b6-a35a62fa4264.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f00/live/da0591e0-ec46-11f1-b4d5-fd2141098ff6.jpg"
     },
     {
-      "id": "story-8",
+      "id": "story-21",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -101,7 +244,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1362/live/141a4830-ec33-11f1-8af5-9744093ca9e9.jpg"
     },
     {
-      "id": "story-9",
+      "id": "story-22",
       "league": "La Liga",
       "dot": "#E3B4F5",
       "source": "BBC Sport",
@@ -112,7 +255,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4dc/live/8eeb80e0-ec30-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "id": "story-10",
+      "id": "story-23",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -121,152 +264,39 @@
       "excerpt": "",
       "link": "https://talksport.com/football/4737639/hearts-fan-arrested-racism-celtic/",
       "image": null
-    },
-    {
-      "id": "story-11",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Nov 29",
-      "headline": "Impressive Bournemouth emerging as Champions League contenders",
-      "excerpt": "After beating Fulham to earn a sixth straight win in the Premier League, will Bournemouth…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq5y1p52em4po?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aead/live/10bcbac0-ec32-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "id": "story-12",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Nov 29",
-      "headline": "Everton hold Liverpool in entertaining Merseyside derby",
-      "excerpt": "Everton fight back after Dominik Szoboszlai gives Liverpool an early lead, putting on an impressive…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c52e8n9r7vrko?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98e0/live/b84ef8b0-ec2e-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "id": "story-13",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Nov 29",
-      "headline": "Arsenal and Man City play out controversy-filled draw",
-      "excerpt": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b9/live/0fd39010-ec2e-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "id": "story-14",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Nov 29",
-      "headline": "Maddison stars in Spurs victory over 10-man Sunderland",
-      "excerpt": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b18/live/12373020-ec0e-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "id": "story-15",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Nov 29",
-      "headline": "Bournemouth continue incredible run with win at Fulham",
-      "excerpt": "Bournemouth extend their Premier League win streak to six games following tight affair against Fulham,…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c6808dzdny75o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f437/live/57765240-ec10-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "id": "story-16",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Nov 29",
-      "headline": "Hull hold off late Palace push for back-to-back wins",
-      "excerpt": "Hull City survive a late scare from Crystal Palace to earn back-to-back league wins and…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cm9q8yzyx54po?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11b9/live/7ec3ecf0-ec0f-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "id": "story-17",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Nov 29",
-      "headline": "Newcastle earn needed win against high-flying Brighton",
-      "excerpt": "Newcastle earn their first victory in four games in a resolute performance against Brighton, inflicting…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c6kg7jljrl4eo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fa2/live/6ff21770-ec0e-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "id": "story-18",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Nov 29",
-      "headline": "Enzo Maresca did not miss Rayan Cherki but Man City teammate is proving to be major problem",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4737704/enzo-maresca-rayan-cherki-man-city-gianluigi-donnarumma-problem/",
-      "image": null
-    },
-    {
-      "id": "story-19",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Nov 29",
-      "headline": "'We made life very difficult for ourselves' - Arteta",
-      "excerpt": "Arsenal manager Mikel Arteta is left to rue mistakes his side made in their draw…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cmd71yq0e71qo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383c/live/f80b67a0-ec28-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "id": "story-20",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Nov 29",
-      "headline": "Celtic 'not good enough' as O'Neill left fuming by penalty call in Hearts defeat",
-      "excerpt": "\"Bottom line is they weren't good enough.\"",
-      "link": "https://www.skysports.com/football/news/12040/13618137/martin-oneill-fuming-by-penalty-decision-in-celtics-3-1-loss-vs-hearts-but-neil-lennon-insists-hoops-not-good-enough",
-      "image": null
-    },
-    {
-      "id": "story-21",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "101 Great Goals",
-      "time": "Nov 29",
-      "headline": "Elliot Anderson claims Arsenal were &#8216;really protected&#8217; as Man City star fumes over &#8216;blatant&#8217; handball",
-      "excerpt": "Elliot Anderson claims Arsenal were \"really protected\" by refereeing decisions and hits out at a…",
-      "link": "https://www.101greatgoals.com/football/premier-league/elliot-anderson-claims-arsenal-were-really-protected-as-man-city-star-fumes-over-blatant-handball/",
-      "image": null
-    },
-    {
-      "id": "story-22",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Nov 29",
-      "headline": "Man City give furious statement after VAR explains why they were denied late penalty",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4737628/arsenal-man-city-penalty-var-viktor-gyokeres-handball/",
-      "image": null
-    },
-    {
-      "id": "story-23",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "BBC Sport",
-      "time": "Nov 29",
-      "headline": "Police charge Hearts fan over alleged hate crime at Celtic match",
-      "excerpt": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
-      "link": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81e2/live/9c0b3b90-ec1b-11f1-b11d-3991e70125bb.jpg"
     }
   ],
   "scoreboard": [
+    {
+      "id": "score-564764",
+      "league": "La Liga",
+      "dot": "#E3B4F5",
+      "time": "Nov 29",
+      "home": "Real Sociedad de Fútbol",
+      "away": "Sevilla FC",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "id": "score-558511",
+      "league": "Serie A",
+      "dot": "#A9E6A0",
+      "time": "Nov 29",
+      "home": "Como 1907",
+      "away": "Juventus FC",
+      "homeScore": 3,
+      "awayScore": 0
+    },
+    {
+      "id": "score-559615",
+      "league": "Ligue 1",
+      "dot": "#B8D4E8",
+      "time": "Nov 29",
+      "home": "Olympique Lyonnais",
+      "away": "AS Monaco FC",
+      "homeScore": 1,
+      "awayScore": 3
+    },
     {
       "id": "score-565872",
       "league": "Bundesliga",
@@ -296,36 +326,6 @@
       "away": "AC Monza",
       "homeScore": 4,
       "awayScore": 0
-    },
-    {
-      "id": "score-560654",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "time": "Nov 29",
-      "home": "Arsenal FC",
-      "away": "Manchester City FC",
-      "homeScore": 2,
-      "awayScore": 2
-    },
-    {
-      "id": "score-565871",
-      "league": "Bundesliga",
-      "dot": "#FFC469",
-      "time": "Nov 29",
-      "home": "TSG 1899 Hoffenheim",
-      "away": "FC Augsburg",
-      "homeScore": 0,
-      "awayScore": 4
-    },
-    {
-      "id": "score-559618",
-      "league": "Ligue 1",
-      "dot": "#B8D4E8",
-      "time": "Nov 29",
-      "home": "Toulouse FC",
-      "away": "Stade Rennais FC 1901",
-      "homeScore": 3,
-      "awayScore": 2
     }
   ]
 }
