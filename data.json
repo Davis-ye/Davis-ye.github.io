@@ -1,19 +1,96 @@
 {
-  "updatedAt": "2026-12-05T23:23:20.467Z",
+  "updatedAt": "2026-12-06T04:04:14.663Z",
   "hero": {
     "id": "story-0",
-    "league": "La Liga",
-    "dot": "#E3B4F5",
-    "source": "The Guardian",
-    "time": "Dec 5",
-    "headline": "European football: Inter salvage point; Schick fires Leverkusen up to second",
-    "excerpt": "<ul><li><p>Inter rally from 4-1 down to draw 4-4 against Frosinone</p></li><li><p>Bayer Leverkusen win 3-1 against Mönchengladbach</p></li></ul><p><strong>Inter</strong>…",
-    "link": "https://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelona",
-    "image": "https://i.guim.co.uk/img/media/01a482686e232b52c3607091189527d49311885a/443_50_1631_1305/master/1631.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1f77c112e665ba24fd11ba3e1c416aff"
+    "league": "Football",
+    "dot": "#AFC4AC",
+    "source": "BBC Sport",
+    "time": "Dec 6",
+    "headline": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
+    "excerpt": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the…",
+    "link": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fea/live/cb8f8c40-f10c-11f1-a094-5fdc692f3e33.jpg"
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 6",
+      "headline": "Trump to face world champion and new No 1 Wu in Sunday's UK final",
+      "excerpt": "Judd Trump is into his third straight UK Championship final and a sixth in total…",
+      "link": "https://www.skysports.com/snooker/news/12040/13620324/uk-championship-snooker-semi-finals-judd-trump-into-sixth-final-will-play-world-champion-and-new-no-1-wu-yize",
+      "image": null
+    },
+    {
+      "id": "story-2",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 5",
+      "headline": "Did protest delay help Man Utd 'play angry' against Coventry?",
+      "excerpt": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\"…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca20/live/66eedc20-f100-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "id": "story-3",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 5",
+      "headline": "How Villa's young subs turned Palace game around",
+      "excerpt": "Match of the Day's Jermain Defoe and Joe Hart discuss the contrasting emotions for Crystal…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cr868ye3vnqjo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7ce/live/bc7ad070-f102-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "story-4",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 5",
+      "headline": "'Main man' Calvert-Lewin finding his 'sweet spot'",
+      "excerpt": "Match of the Day's Jermain Defoe discusses the resurgence of Dominic Calvert-Lewin after the Leeds…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmvg21042n2qo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dda4/live/df623890-f106-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "id": "story-5",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 5",
+      "headline": "The lowest-quality title race in years? Man City and Co stumble again",
+      "excerpt": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ba0/live/2f1c3650-f103-11f1-a267-754a38a41733.jpg"
+    },
+    {
+      "id": "story-6",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 5",
+      "headline": "'No other team has our spirit' - Andrews on Man City draw",
+      "excerpt": "Brentford manager Keith Andrews believes his side showed a \"never say die\" attitude after a…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cwj05nlp0nvvo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/45497470-f0fd-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "id": "story-7",
+      "league": "La Liga",
+      "dot": "#E3B4F5",
+      "source": "The Guardian",
+      "time": "Dec 5",
+      "headline": "European football: Inter salvage point; Schick fires Leverkusen up to second",
+      "excerpt": "<ul><li><p>Inter rally from 4-1 down to draw 4-4 against Frosinone</p></li><li><p>Bayer Leverkusen win 3-1 against Mönchengladbach</p></li></ul><p><strong>Inter</strong>…",
+      "link": "https://www.theguardian.com/football/2026/dec/05/european-football-inter-frosinone-bayer-leverkusen-barcelona",
+      "image": "https://i.guim.co.uk/img/media/01a482686e232b52c3607091189527d49311885a/443_50_1631_1305/master/1631.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1f77c112e665ba24fd11ba3e1c416aff"
+    },
+    {
+      "id": "story-8",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -24,7 +101,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ed3/live/a66cd090-f0fc-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "id": "story-2",
+      "id": "story-9",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -35,7 +112,7 @@
       "image": null
     },
     {
-      "id": "story-3",
+      "id": "story-10",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -46,7 +123,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg"
     },
     {
-      "id": "story-4",
+      "id": "story-11",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -57,7 +134,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b88f/live/05debbe0-f0eb-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "id": "story-5",
+      "id": "story-12",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -68,7 +145,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f7a/live/b0cfaed0-f0df-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "id": "story-6",
+      "id": "story-13",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -79,7 +156,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b63f/live/7ba3bbd0-f0de-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "id": "story-7",
+      "id": "story-14",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -90,7 +167,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2521/live/aa9609e0-f0e6-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "id": "story-8",
+      "id": "story-15",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -101,7 +178,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1dd/live/f848e8a0-f0c4-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "id": "story-9",
+      "id": "story-16",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -112,7 +189,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccce/live/942a8c70-f0fb-11f1-a094-5fdc692f3e33.jpg"
     },
     {
-      "id": "story-10",
+      "id": "story-17",
       "league": "La Liga",
       "dot": "#E3B4F5",
       "source": "Sky Sports",
@@ -123,7 +200,7 @@
       "image": null
     },
     {
-      "id": "story-11",
+      "id": "story-18",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -134,7 +211,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9446/live/57490d40-f0dd-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "id": "story-12",
+      "id": "story-19",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -145,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-13",
+      "id": "story-20",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "The Guardian",
@@ -156,7 +233,7 @@
       "image": "https://i.guim.co.uk/img/media/fa2037ef138632487cebd150186dd31cd39ec95b/55_0_2605_2085/master/2605.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c69d18eaabb8450625c2c200ff3bc767"
     },
     {
-      "id": "story-14",
+      "id": "story-21",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -167,7 +244,7 @@
       "image": "https://i.guim.co.uk/img/media/82c238937c43709efc4afc8f7b5959953dccade7/851_38_3951_3161/master/3951.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=56e751cac95796852a051be2cf4ccdf2"
     },
     {
-      "id": "story-15",
+      "id": "story-22",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -178,7 +255,7 @@
       "image": null
     },
     {
-      "id": "story-16",
+      "id": "story-23",
       "league": "La Liga",
       "dot": "#E3B4F5",
       "source": "101 Great Goals",
@@ -187,94 +264,17 @@
       "excerpt": "Barca cruised without their star teenager.",
       "link": "https://www.101greatgoals.com/football/la-liga/barcelona-4-1-celta-vigo-champions-go-nine-clear-despite-yamal-absence/",
       "image": null
-    },
-    {
-      "id": "story-17",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "BBC Sport",
-      "time": "Dec 5",
-      "headline": "Newport beat Rochdale in five-goal thriller",
-      "excerpt": "Newport book their place in the FA Cup third round for the first time since…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c6kg7vlnr9mjo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45b4/live/09ead4a0-f0f3-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "id": "story-18",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 5",
-      "headline": "Jason Cundy claims Chelsea have best midfield pair in Premier League leaving Jamie O&#8217;Hara baffled",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4749816/jason-cundy-moises-caicedo-romeo-lavia-chelsea-jamie-ohara/",
-      "image": null
-    },
-    {
-      "id": "story-19",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 5",
-      "headline": "Brentford hit back again as Man City miss chance to cut Arsenal's lead to one point",
-      "excerpt": "Man City missed the chance to cut Arsenal's lead at the top of the Premier…",
-      "link": "https://www.skysports.com/football/brentford-vs-manchester-city/report/559576",
-      "image": null
-    },
-    {
-      "id": "story-20",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 5",
-      "headline": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
-      "excerpt": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee63/live/c1a33f60-f0ee-11f1-bf3d-334a97efb5ce.jpg"
-    },
-    {
-      "id": "story-21",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 5",
-      "headline": "LATE DRAMA! Thiago gifted 88th-minute tap-in after Guehi-Dias blunder to equalise!",
-      "excerpt": "Thiago gifted an 88th-minute tap-in after Guehi-Dias blunder to equalise!",
-      "link": "https://www.skysports.com/watch/video/13620614/goal-i-thiago-88-brentford-1-1-manchester-city",
-      "image": null
-    },
-    {
-      "id": "story-22",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 5",
-      "headline": "Foden might leave Man City - Sunday's gossip",
-      "excerpt": "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e4f/live/35d2b090-f0f5-11f1-9ead-8bd38ce17237.png"
-    },
-    {
-      "id": "story-23",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "101 Great Goals",
-      "time": "Dec 5",
-      "headline": "Brentford 1-1 Manchester City: Returning Thiago on target as Maresca&#8217;s men miss chance to narrow Arsenal lead",
-      "excerpt": "A stroke of fortune for Brentford denied Man City a huge win.",
-      "link": "https://www.101greatgoals.com/football/premier-league/brentford-1-1-manchester-city-returning-thiago-on-target-as-marescas-men-miss-chance-to-narrow-arsenal-lead/",
-      "image": null
     }
   ],
   "scoreboard": [
     {
-      "id": "score-560677",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
+      "id": "score-564773",
+      "league": "La Liga",
+      "dot": "#E3B4F5",
       "time": "Dec 5",
-      "home": "Brentford FC",
-      "away": "Manchester City FC",
-      "homeScore": 1,
+      "home": "FC Barcelona",
+      "away": "RC Celta de Vigo",
+      "homeScore": 4,
       "awayScore": 1
     },
     {
@@ -288,14 +288,14 @@
       "awayScore": 1
     },
     {
-      "id": "score-560680",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
+      "id": "score-564776",
+      "league": "La Liga",
+      "dot": "#E3B4F5",
       "time": "Dec 5",
-      "home": "Nottingham Forest FC",
-      "away": "Brighton & Hove Albion FC",
-      "homeScore": 0,
-      "awayScore": 0
+      "home": "Villarreal CF",
+      "away": "Real Sociedad de Fútbol",
+      "homeScore": 3,
+      "awayScore": 1
     },
     {
       "id": "score-565878",
@@ -318,13 +318,13 @@
       "awayScore": 4
     },
     {
-      "id": "score-560673",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
+      "id": "score-564777",
+      "league": "La Liga",
+      "dot": "#E3B4F5",
       "time": "Dec 5",
-      "home": "Manchester United FC",
-      "away": "Coventry City FC",
-      "homeScore": 3,
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Levante UD",
+      "homeScore": 2,
       "awayScore": 1
     }
   ]
