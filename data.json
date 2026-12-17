@@ -1,19 +1,74 @@
 {
-  "updatedAt": "2026-12-17T01:02:14.710Z",
+  "updatedAt": "2026-12-17T07:02:07.019Z",
   "hero": {
     "id": "story-0",
-    "league": "Premier League",
-    "dot": "#9CC0F0",
-    "source": "BBC Sport",
+    "league": "Football",
+    "dot": "#AFC4AC",
+    "source": "Sky Sports",
     "time": "Dec 17",
-    "headline": "Why Arsenal & Man City enter play-offs without fear",
-    "excerpt": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but…",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&amp;at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png"
+    "headline": "Smith out ill as Tribe debuts for England in first Test vs South Africa LIVE!",
+    "excerpt": "",
+    "link": "https://www.skysports.com/cricket/live-blog/12040/13624486/south-africa-vs-england-first-test-live-cricket-score-commentary-video-and-analysis-as-joe-roots-side-play-at-wanderers-in-johannesburg",
+    "image": null
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 17",
+      "headline": "Who am I? Plus today's other quizzes",
+      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+    },
+    {
+      "id": "story-2",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 17",
+      "headline": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+      "excerpt": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+      "link": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64b9/live/ded479b0-f868-11f1-9530-a1ac7bb3bb16.jpg"
+    },
+    {
+      "id": "story-3",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 17",
+      "headline": "Crosby, Clemente and the Immaculate Reception - Welcome to Pittsburgh",
+      "excerpt": "\"Have I missed something? What's the secret?\" quizzed a man passing by, who had paused…",
+      "link": "https://www.skysports.com/nfl/news/12040/13624053/the-pittsburgh-steelers-sidney-crosby-roberto-clemente-and-aaron-rodgers-fallout-inside-pittsburghs-sporting-powerhouse",
+      "image": null
+    },
+    {
+      "id": "story-4",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 17",
+      "headline": "December 17th - Open door seventeen of the Sky Sports Advent Calendar",
+      "excerpt": "It's December 17th, what's behind the seventeenth door of the Sky Sports Advent Calendar?",
+      "link": "https://www.skysports.com/watch/video/13624112/december-17th-open-door-number-seventeen-of-the-sky-sports-advent-calendar",
+      "image": null
+    },
+    {
+      "id": "story-5",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 17",
+      "headline": "Why Arsenal & Man City enter play-offs without fear",
+      "excerpt": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png"
+    },
+    {
+      "id": "story-6",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -24,7 +79,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg"
     },
     {
-      "id": "story-2",
+      "id": "story-7",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -35,7 +90,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca37/live/19a6e390-f97a-11f1-83aa-1be806eb3ef7.png"
     },
     {
-      "id": "story-3",
+      "id": "story-8",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -46,7 +101,7 @@
       "image": null
     },
     {
-      "id": "story-4",
+      "id": "story-9",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -57,7 +112,7 @@
       "image": null
     },
     {
-      "id": "story-5",
+      "id": "story-10",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -68,7 +123,7 @@
       "image": null
     },
     {
-      "id": "story-6",
+      "id": "story-11",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -79,7 +134,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-12",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -90,7 +145,7 @@
       "image": null
     },
     {
-      "id": "story-8",
+      "id": "story-13",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -101,7 +156,7 @@
       "image": "https://i.guim.co.uk/img/media/e2fedae1067717a190b552dc0dbe5da882a90ef5/322_0_2928_2343/master/2928.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=38522a61379ca31547ec6a154b82414b"
     },
     {
-      "id": "story-9",
+      "id": "story-14",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -112,7 +167,7 @@
       "image": null
     },
     {
-      "id": "story-10",
+      "id": "story-15",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -123,7 +178,7 @@
       "image": null
     },
     {
-      "id": "story-11",
+      "id": "story-16",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -134,7 +189,7 @@
       "image": null
     },
     {
-      "id": "story-12",
+      "id": "story-17",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -145,7 +200,7 @@
       "image": "https://i.guim.co.uk/img/media/595e332ff7a11fa3e5bed6c18e7449bcd93e456a/384_0_2427_1942/master/2427.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=251f47f478a0b1c8fd2865bdca371d58"
     },
     {
-      "id": "story-13",
+      "id": "story-18",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -156,7 +211,7 @@
       "image": null
     },
     {
-      "id": "story-14",
+      "id": "story-19",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "101 Great Goals",
@@ -167,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-15",
+      "id": "story-20",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -178,7 +233,7 @@
       "image": "https://i.guim.co.uk/img/media/907c0904ac128be52ba1fc9136860ade1e1ab011/176_325_2557_2046/master/2557.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=48aa3549c6eca4b9fddad37327781530"
     },
     {
-      "id": "story-16",
+      "id": "story-21",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -189,7 +244,7 @@
       "image": null
     },
     {
-      "id": "story-17",
+      "id": "story-22",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -200,7 +255,7 @@
       "image": null
     },
     {
-      "id": "story-18",
+      "id": "story-23",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "101 Great Goals",
@@ -209,61 +264,6 @@
       "excerpt": "Frank's side prove strong enough to reach the last four",
       "link": "https://www.101greatgoals.com/news/crystal-palace-1-0-sunderland-timber-strike-sends-eagles-to-last-four/",
       "image": null
-    },
-    {
-      "id": "story-19",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 16",
-      "headline": "Ronaldo reaches 990 career goals in Al Nassr win – or is it 991?",
-      "excerpt": "Cristiano Ronaldo is edging closer and closer to hitting the incredible 1,000-goal milestone - but…",
-      "link": "https://www.skysports.com/football/news/12040/13624564/cristiano-ronaldo-al-nassr-forward-reaches-990-career-goals-with-saudi-pro-league-double-or-is-it-991",
-      "image": null
-    },
-    {
-      "id": "story-20",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "101 Great Goals",
-      "time": "Dec 16",
-      "headline": "Liverpool 2-0 Bournemouth: Reds take control of EFL Cup tie",
-      "excerpt": "Iraola's side are well placed to reach the last four",
-      "link": "https://www.101greatgoals.com/football/liverpool-2-0-bournemouth-reds-take-control-of-efl-cup-tie/",
-      "image": null
-    },
-    {
-      "id": "story-21",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 16",
-      "headline": "'A bolt from the blue!' - Hayter stuns Barney with spectacular 135 checkout",
-      "excerpt": "Gemma Hayter's stunning 135 finish saw her take the lead in the second set against…",
-      "link": "https://www.skysports.com/watch/video/13624598/world-darts-championship-gemma-hayter-stuns-raymond-van-barneveld-with-spectacular-135-checkout",
-      "image": null
-    },
-    {
-      "id": "story-22",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 16",
-      "headline": "Argentina among three nations handed automatic 2030 World Cup spot despite hosting just one game",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4772770/argentina-automatic-spot-2030-world-cup-fifa/",
-      "image": null
-    },
-    {
-      "id": "story-23",
-      "league": "Ligue 1",
-      "dot": "#B8D4E8",
-      "source": "The Guardian",
-      "time": "Dec 16",
-      "headline": "Intercontinental Cup masks real game played by football’s powerbrokers in Doha",
-      "excerpt": "<p>Paris Saint-Germain beat Mamelodi Sundowns 2-0 to end a week that gave glimpses of football’s…",
-      "link": "https://www.theguardian.com/football/2026/dec/16/intercontinental-cup-football-powerbrokers-doha-paris-saint-germain-psg-mamelodi-sundowns",
-      "image": "https://i.guim.co.uk/img/media/1c0b021facc112db53c9076da21b125ae2b5a07e/0_0_5382_4306/master/5382.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7c54e243e69f02d93caf710bde1b4022"
     }
   ],
   "scoreboard": []
