@@ -1,19 +1,118 @@
 {
-  "updatedAt": "2026-12-18T01:45:40.809Z",
+  "updatedAt": "2026-12-18T07:16:02.156Z",
   "hero": {
     "id": "story-0",
     "league": "Premier League",
     "dot": "#9CC0F0",
-    "source": "The Guardian",
+    "source": "BBC Sport",
     "time": "Dec 18",
-    "headline": "Premier League: 10 things to look out for this weekend",
-    "excerpt": "<p>Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a…",
-    "link": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
-    "image": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6b0a40735adf5ddcbf5b8b006e9de99e"
+    "headline": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+    "excerpt": "BBC Sport FPL expert Gianni Buttice looks at some of the biggest dilemmas facing Fantasy…",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c8vg22q2z269o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3a8/live/78c8d5e0-fa33-11f1-83aa-1be806eb3ef7.png"
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 18",
+      "headline": "talkSPORT tips – Best football bets and expert advice for Friday 18 December",
+      "excerpt": "",
+      "link": "https://talksport.com/football/4773566/talksport-tips-best-football-bets-friday-18-december/",
+      "image": null
+    },
+    {
+      "id": "story-2",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 18",
+      "headline": "West Brom vs Sheffield Utd betting tips and prediction",
+      "excerpt": "",
+      "link": "https://talksport.com/betting/4768204/west-brom-vs-sheffield-utd-tips-prediction-odds-2026/",
+      "image": null
+    },
+    {
+      "id": "story-3",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 18",
+      "headline": "Who am I? Plus today's other quizzes",
+      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+    },
+    {
+      "id": "story-4",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 18",
+      "headline": "49ers @ Chargers - NFL highlights",
+      "excerpt": "Highlights of the San Francisco 49ers against the Los Angeles Chargers from Week 15 of…",
+      "link": "https://www.skysports.com/watch/video/13625180/san-francisco-49ers-los-angeles-chargers-week-15-nfl-highlights",
+      "image": null
+    },
+    {
+      "id": "story-5",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 18",
+      "headline": "Fitzpatrick over Scheffler?! Have your say on golf's 2026 highlights",
+      "excerpt": "Golf has seen historic displays, comeback victories and some memorable storylines over the past 12…",
+      "link": "https://www.skysports.com/golf/news/12040/13625002/golfs-2026-awards-have-you-say-as-ryan-fox-joins-sky-sports-golf-podcast-team-to-debate-biggest-moments-of-the-year",
+      "image": null
+    },
+    {
+      "id": "story-6",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 18",
+      "headline": "Mardle: Price will be 'livid' after shock defeat to Smith",
+      "excerpt": "Sky Sports Darts' Wayne Mardle says Gerwyn Price will be \"livid\" after his shock defeat…",
+      "link": "https://www.skysports.com/darts/news/12040/13625039/gerwyn-price-will-be-livid-after-shock-defeat-to-raymond-smith-at-the-world-darts-championship",
+      "image": null
+    },
+    {
+      "id": "story-7",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 18",
+      "headline": "Purdy lifts rampant 49ers to win over Chargers",
+      "excerpt": "Brock Purdy threw for three touchdowns to lift his tally to a career-high 32 on…",
+      "link": "https://www.skysports.com/nfl/news/12040/13625181/nfl-brock-purdy-leads-san-francisco-49ers-past-los-angeles-chargers-to-close-in-on-steve-youngs-touchdown-record",
+      "image": null
+    },
+    {
+      "id": "story-8",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 18",
+      "headline": "December 18th - Open door eighteen of the Sky Sports Advent Calendar",
+      "excerpt": "It's December 18th, what's behind the eighteenth door of the Sky Sports Advent Calendar?",
+      "link": "https://www.skysports.com/watch/video/13624814/ssn-advent-calendar-day-18-digi",
+      "image": null
+    },
+    {
+      "id": "story-9",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Dec 18",
+      "headline": "Premier League: 10 things to look out for this weekend",
+      "excerpt": "<p>Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a…",
+      "link": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+      "image": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6b0a40735adf5ddcbf5b8b006e9de99e"
+    },
+    {
+      "id": "story-10",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -24,7 +123,7 @@
       "image": null
     },
     {
-      "id": "story-2",
+      "id": "story-11",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -35,7 +134,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg"
     },
     {
-      "id": "story-3",
+      "id": "story-12",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -46,7 +145,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg"
     },
     {
-      "id": "story-4",
+      "id": "story-13",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -57,7 +156,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6985/live/ca0f5de0-fa6d-11f1-b251-97881f74b4c7.jpg"
     },
     {
-      "id": "story-5",
+      "id": "story-14",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -68,7 +167,7 @@
       "image": null
     },
     {
-      "id": "story-6",
+      "id": "story-15",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -79,7 +178,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-16",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -90,7 +189,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg"
     },
     {
-      "id": "story-8",
+      "id": "story-17",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -101,7 +200,7 @@
       "image": null
     },
     {
-      "id": "story-9",
+      "id": "story-18",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -112,7 +211,7 @@
       "image": null
     },
     {
-      "id": "story-10",
+      "id": "story-19",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -123,7 +222,7 @@
       "image": "https://i.guim.co.uk/img/media/3ec1a8a9dc1919808f9f98cf8dfd2e96af6585c9/552_220_3127_2502/master/3127.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b61157b98d32782c3a807b29357d7a7f"
     },
     {
-      "id": "story-11",
+      "id": "story-20",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -134,7 +233,7 @@
       "image": null
     },
     {
-      "id": "story-12",
+      "id": "story-21",
       "league": "La Liga",
       "dot": "#E3B4F5",
       "source": "101 Great Goals",
@@ -145,7 +244,7 @@
       "image": null
     },
     {
-      "id": "story-13",
+      "id": "story-22",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "talkSPORT",
@@ -156,7 +255,7 @@
       "image": null
     },
     {
-      "id": "story-14",
+      "id": "story-23",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -165,105 +264,6 @@
       "excerpt": "<p>The neutral was left disappointed as Everton breezed into the Carabao Cup semi-finals at the…",
       "link": "https://www.theguardian.com/football/2026/dec/17/fleetwood-everton-carabao-cup-quarter-final-match-report",
       "image": "https://i.guim.co.uk/img/media/876921227ac5a1c2dbe10cccdfb5c4de9cb55fa4/0_0_3517_2815/master/3517.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=834d09dd0f8b557b9521aafeb932dc9c"
-    },
-    {
-      "id": "story-15",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 17",
-      "headline": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
-      "excerpt": "Thierno Barry scored twice as Everton cruised to a 4-0 win at Fleetwood Town to…",
-      "link": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
-      "image": null
-    },
-    {
-      "id": "story-16",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "101 Great Goals",
-      "time": "Dec 17",
-      "headline": "Fleetwood Town 0-4 Everton: Toffees cruise into EFL Cup semi-finals",
-      "excerpt": "Everton produced a professional display to reach the last four.",
-      "link": "https://www.101greatgoals.com/match-reports/fleetwood-town-0-4-everton-toffees-cruise-into-efl-cup-semi-finals/",
-      "image": null
-    },
-    {
-      "id": "story-17",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 17",
-      "headline": "Brighton into Conference League last 16 after draw at Panathinaikos",
-      "excerpt": "Brighton made it to the Conference League last 16 after a 1-1 draw at Panathinaikos.",
-      "link": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/report/577989",
-      "image": null
-    },
-    {
-      "id": "story-18",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "BBC Sport",
-      "time": "Dec 17",
-      "headline": "Former Spartans manager charged over alleged sexual offences",
-      "excerpt": "Dougie Samuel left his role at Edinburgh-based club Spartans in September following \"allegations of misconduct\".",
-      "link": "https://www.bbc.co.uk/news/articles/cmewvv8eq9w7o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4ca/live/6dfb8a20-fa5d-11f1-8c10-11f265848f41.jpg"
-    },
-    {
-      "id": "story-19",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 17",
-      "headline": "Man Utd target defender Simakan - Friday's gossip",
-      "excerpt": "Manchester United target defender Mohamed Simakan, but are likely to miss out on Jean-Philippe Mateta,…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm9d77xzz644o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d124/live/1df07ba0-fa60-11f1-857b-116d6e26972c.png"
-    },
-    {
-      "id": "story-20",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 17",
-      "headline": "Ipswich tipped to hire firefighter ex-Premier League boss if they sack Gary O&#8217;Neil",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4775117/ipswich-vitor-pereira-next-manager-sack-gary-oneil/",
-      "image": null
-    },
-    {
-      "id": "story-21",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "101 Great Goals",
-      "time": "Dec 17",
-      "headline": "WATCH: Tarkowski puts Everton on course for EFL Cup semi-finals",
-      "excerpt": "The Toffees are aiming to join Crystal Palace, Liverpool and Manchester City in the last…",
-      "link": "https://www.101greatgoals.com/football/watch-tarkowski-puts-everton-on-course-for-efl-cup-semi-finals/",
-      "image": "https://www.101greatgoals.com/wp-content/uploads/2026/12/3GC4CGX-2.jpg"
-    },
-    {
-      "id": "story-22",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 17",
-      "headline": "Nation ranked 101 in the world to host international tournament next summer",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4774835/fifa-beach-soccer-world-cup-el-salvador-host/",
-      "image": null
-    },
-    {
-      "id": "story-23",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 17",
-      "headline": "RB Leipzig ready to block January move by Arsenal for Antonio Nusa",
-      "excerpt": "<ul><li><p>Mikel Arteta would like to add another attacker</p></li><li><p>Leipzig ‘will keep Antonio beyond winter window’</p></li></ul><p>Arsenal face…",
-      "link": "https://www.theguardian.com/football/2026/dec/17/rb-leipzig-ready-block-january-move-arsenal-antonio-nusa",
-      "image": "https://i.guim.co.uk/img/media/36bde65c5e90e491349120791f73a7135b7e5a3a/1813_710_2443_1956/master/2443.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=504c298efd224a7327e9cc7069d2138b"
     }
   ],
   "scoreboard": []
