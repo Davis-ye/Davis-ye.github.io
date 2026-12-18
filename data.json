@@ -1,19 +1,85 @@
 {
-  "updatedAt": "2026-12-18T18:32:37.361Z",
+  "updatedAt": "2026-12-18T22:22:06.399Z",
   "hero": {
     "id": "story-0",
-    "league": "Premier League",
-    "dot": "#9CC0F0",
-    "source": "The Guardian",
+    "league": "Football",
+    "dot": "#AFC4AC",
+    "source": "Sky Sports",
     "time": "Dec 18",
-    "headline": "Frank rages at ‘14 matches in 45 days’; Endrick seeks Madrid exit; WCL draw: football – live",
-    "excerpt": "<p>⚽ News and previews heading into the weekend’s action<br>⚽ <a href=\"https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend\">Premier League: 10 things to…",
-    "link": "https://www.theguardian.com/football/live/2026/dec/18/weekend-football-countdown-premier-league-latest-and-more-football-news-live",
-    "image": "https://i.guim.co.uk/img/media/9957e0d210c44a2622e707e74f2c9d269b567888/454_0_2920_2336/master/2920.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bb46c0d95580659e04feb8186062bb37"
+    "headline": "Eye-infected Van Gerwen into second round as Sherrock loses to Barry",
+    "excerpt": "An eye-infected Michael van Gerwen beat Portugal's Jose Marques 3-0 in the first round of…",
+    "link": "https://www.skysports.com/darts/news/12040/13625346/world-darts-championship-michael-van-gerwen-beats-jose-marques-to-reach-second-round-as-fallon-sherrock-loses-to-keane-barry",
+    "image": null
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "Sky Sports",
+      "time": "Dec 18",
+      "headline": "West Brom beat lacklustre Sheff Utd to go third",
+      "excerpt": "West Brom moved level on points with Championship leaders Middlesbrough and Wolves with a 2-0…",
+      "link": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/report/560760",
+      "image": null
+    },
+    {
+      "id": "story-2",
+      "league": "Bundesliga",
+      "dot": "#FFC469",
+      "source": "BBC Sport",
+      "time": "Dec 18",
+      "headline": "Diaz and Upamecano earn Bayern win over Werder Bremen",
+      "excerpt": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b474/live/02d348d0-fb2c-11f1-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "story-3",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 18",
+      "headline": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+      "excerpt": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d789/live/12522b60-fb26-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "story-4",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 18",
+      "headline": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "excerpt": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a956/live/3b9f8320-fb24-11f1-b476-73bd23d0bc34.png"
+    },
+    {
+      "id": "story-5",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 18",
+      "headline": "'The Queen of the Palace's place!' Sherrock pins huge 156 finish",
+      "excerpt": "Fallon Sherrock pinned a 156 finish in her first-round match against Keane Barry at the…",
+      "link": "https://www.skysports.com/watch/video/13625468/world-darts-championship-fallon-sherrock-pins-huge-156-finish-on-way-to-set-win",
+      "image": null
+    },
+    {
+      "id": "story-6",
+      "league": "Serie A",
+      "dot": "#A9E6A0",
+      "source": "The Guardian",
+      "time": "Dec 18",
+      "headline": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+      "excerpt": "<ul><li><p>Nicolò Rovella scores twice in leaders’ emphatic 6-2 win</p></li><li><p>Biancocelesti remain unbeaten after 16 matches</p></li></ul><p><strong>Lazio</strong> tightened…",
+      "link": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+      "image": "https://i.guim.co.uk/img/media/4e9b55616a3593b15ec36d9786b7b40b6756ad50/899_193_3248_2598/master/3248.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b744a1a382a0ff0d75fef0e847d463b0"
+    },
+    {
+      "id": "story-7",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -24,40 +90,51 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg"
     },
     {
-      "id": "story-2",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 18",
-      "headline": "Peter Wright tipped to retire after brutal World Championship loss to Luke Littler&#8217;s England youth captain",
-      "excerpt": "",
-      "link": "https://talksport.com/darts/4777076/peter-wright-darts-future-retirement-world-championship-henry-coates/",
-      "image": null
-    },
-    {
-      "id": "story-3",
+      "id": "story-8",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
       "time": "Dec 18",
-      "headline": "Bakole and Fisher set to make return on Zuffa Boxing 17",
-      "excerpt": "Martin Bakole and Johnny Fisher will both return to action on Zuffa Boxing 17 at…",
-      "link": "https://www.skysports.com/boxing/news/12040/13625412/martin-bakole-and-johnny-fisher-return-to-action-on-zuffa-boxing-17-at-londons-copper-box-arena-in-february",
+      "headline": "Crabtree apologises to rowdy Ally Pally crowd after avoiding Big Fish on way to win!",
+      "excerpt": "Cam Crabtree apologised to the Alexandra Palace crowd after turning down the opportunity for The…",
+      "link": "https://www.skysports.com/watch/video/13625457/world-darts-championship-cam-crabtree-apologises-to-rowdy-ally-pally-crowd-after-avoiding-the-big-fish",
       "image": null
     },
     {
-      "id": "story-4",
+      "id": "story-9",
       "league": "Premier League",
       "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Dec 18",
+      "headline": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
+      "excerpt": "<p>The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting…",
+      "link": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
+      "image": "https://i.guim.co.uk/img/media/bd34989a071a6597eda10815057459ce8192a38e/0_0_6712_5373/master/6712.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0306990e8e2d9444a53b3af48bf119ec"
+    },
+    {
+      "id": "story-10",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "The Guardian",
+      "time": "Dec 18",
+      "headline": "Dead ball experts: a story of life, death and a football pitch in a park | Barney Ronay",
+      "excerpt": "<p>Honor Oak park has a new but old problem: the deceased are running out of…",
+      "link": "https://www.theguardian.com/football/2026/dec/18/story-life-death-football-pitch-london-honor-oak-park",
+      "image": "https://i.guim.co.uk/img/media/5bf84642ff3b157318800357aeff8027b71913f7/22_0_2068_1654/master/2068.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=32b0b11b75bf18a660b02daa4836b631"
+    },
+    {
+      "id": "story-11",
+      "league": "Football",
+      "dot": "#AFC4AC",
       "source": "Sky Sports",
       "time": "Dec 18",
-      "headline": "England's £2m-man Baker backs up 'remarkable' IPL price tag",
-      "excerpt": "England bowler Sonny Baker has admitted he found his Indian Premier League price tag of…",
-      "link": "https://www.skysports.com/cricket/news/12040/13625393/england-bowler-sonny-baker-backs-up-absolutely-remarkable-2m-ipl-price-tag-with-strong-display-vs-south-africa",
+      "headline": "World Darts Championship: O'Connor in action after MVG wins and Sherrock loses LIVE!",
+      "excerpt": "",
+      "link": "https://www.skysports.com/darts/live-blog/12040/13623767/world-darts-championship-peter-wright-henry-coates-fallon-sherrock-michael-van-gerwen-all-in-first-round-action-at-alexandra-palace",
       "image": null
     },
     {
-      "id": "story-5",
+      "id": "story-12",
       "league": "Ligue 1",
       "dot": "#B8D4E8",
       "source": "BBC Sport",
@@ -68,29 +145,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1ff/live/3f4a2fe0-fb09-11f1-a65e-c357c97eeb8b.jpg"
     },
     {
-      "id": "story-6",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 18",
-      "headline": "Thierry Henry has Micah Richards accepting gym defeat but Alan Brazil doesn&#8217;t think Men&#8217;s Health cover is real",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4776830/thierry-henry-mens-health-cover-micah-richards-alan-brazil/",
-      "image": null
-    },
-    {
-      "id": "story-7",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 18",
-      "headline": "Hull City under investigation by Independent Football Regulator",
-      "excerpt": "The&#160;Independent Football Regulator (IFR) is investigating Premier League side Hull City over the use of…",
-      "link": "https://www.skysports.com/football/news/12040/13625403/hull-city-under-investigation-by-independent-football-regulator-over-potential-rule-breach",
-      "image": null
-    },
-    {
-      "id": "story-8",
+      "id": "story-13",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -101,7 +156,7 @@
       "image": "https://i.guim.co.uk/img/media/49e82cec59d709cc729924f5b0b0d0df02a871dc/373_0_2962_2369/master/2962.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7859ae66b2d156f51ba93d9b98240f2a"
     },
     {
-      "id": "story-9",
+      "id": "story-14",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -112,18 +167,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg"
     },
     {
-      "id": "story-10",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 18",
-      "headline": "USMNT close in on Mauricio Pochettino replacement who rejected other international role for job",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4776969/roberto-martinez-usmnt-manager-mauricio-pochettino-replacement/",
-      "image": null
-    },
-    {
-      "id": "story-11",
+      "id": "story-15",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -134,7 +178,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e8d2/live/5df03b40-fb01-11f1-ab45-c5c33df3b5a5.jpg"
     },
     {
-      "id": "story-12",
+      "id": "story-16",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -145,7 +189,7 @@
       "image": "https://i.guim.co.uk/img/media/984ab1c8500a967dcaa3bb07d9c058ea905df889/626_164_3090_2473/master/3090.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2b62e588a926d4f04f3f7297bbea09fb"
     },
     {
-      "id": "story-13",
+      "id": "story-17",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -156,7 +200,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fae0/live/32d78ed0-fb02-11f1-a65e-c357c97eeb8b.jpg"
     },
     {
-      "id": "story-14",
+      "id": "story-18",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -167,7 +211,7 @@
       "image": "https://i.guim.co.uk/img/media/288386c4685a344570b38b05b368a6d7b0d38fdc/780_0_5164_4131/master/5164.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=af6d255c03d9c88a13f78a282a33fb6d"
     },
     {
-      "id": "story-15",
+      "id": "story-19",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -176,50 +220,6 @@
       "excerpt": "Arsenal Women appoint Nick Cushing as their new head coach after buying out his contract…",
       "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&amp;at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg"
-    },
-    {
-      "id": "story-16",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 18",
-      "headline": "Arsenal Women appoint Cushing",
-      "excerpt": "Arsenal Women have appointed Nick Cushing as their new head coach on a deal until…",
-      "link": "https://www.skysports.com/football/news/12040/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
-      "image": null
-    },
-    {
-      "id": "story-17",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 18",
-      "headline": "EFL club eye 30,000-seater stadium move half a mile from current home",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4776565/leyton-orient-new-stadium-plans-move-30000-capacity/",
-      "image": null
-    },
-    {
-      "id": "story-18",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 18",
-      "headline": "&#8216;From Pub to Pro&#8217; documentary attempts to take novice to pro darts player in just 12 months",
-      "excerpt": "",
-      "link": "https://talksport.com/betting/4776932/pub-to-pro-documentary-attempts-darts-player-12-months/",
-      "image": null
-    },
-    {
-      "id": "story-19",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 18",
-      "headline": "Man City vs Hull specials: Get 9/4 on Haaland to score a brace with Sky Bet",
-      "excerpt": "",
-      "link": "https://talksport.com/betting/4776928/man-city-vs-hull-specials-sky-bet/",
-      "image": null
     },
     {
       "id": "story-20",
@@ -245,26 +245,57 @@
     },
     {
       "id": "story-22",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 18",
-      "headline": "Dev’s Digest: Five British Indians pen joint letter in bid to play for India",
-      "excerpt": "Welcome to Dev's Digest, the agenda-setting Sky Sports column in which Dev Trehan delivers exclusive…",
-      "link": "https://www.skysports.com/football/news/12040/13623874/devs-digest-dilan-markanday-mal-benning-rohan-luthra-arjan-raikhy-kam-kandola-write-to-aiff-in-bid-to-play-for-india",
-      "image": null
-    },
-    {
-      "id": "story-23",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
       "time": "Dec 18",
       "headline": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
-      "excerpt": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule and arrived…",
+      "excerpt": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the…",
       "link": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&amp;at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d06/live/d41f0310-fb00-11f1-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "story-23",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "101 Great Goals",
+      "time": "Dec 18",
+      "headline": "Mikel Arteta backs Manchester United to avoid relegation and warns Arsenal of &#8216;very dangerous&#8217; opponents",
+      "excerpt": "Mikel Arteta has backed Manchester United to avoid Premier League relegation and warned Arsenal against…",
+      "link": "https://www.101greatgoals.com/football/premier-league/mikel-arteta-manchester-united-relegation-pochettino-arsenal/",
+      "image": null
     }
   ],
-  "scoreboard": []
+  "scoreboard": [
+    {
+      "id": "score-558486",
+      "league": "Serie A",
+      "dot": "#A9E6A0",
+      "time": "Dec 18",
+      "home": "US Lecce",
+      "away": "FC Internazionale Milano",
+      "homeScore": 1,
+      "awayScore": 5
+    },
+    {
+      "id": "score-565894",
+      "league": "Bundesliga",
+      "dot": "#FFC469",
+      "time": "Dec 18",
+      "home": "FC Bayern München",
+      "away": "SV Werder Bremen",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "id": "score-558482",
+      "league": "Serie A",
+      "dot": "#A9E6A0",
+      "time": "Dec 18",
+      "home": "Frosinone Calcio",
+      "away": "SS Lazio",
+      "homeScore": 2,
+      "awayScore": 6
+    }
+  ]
 }
