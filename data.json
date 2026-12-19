@@ -1,19 +1,52 @@
 {
-  "updatedAt": "2026-12-19T01:26:11.331Z",
+  "updatedAt": "2026-12-19T06:38:01.715Z",
   "hero": {
     "id": "story-0",
     "league": "Football",
     "dot": "#AFC4AC",
-    "source": "The Guardian",
+    "source": "BBC Sport",
     "time": "Dec 19",
-    "headline": "MLS Cup: Vancouver Whitecaps v New England Revolution – live",
-    "excerpt": "<ul><li><p><a href=\"https://www.theguardian.com/football/2026/dec/17/mls-cup-three-factors\">How young defenders and wide areas will define MLS Cup</a></p></li><li><p><a href=\"https://www.theguardian.com/football/2026/dec/17/vancouver-whitecaps-revs-mls-cup-bc-place-relocation\">In Vancouver, history honored…",
-    "link": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
-    "image": "https://i.guim.co.uk/img/media/305d71e7b09137230a7e7258004f1845220ae22a/285_0_3030_2423/master/3030.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d761eaad32963477e28499c384a4cfba"
+    "headline": "Who am I? Plus today's other quizzes",
+    "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 19",
+      "headline": "The people in football with a mission to save lives",
+      "excerpt": "This season all 20 teams are taking part in the Premier League's Together Against Suicide…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png"
+    },
+    {
+      "id": "story-2",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 19",
+      "headline": "December 19th - Open door nineteen of the Sky Sports Advent Calendar",
+      "excerpt": "It's December 19th, what's behind the nineteenth door of the Sky Sports Advent Calendar?",
+      "link": "https://www.skysports.com/watch/video/13624826/ssn-advent-calendar-day-19-digi",
+      "image": null
+    },
+    {
+      "id": "story-3",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "The Guardian",
+      "time": "Dec 19",
+      "headline": "Whitecaps reach the mountaintop with 1-0 win over Revolution in MLS Cup",
+      "excerpt": "<ul><li><p>Mathías Laborda scores winner after coming on as sub</p></li><li><p>Future of Whitecaps in Vancouver remains uncertain</p></li><li><p>Revolution…",
+      "link": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+      "image": "https://i.guim.co.uk/img/media/87a7022d4736d7c9b93dcd04812fcad923497bae/216_0_2272_1817/master/2272.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9d86e9602b882e89847f492316c81db4"
+    },
+    {
+      "id": "story-4",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -24,7 +57,7 @@
       "image": null
     },
     {
-      "id": "story-2",
+      "id": "story-5",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -35,18 +68,7 @@
       "image": null
     },
     {
-      "id": "story-3",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 18",
-      "headline": "Tennis star banned until 2043 and fined $70,000 for match-fixing and corruption",
-      "excerpt": "",
-      "link": "https://talksport.com/tennis/4777360/nikol-palecek-banned-match-fixing-sanctions-itia-statement/",
-      "image": null
-    },
-    {
-      "id": "story-4",
+      "id": "story-6",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -57,7 +79,7 @@
       "image": "https://i.guim.co.uk/img/media/9ca6887bf15fcc101071bd043f7704635df9a788/362_0_4603_3682/master/4603.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=68cc426b059fa7d93a9c0f349d3f3e76"
     },
     {
-      "id": "story-5",
+      "id": "story-7",
       "league": "Serie A",
       "dot": "#A9E6A0",
       "source": "Sky Sports",
@@ -68,7 +90,7 @@
       "image": null
     },
     {
-      "id": "story-6",
+      "id": "story-8",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -79,7 +101,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-9",
       "league": "Serie A",
       "dot": "#A9E6A0",
       "source": "The Guardian",
@@ -90,7 +112,7 @@
       "image": "https://i.guim.co.uk/img/media/4e9b55616a3593b15ec36d9786b7b40b6756ad50/899_193_3248_2598/master/3248.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b744a1a382a0ff0d75fef0e847d463b0"
     },
     {
-      "id": "story-8",
+      "id": "story-10",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -101,7 +123,7 @@
       "image": null
     },
     {
-      "id": "story-9",
+      "id": "story-11",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -112,7 +134,7 @@
       "image": null
     },
     {
-      "id": "story-10",
+      "id": "story-12",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -123,18 +145,7 @@
       "image": null
     },
     {
-      "id": "story-11",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 18",
-      "headline": "Brentford vs Newcastle super boost: NOW 6/4 Thiago and Barnes each 1+ SOT with talkSPORT BET",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4772230/brentford-vs-newcastle-super-boost-talksport-bet/",
-      "image": null
-    },
-    {
-      "id": "story-12",
+      "id": "story-13",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -145,7 +156,7 @@
       "image": null
     },
     {
-      "id": "story-13",
+      "id": "story-14",
       "league": "Bundesliga",
       "dot": "#FFC469",
       "source": "BBC Sport",
@@ -156,7 +167,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b474/live/02d348d0-fb2c-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "story-14",
+      "id": "story-15",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -167,7 +178,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d789/live/12522b60-fb26-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "story-15",
+      "id": "story-16",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -178,7 +189,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a956/live/3b9f8320-fb24-11f1-b476-73bd23d0bc34.png"
     },
     {
-      "id": "story-16",
+      "id": "story-17",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -189,7 +200,7 @@
       "image": null
     },
     {
-      "id": "story-17",
+      "id": "story-18",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -200,7 +211,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg"
     },
     {
-      "id": "story-18",
+      "id": "story-19",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -211,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-19",
+      "id": "story-20",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -222,7 +233,7 @@
       "image": "https://i.guim.co.uk/img/media/bd34989a071a6597eda10815057459ce8192a38e/0_0_6712_5373/master/6712.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0306990e8e2d9444a53b3af48bf119ec"
     },
     {
-      "id": "story-20",
+      "id": "story-21",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "The Guardian",
@@ -233,7 +244,7 @@
       "image": "https://i.guim.co.uk/img/media/5bf84642ff3b157318800357aeff8027b71913f7/22_0_2068_1654/master/2068.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=32b0b11b75bf18a660b02daa4836b631"
     },
     {
-      "id": "story-21",
+      "id": "story-22",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -244,7 +255,7 @@
       "image": null
     },
     {
-      "id": "story-22",
+      "id": "story-23",
       "league": "Ligue 1",
       "dot": "#B8D4E8",
       "source": "BBC Sport",
@@ -253,17 +264,6 @@
       "excerpt": "Montrose express \"extreme disappointment\" after Blair Lyons was banned for 10 matches for alleged use…",
       "link": "https://www.bbc.co.uk/sport/football/articles/c6regeznjvpdo?at_medium=RSS&amp;at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1ff/live/3f4a2fe0-fb09-11f1-a65e-c357c97eeb8b.jpg"
-    },
-    {
-      "id": "story-23",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 18",
-      "headline": "Premier League team news: predicted lineups for the weekend action",
-      "excerpt": "<p>Liverpool host Tottenham at Anfield on Saturday while Manchester United travel to leaders Arsenal on…",
-      "link": "https://www.theguardian.com/football/2026/dec/18/premier-league-team-news-predicted-lineups-for-the-weekend-action",
-      "image": "https://i.guim.co.uk/img/media/49e82cec59d709cc729924f5b0b0d0df02a871dc/373_0_2962_2369/master/2962.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7859ae66b2d156f51ba93d9b98240f2a"
     }
   ],
   "scoreboard": [
@@ -276,6 +276,16 @@
       "away": "FC Internazionale Milano",
       "homeScore": 1,
       "awayScore": 5
+    },
+    {
+      "id": "score-565894",
+      "league": "Bundesliga",
+      "dot": "#FFC469",
+      "time": "Dec 18",
+      "home": "FC Bayern München",
+      "away": "SV Werder Bremen",
+      "homeScore": 2,
+      "awayScore": 0
     },
     {
       "id": "score-558482",
