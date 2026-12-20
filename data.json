@@ -1,19 +1,85 @@
 {
-  "updatedAt": "2026-12-20T01:52:51.218Z",
+  "updatedAt": "2026-12-20T07:11:14.253Z",
   "hero": {
     "id": "story-0",
     "league": "Football",
     "dot": "#AFC4AC",
-    "source": "talkSPORT",
+    "source": "BBC Sport",
     "time": "Dec 20",
-    "headline": "Anthony Cacace edges Nick Ball in Belfast barnburner as full scorecards revealed for WBA world title fight",
-    "excerpt": "",
-    "link": "https://talksport.com/boxing/4777800/anthony-cacace-nick-ball-fight-result-scorecards-wba-welterweight/",
-    "image": null
+    "headline": "Who am I? Plus today's other quizzes",
+    "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 20",
+      "headline": "Greaves set for Clemens clash with more history on line",
+      "excerpt": "Beau Greaves will take on Gabriel Clemens in the second round of the World Darts…",
+      "link": "https://www.skysports.com/darts/news/12040/13623746/beau-greaves-is-set-to-take-on-gabriel-clemens-in-the-second-round-of-the-world-darts-championship-at-alexandra-palace",
+      "image": null
+    },
+    {
+      "id": "story-2",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 20",
+      "headline": "talkSPORT tips – Best football bets and expert advice for Sunday 20 December",
+      "excerpt": "",
+      "link": "https://talksport.com/football/4776853/talksport-tips-football-sunday-20-december/",
+      "image": null
+    },
+    {
+      "id": "story-3",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "talkSPORT",
+      "time": "Dec 20",
+      "headline": "Arsenal vs Manchester United betting tips and predictions",
+      "excerpt": "",
+      "link": "https://talksport.com/betting/4775718/arsenal-vs-manchester-united-tips-predictions-2026/",
+      "image": null
+    },
+    {
+      "id": "story-4",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 20",
+      "headline": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "excerpt": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg"
+    },
+    {
+      "id": "story-5",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 20",
+      "headline": "December 20th - Open door twenty of the Sky Sports Advent Calendar",
+      "excerpt": "It's December 20th, what's behind the twentieth door of the Sky Sports Advent Calendar?",
+      "link": "https://www.skysports.com/watch/video/13624829/ssn-advent-calendar-day-20-digi",
+      "image": null
+    },
+    {
+      "id": "story-6",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 20",
+      "headline": "Anthony Cacace edges Nick Ball in Belfast barnburner as full scorecards revealed for WBA world title fight",
+      "excerpt": "",
+      "link": "https://talksport.com/boxing/4777800/anthony-cacace-nick-ball-fight-result-scorecards-wba-welterweight/",
+      "image": null
+    },
+    {
+      "id": "story-7",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -24,7 +90,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f8b/live/8fed6fc0-fc03-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-2",
+      "id": "story-8",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -35,7 +101,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edd0/live/622ab520-fc08-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "story-3",
+      "id": "story-9",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -46,7 +112,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44b3/live/75314cf0-fc04-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "story-4",
+      "id": "story-10",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -57,7 +123,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee7/live/2ab143f0-fbec-11f1-8dc0-6d86132c68dd.jpg"
     },
     {
-      "id": "story-5",
+      "id": "story-11",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -68,7 +134,7 @@
       "image": null
     },
     {
-      "id": "story-6",
+      "id": "story-12",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -79,7 +145,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-13",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -90,7 +156,7 @@
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pv6sf0.jpg"
     },
     {
-      "id": "story-8",
+      "id": "story-14",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -101,7 +167,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6820/live/fc563ec0-fbe1-11f1-8a11-ef5424b11305.png"
     },
     {
-      "id": "story-9",
+      "id": "story-15",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -112,7 +178,7 @@
       "image": null
     },
     {
-      "id": "story-10",
+      "id": "story-16",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -123,7 +189,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd8c/live/58424ef0-fbe1-11f1-8a11-ef5424b11305.jpg"
     },
     {
-      "id": "story-11",
+      "id": "story-17",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -134,7 +200,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg"
     },
     {
-      "id": "story-12",
+      "id": "story-18",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -145,7 +211,7 @@
       "image": "https://i.guim.co.uk/img/media/bfdd5bc96169cf55e2ea429a99f15e3883481fb1/417_0_4170_3336/master/4170.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=15bfd19f566a51fa8a147749540385b2"
     },
     {
-      "id": "story-13",
+      "id": "story-19",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -156,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-14",
+      "id": "story-20",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -167,7 +233,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg"
     },
     {
-      "id": "story-15",
+      "id": "story-21",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -178,7 +244,7 @@
       "image": "https://i.guim.co.uk/img/media/970c14047b5e5cce5cb68f41e2539f3d2a41a155/264_0_3600_2880/master/3600.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=952b66fbd2e2613c1ddc838c9a0ffdfb"
     },
     {
-      "id": "story-16",
+      "id": "story-22",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "talkSPORT",
@@ -189,7 +255,7 @@
       "image": null
     },
     {
-      "id": "story-17",
+      "id": "story-23",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "The Guardian",
@@ -198,72 +264,6 @@
       "excerpt": "<ul><li><p>Rotherham turn to McClaren after sacking Alex Bruce</p></li><li><p>65-year-old manager is club’s head of football</p></li></ul><p>Steve McClaren,…",
       "link": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
       "image": "https://i.guim.co.uk/img/media/872d785542bf19fc935f7a2e483cc8684b819590/57_0_1879_1503/master/1879.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=df9c155bfa9b66cf2e455fbdd731ee86"
-    },
-    {
-      "id": "story-18",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 19",
-      "headline": "Steve McClaren returns to management at lowest-placed EFL club as head coach sacked",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4777809/steve-mcclaren-managerial-return-rotherham-united-alex-bruce-sacked/",
-      "image": null
-    },
-    {
-      "id": "story-19",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 19",
-      "headline": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
-      "excerpt": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbe4/live/404f4820-fbeb-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "id": "story-20",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "BBC Sport",
-      "time": "Dec 19",
-      "headline": "McClaren takes interim charge of Rotherham after Bruce sacking",
-      "excerpt": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png"
-    },
-    {
-      "id": "story-21",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 19",
-      "headline": "Liverpool deserved win in 'high-level' game - Iraola",
-      "excerpt": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7ad/live/d65a9b50-fbe9-11f1-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "id": "story-22",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 19",
-      "headline": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
-      "excerpt": "",
-      "link": "https://www.skysports.com/football/news/12040/13625687/xxxx-premier-league-hits-and-misses",
-      "image": null
-    },
-    {
-      "id": "story-23",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 19",
-      "headline": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-      "excerpt": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture,…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg"
     }
   ],
   "scoreboard": [
