@@ -1,19 +1,30 @@
 {
-  "updatedAt": "2026-12-20T23:56:50.359Z",
+  "updatedAt": "2026-12-21T03:29:13.766Z",
   "hero": {
     "id": "story-0",
-    "league": "La Liga",
-    "dot": "#E3B4F5",
-    "source": "The Guardian",
-    "time": "Dec 20",
-    "headline": "European football: Mbappé scores twice in Real Madrid win, loanee scores penalty at parent club",
-    "excerpt": "<ul><li><p>Frenchman now on 25 goals for season as Real Madrid win</p></li><li><p>Freiburg go second in Germany,…",
-    "link": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
-    "image": "https://i.guim.co.uk/img/media/a22246e08087e707a7fa00da27a887a4095c8135/1156_0_2402_1922/master/2402.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=02e6088256c7b64cd67d3bf4d050c6a2"
+    "league": "Premier League",
+    "dot": "#9CC0F0",
+    "source": "BBC Sport",
+    "time": "Dec 21",
+    "headline": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+    "excerpt": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding…",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b0/live/fbb73200-fcc5-11f1-83aa-1be806eb3ef7.jpg"
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "La Liga",
+      "dot": "#E3B4F5",
+      "source": "The Guardian",
+      "time": "Dec 20",
+      "headline": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+      "excerpt": "<ul><li><p>Frenchman now on 25 goals for season as Real Madrid win</p></li><li><p>Freiburg go second in Germany;…",
+      "link": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+      "image": "https://i.guim.co.uk/img/media/a22246e08087e707a7fa00da27a887a4095c8135/1156_0_2402_1922/master/2402.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=02e6088256c7b64cd67d3bf4d050c6a2"
+    },
+    {
+      "id": "story-2",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -24,7 +35,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1736/live/00df1b00-fcce-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "story-2",
+      "id": "story-3",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -35,7 +46,7 @@
       "image": null
     },
     {
-      "id": "story-3",
+      "id": "story-4",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -46,7 +57,7 @@
       "image": null
     },
     {
-      "id": "story-4",
+      "id": "story-5",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -57,7 +68,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "story-5",
+      "id": "story-6",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -68,7 +79,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a770/live/18cd3a70-fcb1-11f1-be28-a1b0fc90eb15.png"
     },
     {
-      "id": "story-6",
+      "id": "story-7",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -79,7 +90,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-8",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -90,7 +101,7 @@
       "image": "https://i.guim.co.uk/img/media/6aedff1e5bab4e3fdc05ec5a5ed13780f7ca60e1/219_0_4169_3335/master/4169.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=655b55b146e3ff7163a30fa719311f33"
     },
     {
-      "id": "story-8",
+      "id": "story-9",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -101,7 +112,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d2f/live/d0d80390-fcaf-11f1-be28-a1b0fc90eb15.jpg"
     },
     {
-      "id": "story-9",
+      "id": "story-10",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -112,7 +123,7 @@
       "image": null
     },
     {
-      "id": "story-10",
+      "id": "story-11",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -123,7 +134,7 @@
       "image": null
     },
     {
-      "id": "story-11",
+      "id": "story-12",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -134,7 +145,7 @@
       "image": "https://i.guim.co.uk/img/media/e70da7012c4fad22ba2aa633ce943a89c0f654bc/418_0_3257_2605/master/3257.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ebdc1eb2a6354b8f61a12775a2b285bd"
     },
     {
-      "id": "story-12",
+      "id": "story-13",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -145,7 +156,7 @@
       "image": null
     },
     {
-      "id": "story-13",
+      "id": "story-14",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -156,7 +167,7 @@
       "image": null
     },
     {
-      "id": "story-14",
+      "id": "story-15",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -167,7 +178,7 @@
       "image": null
     },
     {
-      "id": "story-15",
+      "id": "story-16",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -178,7 +189,7 @@
       "image": null
     },
     {
-      "id": "story-16",
+      "id": "story-17",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -189,7 +200,7 @@
       "image": "https://i.guim.co.uk/img/media/4676574e32bd47f56d08ad89b4b7c882f3e257a6/646_0_6456_5165/master/6456.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3c727939618906308833ed929e809fb1"
     },
     {
-      "id": "story-17",
+      "id": "story-18",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -200,7 +211,7 @@
       "image": null
     },
     {
-      "id": "story-18",
+      "id": "story-19",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -211,7 +222,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4044/live/a25796e0-fcb7-11f1-95bb-413e7878ef9a.jpg"
     },
     {
-      "id": "story-19",
+      "id": "story-20",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -222,7 +233,7 @@
       "image": null
     },
     {
-      "id": "story-20",
+      "id": "story-21",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -233,7 +244,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-21",
+      "id": "story-22",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -244,7 +255,7 @@
       "image": null
     },
     {
-      "id": "story-22",
+      "id": "story-23",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -253,17 +264,6 @@
       "excerpt": "Arsenal manager Mikel Arteta feels his side were \"too open\" and \"missed huge chances\" in…",
       "link": "https://www.bbc.co.uk/sport/football/videos/cm0rrw1znypwo?at_medium=RSS&amp;at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/70a1/live/36abe1b0-fcaa-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "story-23",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 20",
-      "headline": "'The team is alive' - Pochettino on Arsenal defeat",
-      "excerpt": "Manchester United manager Mauricio Pochettino says there were \"a lot of positives\" and believes \"the…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c7dc/live/56a7f870-fca8-11f1-83aa-1be806eb3ef7.jpg"
     }
   ],
   "scoreboard": [
@@ -276,6 +276,26 @@
       "away": "Real Madrid CF",
       "homeScore": 0,
       "awayScore": 3
+    },
+    {
+      "id": "score-558483",
+      "league": "Serie A",
+      "dot": "#A9E6A0",
+      "time": "Dec 20",
+      "home": "Atalanta BC",
+      "away": "SSC Napoli",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "id": "score-565893",
+      "league": "Bundesliga",
+      "dot": "#FFC469",
+      "time": "Dec 20",
+      "home": "FC Schalke 04",
+      "away": "Borussia Mönchengladbach",
+      "homeScore": 2,
+      "awayScore": 1
     },
     {
       "id": "score-564789",
@@ -298,34 +318,14 @@
       "awayScore": 0
     },
     {
-      "id": "score-560699",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
+      "id": "score-558485",
+      "league": "Serie A",
+      "dot": "#A9E6A0",
       "time": "Dec 20",
-      "home": "Arsenal FC",
-      "away": "Manchester United FC",
-      "homeScore": 3,
-      "awayScore": 2
-    },
-    {
-      "id": "score-564794",
-      "league": "La Liga",
-      "dot": "#E3B4F5",
-      "time": "Dec 20",
-      "home": "RC Celta de Vigo",
-      "away": "Club Atlético de Madrid",
+      "home": "Genoa CFC",
+      "away": "Udinese Calcio",
       "homeScore": 0,
       "awayScore": 2
-    },
-    {
-      "id": "score-560693",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "time": "Dec 20",
-      "home": "Brighton & Hove Albion FC",
-      "away": "Ipswich Town FC",
-      "homeScore": 4,
-      "awayScore": 0
     }
   ]
 }
