@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-22T02:05:51.105Z",
+  "updatedAt": "2026-12-22T08:45:15.970Z",
   "hero": {
     "id": "story-0",
-    "league": "Premier League",
-    "dot": "#9CC0F0",
+    "league": "Football",
+    "dot": "#AFC4AC",
     "source": "BBC Sport",
     "time": "Dec 22",
-    "headline": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-    "excerpt": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on…",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&amp;at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c086/live/f83a0630-fd96-11f1-bffd-33d8b8a4049a.jpg"
+    "headline": "Neymar extends contract with Santos",
+    "excerpt": "Neymar ends speculation about his future by signing a new contract until December 2027 with…",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72b/live/895b7c70-fddd-11f1-b2ba-512104b4ad08.jpg"
   },
   "topStories": [
     {
@@ -18,13 +18,189 @@
       "dot": "#9CC0F0",
       "source": "BBC Sport",
       "time": "Dec 22",
-      "headline": "One rushed and one overturned - Aston Villa's red card chaos",
+      "headline": "Top for Christmas but will 2027 deliver for Boro?",
+      "excerpt": "Middlesbrough can enjoy Christmas at the top of the Championship, but will they get the…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21e0/live/27f6a460-fd37-11f1-bbf3-2f61110603a9.jpg"
+    },
+    {
+      "id": "story-2",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 22",
+      "headline": "When is Luke Littler&#8217;s next PDC World Championship match and who is he facing?",
+      "excerpt": "",
+      "link": "https://talksport.com/darts/4740283/luke-littler-next-match-pdc-world-championship-opponent-scott-williams/",
+      "image": null
+    },
+    {
+      "id": "story-3",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 22",
+      "headline": "Draper set to return in Australian Open qualifying",
+      "excerpt": "Jack Draper has been included in the qualifying entry list for the Australian Open with…",
+      "link": "https://www.skysports.com/tennis/news/12040/13626692/jack-draper-enters-australian-open-qualifying-as-former-british-no-1-eyes-return-from-long-injury-layoff-in-2027s-first-grand-slam",
+      "image": null
+    },
+    {
+      "id": "story-4",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 22",
+      "headline": "Rangers rule out Raskin sale in January - gossip",
+      "excerpt": "Rangers to keep star who was close to summer exit as former Aberdeen boss prepares…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv0llwzn5542o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cdf/live/017aad20-fdde-11f1-b462-6bbda1ac84cb.png"
+    },
+    {
+      "id": "story-5",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 22",
+      "headline": "Rooney to star in new BBC football quiz show",
+      "excerpt": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0319/live/7c7d2810-fd64-11f1-9a65-0bf1ce1069b4.jpg"
+    },
+    {
+      "id": "story-6",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "The Guardian",
+      "time": "Dec 22",
+      "headline": "The 100 best male footballers in the world 2026 – Nos 100-41",
+      "excerpt": "<p>Ayyoub Bouaddi, Yan Diomande and Donyell Malen are among positions 70-41 as we continue our…",
+      "link": "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+      "image": "https://i.guim.co.uk/img/media/ec5d57b2e69fce0463be519b77baa38ef6380b3d/0_0_1250_1000/master/1250.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bcbaa6e0879b7c5c9983563d35504666"
+    },
+    {
+      "id": "story-7",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "The Guardian",
+      "time": "Dec 22",
+      "headline": "The intense FA camps turning young ‘hobby referees’ into future professionals",
+      "excerpt": "<p>As governing body pushes for refereeing reshape, intense camps teach next generation skills and resilience…",
+      "link": "https://www.theguardian.com/football/2026/dec/22/football-association-referees-camp-premier-league",
+      "image": "https://i.guim.co.uk/img/media/d8a82fe243db013cdcb0ef6ef67fbbc8494f01f0/817_0_5234_4187/master/5234.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d9a614e6b8c941a4d278b5cc2fb5d091"
+    },
+    {
+      "id": "story-8",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 22",
+      "headline": "Podcast: Unsung Heroes to Superstars - the 2026 awards",
+      "excerpt": "Who deserves an award? Celebrating the best of Scotland's lower league legends in 2026.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pvkkm0?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvkkn5.jpg"
+    },
+    {
+      "id": "story-9",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 22",
+      "headline": "The teenager capped by three countries and tipped to replace Kane",
+      "excerpt": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg"
+    },
+    {
+      "id": "story-10",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 22",
+      "headline": "Patriots stun Chiefs in Monday night upset",
+      "excerpt": "Highlights from the Week 15 matchup between the New England Patriots and the Kansas City…",
+      "link": "https://www.skysports.com/watch/video/13626686/new-england-patriots-kansas-city-chiefs-nfl-highlights",
+      "image": null
+    },
+    {
+      "id": "story-11",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 22",
+      "headline": "Who am I? Plus today's other quizzes",
+      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+    },
+    {
+      "id": "story-12",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 22",
+      "headline": "talkSPORT tips – Best football bets and expert advice for Tuesday 22 December",
+      "excerpt": "",
+      "link": "https://talksport.com/football/4781140/talksport-tips-best-football-bets-tuesday-22-december/",
+      "image": null
+    },
+    {
+      "id": "story-13",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 22",
+      "headline": "Motor City set up New York final in WTGL after last-gasp LA win",
+      "excerpt": "Motor City Golf Club set up a clash against New York Golf Club in the…",
+      "link": "https://www.skysports.com/golf/news/12040/13626670/wtgl-motor-city-golf-club-to-play-new-york-golf-club-in-finals-after-brooke-henderson-putt-seals-win-in-los-angeles-semi-final",
+      "image": null
+    },
+    {
+      "id": "story-14",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 22",
+      "headline": "Patriots stun Chiefs as Mahomes suffers career-low night",
+      "excerpt": "Tommy DeVito threw a touchdown pass to Hunter Henry with just eight seconds remaining, capping…",
+      "link": "https://www.skysports.com/nfl/news/12040/13626668/new-england-patriots-stun-kansas-city-chiefs-as-tommy-devitos-late-touchdown-seals-dramatic-victory-over-patrick-mahomes",
+      "image": null
+    },
+    {
+      "id": "story-15",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 22",
+      "headline": "December 22nd - Open door twenty two of the Sky Sports Advent Calendar",
+      "excerpt": "It's December 22nd, what's behind the twenty second door of the Sky Sports Advent Calendar?",
+      "link": "https://www.skysports.com/watch/video/13624836/ssn-advent-calendar-day-22-digi",
+      "image": null
+    },
+    {
+      "id": "story-16",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 22",
+      "headline": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
+      "excerpt": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c086/live/f83a0630-fd96-11f1-bffd-33d8b8a4049a.jpg"
+    },
+    {
+      "id": "story-17",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 22",
+      "headline": "One rushed and one overturned - Aston Villa's red-card chaos",
       "excerpt": "They had one red card overturned - but were Aston Villa still unlucky to finish…",
       "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&amp;at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-2",
+      "id": "story-18",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -35,7 +211,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/30338d90-fd97-11f1-b462-6bbda1ac84cb.png"
     },
     {
-      "id": "story-3",
+      "id": "story-19",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -46,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-4",
+      "id": "story-20",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -57,7 +233,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e93/live/ced2b010-fd93-11f1-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-5",
+      "id": "story-21",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -68,7 +244,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d9f/live/b283fbd0-fd93-11f1-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "story-6",
+      "id": "story-22",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "talkSPORT",
@@ -79,7 +255,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-23",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -87,182 +263,6 @@
       "headline": "'That's an upset!' - DRAMA as Aspinall's darts collide before Rydz seals win",
       "excerpt": "Take a look at the late drama during Nathan Aspinall's clash against Callan Rydz, as…",
       "link": "https://www.skysports.com/watch/video/13626652/world-darts-championship-drama-as-nathan-aspinalls-darts-collide-before-callan-rydz-seals-win",
-      "image": null
-    },
-    {
-      "id": "story-8",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 21",
-      "headline": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
-      "excerpt": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d2e/live/3f08df20-fd90-11f1-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "story-9",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 21",
-      "headline": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-      "excerpt": "<ul><li><p>Premier League due to publish decision within 30 days</p></li><li><p>Date for verdict may be affected by…",
-      "link": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league",
-      "image": "https://i.guim.co.uk/img/media/8a0e3a338c8614db0d5b4fa65ef70e8e18af7912/665_119_4226_3380/master/4226.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9b03536c0687b58acc42e20d95d13a8f"
-    },
-    {
-      "id": "story-10",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 21",
-      "headline": "Archie Self reveals key changes made to go from zero confidence to world-class World Championship win",
-      "excerpt": "",
-      "link": "https://talksport.com/darts/4781937/archie-self-pdc-world-championship/",
-      "image": null
-    },
-    {
-      "id": "story-11",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "101 Great Goals",
-      "time": "Dec 21",
-      "headline": "Chelsea 0-2 Aston Villa: Alysson shines but Neville says winger should have been sent off",
-      "excerpt": "Villa are unbeaten in 12 Premier League games after beating Chelsea",
-      "link": "https://www.101greatgoals.com/football/premier-league/chelsea-aston-villa-report-result-goals-alysson-red-card/",
-      "image": "https://www.101greatgoals.com/wp-content/uploads/2026/10/3FX3FT3-1.jpg"
-    },
-    {
-      "id": "story-12",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 21",
-      "headline": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
-      "excerpt": "Gary Neville says Chelsea's inconsistency and defensive frailties once again proved to be their undoing…",
-      "link": "https://www.skysports.com/football/news/12040/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat",
-      "image": null
-    },
-    {
-      "id": "story-13",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 21",
-      "headline": "Papers: Man Utd set to revive interest in Premier League defender",
-      "excerpt": "The top stories and transfer rumours from Tuesday's newspapers...",
-      "link": "https://www.skysports.com/football/news/12040/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
-      "image": null
-    },
-    {
-      "id": "story-14",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 21",
-      "headline": "Alysson scores twice as 10-man Villa beat Chelsea in chaotic contest",
-      "excerpt": "Highlights from the Premier League match between Chelsea and Aston Villa.",
-      "link": "https://www.skysports.com/watch/video/13626646/chelsea-0-2-aston-villa-premier-league-highlights",
-      "image": null
-    },
-    {
-      "id": "story-15",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 21",
-      "headline": "17-year-old Self sets Worlds alight again with Aspinall latest seed to fall",
-      "excerpt": "Seventeen-year-old prodigy Archie Self came up with a tie-break 3-2 victory over Joe Hunt to…",
-      "link": "https://www.skysports.com/darts/news/12040/13626533/world-darts-championship-archie-self-sets-alexandra-palace-alight-again-as-nathan-aspinall-becomes-latest-seed-to-be-eliminated",
-      "image": null
-    },
-    {
-      "id": "story-16",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "101 Great Goals",
-      "time": "Dec 21",
-      "headline": "Which Premier League matches are live on Sky Sports and TNT Sports on Boxing Day?",
-      "excerpt": "The lowdown on the Boxing Day Premier League TV schedule",
-      "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-football-on-tv-games-live-sky-sports-tnt-fixtures-schedule-teams-matches-christmas/",
-      "image": null
-    },
-    {
-      "id": "story-17",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 21",
-      "headline": "Alysson’s double punishes Chelsea before red-card chaos engulfs Aston Villa",
-      "excerpt": "<p>Emiliano Martínez made himself a lifelong villain with the Villans after saying the weather in…",
-      "link": "https://www.theguardian.com/football/2026/dec/21/chelsea-aston-villa-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/686fe6bf51ab2a80416ca11faea6ce2a8722a5b8/629_161_3465_2773/master/3465.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fbe9af5da99fc3ae0afee53c16f41456"
-    },
-    {
-      "id": "story-18",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 21",
-      "headline": "Why Joao Gomes sending off was not overturned as Villa later get VAR red card reprieve",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4781903/aston-villa-red-card-chelsea-var-emery/",
-      "image": null
-    },
-    {
-      "id": "story-19",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 21",
-      "headline": "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red",
-      "excerpt": "Alysson scored twice before having his red card controversially overturned as 10-man Aston Villa won…",
-      "link": "https://www.skysports.com/football/chelsea-vs-aston-villa/report/559598",
-      "image": null
-    },
-    {
-      "id": "story-20",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 21",
-      "headline": "'A star is born!' - Ally Pally erupts as Self seals epic win with RIDICULOUS final leg!",
-      "excerpt": "Take a look as Archie Self sealed an epic comeback victory against Joe Hunt, with…",
-      "link": "https://www.skysports.com/watch/video/13626631/world-darts-championships-ally-pally-erupts-as-archive-self-seals-epic-comeback-in-thriller-against-joe-hunt",
-      "image": null
-    },
-    {
-      "id": "story-21",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 21",
-      "headline": "Football Daily",
-      "excerpt": "Are United improving or were Arsenal just bad? And does bottom at Christmas matter?",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pvhhhd?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvhhkn.jpg"
-    },
-    {
-      "id": "story-22",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 21",
-      "headline": "Man City appeal hearing concludes with outcome expected in January",
-      "excerpt": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg"
-    },
-    {
-      "id": "story-23",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 21",
-      "headline": "Man City appeal hearing update as football holds it&#8217;s breath on seismic verdict",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4765271/man-city-guilty-appeal-hearing-date/",
       "image": null
     }
   ],
