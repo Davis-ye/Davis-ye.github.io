@@ -1,19 +1,107 @@
 {
-  "updatedAt": "2026-12-23T01:32:25.564Z",
+  "updatedAt": "2026-12-23T07:46:23.343Z",
   "hero": {
     "id": "story-0",
-    "league": "Premier League",
-    "dot": "#9CC0F0",
-    "source": "BBC Sport",
+    "league": "Football",
+    "dot": "#AFC4AC",
+    "source": "Sky Sports",
     "time": "Dec 23",
-    "headline": "Ruiz leaves Brighton after only four months",
-    "excerpt": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the…",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&amp;at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg"
+    "headline": "Pope retained in Test squad for rest of SA series",
+    "excerpt": "England have retained Ollie Pope for the remainder of their Test series against South Africa.",
+    "link": "https://www.skysports.com/cricket/news/12040/13626971/ollie-pope-retained-in-england-test-squad-for-remainder-of-south-africa-series",
+    "image": null
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 23",
+      "headline": "Flagg scores 29 points to seal win over Warriors",
+      "excerpt": "Cooper Flagg marked his 20th birthday with 29 points, seven rebounds and seven assists as…",
+      "link": "https://www.skysports.com/basketball/news/12040/13626963/nba-cooper-flagg-leads-dallas-mavericks-to-victory-over-golden-state-warriors-with-29-points-as-steph-curry-sits-out",
+      "image": null
+    },
+    {
+      "id": "story-2",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 23",
+      "headline": "Who am I? Plus today's other quizzes",
+      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+    },
+    {
+      "id": "story-3",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 23",
+      "headline": "talkSPORT tips – Best football bets and expert advice for Wednesday 23 December",
+      "excerpt": "",
+      "link": "https://talksport.com/football/4782756/talksport-tips-wednesday-23-december/",
+      "image": null
+    },
+    {
+      "id": "story-4",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 23",
+      "headline": "'What happened to us can happen today' -  Man Utd's relegation warning",
+      "excerpt": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "story-5",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 23",
+      "headline": "Wilson seals win for New York in feisty first WTGL Final",
+      "excerpt": "Yana Wilson brought the energy, a touch of sass and, most importantly, an 18-foot par…",
+      "link": "https://www.skysports.com/golf/news/12040/13626955/wtgl-yana-wilson-secures-victory-for-new-york-over-motor-city-in-feisty-start-to-finals",
+      "image": null
+    },
+    {
+      "id": "story-6",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 23",
+      "headline": "Van Barneveld sends warning to Ally Pally hopefuls | 'I can still do damage!'",
+      "excerpt": "Raymond van Barneveld insists he can still &#8216;do some damage&#8217; at the World Darts Championship,…",
+      "link": "https://www.skysports.com/darts/news/12040/13626874/world-darts-championship-raymond-van-barneveld-warns-he-can-still-do-damage-to-worlds-best-after-reaching-third-round",
+      "image": null
+    },
+    {
+      "id": "story-7",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 23",
+      "headline": "Cameron: I've earned my spot as one of the pound-for-pound best",
+      "excerpt": "Chantelle Cameron believes she has cemented her place as one the best fighters pound-for-pound in…",
+      "link": "https://www.skysports.com/boxing/news/12040/13626891/chantelle-cameron-ive-earned-my-spot-as-one-of-the-pound-for-pound-best-now-whatever-mayer-does-i-can-do-better",
+      "image": null
+    },
+    {
+      "id": "story-8",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 23",
+      "headline": "Ruiz leaves Brighton after only four months",
+      "excerpt": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg"
+    },
+    {
+      "id": "story-9",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -24,7 +112,7 @@
       "image": null
     },
     {
-      "id": "story-2",
+      "id": "story-10",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -35,7 +123,7 @@
       "image": null
     },
     {
-      "id": "story-3",
+      "id": "story-11",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -46,7 +134,7 @@
       "image": null
     },
     {
-      "id": "story-4",
+      "id": "story-12",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -57,7 +145,7 @@
       "image": null
     },
     {
-      "id": "story-5",
+      "id": "story-13",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -68,7 +156,18 @@
       "image": null
     },
     {
-      "id": "story-6",
+      "id": "story-14",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 22",
+      "headline": "'I'm coming for you, enjoy your Christmas dinner!' - Smith's message for Zonneveld",
+      "excerpt": "Ross Smith had a message for his third round opponent at the World Championship, Niels…",
+      "link": "https://www.skysports.com/watch/video/13626932/world-darts-championship-ross-smiths-message-for-niels-zonneveld",
+      "image": null
+    },
+    {
+      "id": "story-15",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -79,7 +178,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-16",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "talkSPORT",
@@ -90,7 +189,7 @@
       "image": null
     },
     {
-      "id": "story-8",
+      "id": "story-17",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -101,7 +200,7 @@
       "image": "https://i.guim.co.uk/img/media/10b110367433e8304760ed712257378fce558143/1151_235_2765_2212/master/2765.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fc39dc59f488fd9a82dae54d7cce9495"
     },
     {
-      "id": "story-9",
+      "id": "story-18",
       "league": "Serie A",
       "dot": "#A9E6A0",
       "source": "The Guardian",
@@ -112,7 +211,7 @@
       "image": "https://i.guim.co.uk/img/media/88ec75611f16b142d6d0eac6137639b718279cdb/251_0_2088_1670/master/2088.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a302f1c06449802649b81090682c537d"
     },
     {
-      "id": "story-10",
+      "id": "story-19",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "talkSPORT",
@@ -123,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-11",
+      "id": "story-20",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -134,7 +233,7 @@
       "image": null
     },
     {
-      "id": "story-12",
+      "id": "story-21",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -145,7 +244,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6109/live/73aca990-fe45-11f1-a1c3-f32b9e31c188.jpg"
     },
     {
-      "id": "story-13",
+      "id": "story-22",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -156,7 +255,7 @@
       "image": null
     },
     {
-      "id": "story-14",
+      "id": "story-23",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -165,105 +264,6 @@
       "excerpt": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan…",
       "link": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&amp;at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ff/live/6893cb20-fe49-11f1-b462-6bbda1ac84cb.png"
-    },
-    {
-      "id": "story-15",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 22",
-      "headline": "England assistant Anthony Barry in talks to become Ipswich manager",
-      "excerpt": "<ul><li><p>Barry closes in on first senior managerial role</p></li><li><p>Gary O’Neil was sacked after 4-0 loss by…",
-      "link": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
-      "image": "https://i.guim.co.uk/img/media/7f58a61c0d668dfc930f476b219866f8ee75ddbb/507_276_3787_3029/master/3787.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=805176d0b40288c134a1c59a407b8778"
-    },
-    {
-      "id": "story-16",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 22",
-      "headline": "Chelsea told to re-sign former player who made one Premier League appearance for them",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4783704/chelsea-told-resign-ethan-ampadu/",
-      "image": null
-    },
-    {
-      "id": "story-17",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 22",
-      "headline": "Ipswich close to appointing England assistant Barry",
-      "excerpt": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg"
-    },
-    {
-      "id": "story-18",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 22",
-      "headline": "Man Utd consider move for England striker Toney",
-      "excerpt": "England striker Ivan Toney is one of the forwards Manchester United are looking at as…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5d/live/d65ac890-fe3d-11f1-956f-bf3173795f07.jpg"
-    },
-    {
-      "id": "story-19",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 22",
-      "headline": "Kerr to rejoin Chelsea - just six months after leaving",
-      "excerpt": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal -…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg"
-    },
-    {
-      "id": "story-20",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 22",
-      "headline": "Miles better? The running data that could help Premier League teams go the distance",
-      "excerpt": "<p>Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in…",
-      "link": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
-      "image": "https://i.guim.co.uk/img/media/6e5b0f723860d989f9ffe6caa39b7ded11f271e3/260_122_2096_1677/master/2096.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dfbc5f67dbc941a7960d480423e7f32a"
-    },
-    {
-      "id": "story-21",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 22",
-      "headline": "PL Predictions: How will your team fare on Boxing Day?",
-      "excerpt": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across…",
-      "link": "https://www.skysports.com/football/news/12040/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
-      "image": null
-    },
-    {
-      "id": "story-22",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 22",
-      "headline": "Simon Jordan defends Man City in fight against Premier League&#8217;s &#8216;unjust rules&#8217;",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4783612/simon-jordan-man-city-premier-league-rules/",
-      "image": null
-    },
-    {
-      "id": "story-23",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 22",
-      "headline": "'Unbelievable...an honour' - Athers reveals unexpected meeting with Mandela",
-      "excerpt": "Speaking on the Sky Sports Cricket Podcast, Michael Atherton opens up on his unexpected meeting…",
-      "link": "https://www.skysports.com/watch/video/13626897/sky-sports-cricket-podcast-michael-atherton-reveals-his-unexpected-meeting-with-nelson-mandela",
-      "image": null
     }
   ],
   "scoreboard": [
