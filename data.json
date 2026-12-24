@@ -1,19 +1,184 @@
 {
-  "updatedAt": "2026-12-24T14:28:19.328Z",
+  "updatedAt": "2026-12-24T20:08:19.499Z",
   "hero": {
     "id": "story-0",
-    "league": "Football",
-    "dot": "#AFC4AC",
-    "source": "The Guardian",
+    "league": "Premier League",
+    "dot": "#9CC0F0",
+    "source": "BBC Sport",
     "time": "Dec 24",
-    "headline": "The 100 best footballers of 2026: our football team are answering your questions – live",
-    "excerpt": "<p>The judges have had their say. Now it’s your turn. Marcus Christenson and Suzanne Wrack…",
-    "link": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team",
-    "image": "https://i.guim.co.uk/img/media/e2a6a4eebf8bc0e0e7d5df3ba77c6057a2b80884/0_0_2000_1600/master/2000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c748f6947a4ee196acedd5c09b308571"
+    "headline": "Arsenal back in for Vinicius Jr - Friday's gossip",
+    "excerpt": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's…",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&amp;at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png"
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 24",
+      "headline": "Draper to skip Australian Open as comeback delayed",
+      "excerpt": "Jack Draper has decided to skip the Australian Open in January as he continues his…",
+      "link": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
+      "image": null
+    },
+    {
+      "id": "story-2",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 24",
+      "headline": "World title challenger suffers horrific injury on Jake Paul vs Cedric Doumbe undercard",
+      "excerpt": "",
+      "link": "https://talksport.com/boxing/4788308/brook-sibrian-yokasta-valle-jake-paul-cedric-doumbe-undercard/",
+      "image": null
+    },
+    {
+      "id": "story-3",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Dec 24",
+      "headline": "Manchester United can look to rivals Forest for a sane recruitment strategy",
+      "excerpt": "<p>Midlands club settled on a clear plan after learning from past mistakes; the same shift…",
+      "link": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy",
+      "image": "https://i.guim.co.uk/img/media/49e43348c23180683e47ac000b0324aac0bd5454/137_0_3091_2473/master/3091.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2c67fb2246951f6261c2850d41301b9d"
+    },
+    {
+      "id": "story-4",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 24",
+      "headline": "Sinckler eligible for England at 2027 World Cup after joining Saracens",
+      "excerpt": "Kyle Sinckler has become eligible for England's Rugby World Cup campaign next year after signing…",
+      "link": "https://www.skysports.com/rugby-union/news/12040/13627319/england-rugby-union-kyle-sinckler-eligible-for-2027-world-cup-after-joining-saracens-from-french-club-toulon",
+      "image": null
+    },
+    {
+      "id": "story-5",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 24",
+      "headline": "Disciplined England target statement series win to end year of chaos",
+      "excerpt": "What a difference a year makes, eh?",
+      "link": "https://www.skysports.com/cricket/news/12040/13626927/england-enter-boxing-day-test-match-against-south-africa-eyeing-series-victory-after-year-of-complete-convulsion",
+      "image": null
+    },
+    {
+      "id": "story-6",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 24",
+      "headline": "'It's all emotions' - Hampden upset clouds Edinburgh derby calls",
+      "excerpt": "Hearts are strong favourites going into Sunday's meeting with Hibernian at Tynecastle, but recent Edinburgh…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwq66lr4y4l5o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec37/live/29782f90-ff8d-11f1-9dfe-497ae87e6995.jpg"
+    },
+    {
+      "id": "story-7",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 24",
+      "headline": "Jake Paul vs Cedric Doumbe LIVE: Results, updates and reaction",
+      "excerpt": "",
+      "link": "https://talksport.com/boxing/4784646/jake-paul-cedric-doumbe-live-results-updates-fight/",
+      "image": null
+    },
+    {
+      "id": "story-8",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 24",
+      "headline": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+      "excerpt": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg"
+    },
+    {
+      "id": "story-9",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 24",
+      "headline": "Where Anthony Joshua and Tyson Fury rank among all-time top 10 British heavyweight boxers",
+      "excerpt": "",
+      "link": "https://talksport.com/boxing/4772782/anthony-joshua-tyson-fury-best-british-heavyweights-lennox-lewis/",
+      "image": null
+    },
+    {
+      "id": "story-10",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Dec 24",
+      "headline": "David Moyes grapples with dysfunctional club as dark clouds gather at Everton",
+      "excerpt": "<p>Critics of the manager are clamouring for change but the smallest squad in the Premier…",
+      "link": "https://www.theguardian.com/football/2026/dec/24/david-moyes-everton-premier-league-the-friedkin-group",
+      "image": "https://i.guim.co.uk/img/media/6df6615176ac73e9530a06a8a0b99463631accfd/224_0_2237_1789/master/2237.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3ad222b7dc35c2a5e122b4bfc873a66d"
+    },
+    {
+      "id": "story-11",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 24",
+      "headline": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+      "excerpt": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png"
+    },
+    {
+      "id": "story-12",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 24",
+      "headline": "The big Boxing Day Scottish Premiership questions",
+      "excerpt": "The key talking points as 10 Scottish Premiership teams feature on Boxing Day, including top…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjy55yrk7r6zo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d24/live/2abde510-ff84-11f1-b462-6bbda1ac84cb.png"
+    },
+    {
+      "id": "story-13",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 24",
+      "headline": "Epic walk-ons, huge shocks and history making! - Memorable moments from Worlds so far",
+      "excerpt": "Take a look at some of the most memorable moments so far from the 2027…",
+      "link": "https://www.skysports.com/watch/video/13626521/world-darts-championship-memorable-moments-so-far-from-2027-tournament",
+      "image": null
+    },
+    {
+      "id": "story-14",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 24",
+      "headline": "WATCH: 25 moments from 2026 you need to see again",
+      "excerpt": "",
+      "link": "https://www.skysports.com/football/live-blog/12040/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+      "image": null
+    },
+    {
+      "id": "story-15",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 24",
+      "headline": "Sunday December 27 horse racing tips: Best bets at Kempton and Leopardstown",
+      "excerpt": "",
+      "link": "https://talksport.com/sport/4787638/sunday-december-horse-racing-tips-kempton-leopardstown/",
+      "image": null
+    },
+    {
+      "id": "story-16",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -24,7 +189,7 @@
       "image": null
     },
     {
-      "id": "story-2",
+      "id": "story-17",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -35,7 +200,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png"
     },
     {
-      "id": "story-3",
+      "id": "story-18",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -46,7 +211,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3b0/live/b80abf60-ff98-11f1-9dfe-497ae87e6995.jpg"
     },
     {
-      "id": "story-4",
+      "id": "story-19",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "101 Great Goals",
@@ -57,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-5",
+      "id": "story-20",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -68,7 +233,7 @@
       "image": null
     },
     {
-      "id": "story-6",
+      "id": "story-21",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -79,7 +244,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-22",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -90,180 +255,15 @@
       "image": null
     },
     {
-      "id": "story-8",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 24",
-      "headline": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
-      "excerpt": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg"
-    },
-    {
-      "id": "story-9",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 24",
-      "headline": "Price, Clayton, Aspinall? Why the mass exodus of star names at the Worlds?",
-      "excerpt": "'The seeds have not played well enough' - Sky Sports' pundit Mark Webster explains why…",
-      "link": "https://www.skysports.com/darts/news/12040/13627180/world-darts-championship-sky-sports-pundit-mark-webster-on-luke-littler-and-luke-humphries-and-he-explains-the-mass-exodus-of-star-names",
-      "image": null
-    },
-    {
-      "id": "story-10",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 24",
-      "headline": "Barry to remain with England as Ipswich move off",
-      "excerpt": "Anthony Barry will remain as England assistant manager after talks for him to become the…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg"
-    },
-    {
-      "id": "story-11",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 24",
-      "headline": "Wrexham boss warned about Ryan Reynolds and Rob Mac expectation amid topsy-turvy season",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4787650/wrexham-ryan-reynolds-rob-mac-ambition-promotion/",
-      "image": null
-    },
-    {
-      "id": "story-12",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 24",
-      "headline": "EFL latest: Tomasson appointed Norwich City boss until end of season",
-      "excerpt": "",
-      "link": "https://www.skysports.com/football/live-blog/12040/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "image": null
-    },
-    {
-      "id": "story-13",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 24",
-      "headline": "Patrick Dorgu eyed up for Serie A return two years after £30m Man United move",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4787871/patrick-dorgu-roma-transfer-man-united/",
-      "image": null
-    },
-    {
-      "id": "story-14",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 24",
-      "headline": "Everton thwarted in bid to sign Luis Suarez as David Moyes reveals Thierno Barry talks",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4787810/everton-thwarted-transfer-bid-luis-suarez/",
-      "image": null
-    },
-    {
-      "id": "story-15",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 24",
-      "headline": "Michael van Gerwen addresses fears he could withdraw from World Darts Championship",
-      "excerpt": "",
-      "link": "https://talksport.com/darts/4787444/van-gerwen-withdraw-world-championship-eye-condition/",
-      "image": null
-    },
-    {
-      "id": "story-16",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 24",
-      "headline": "EFL club get final green light to build £150m new stadium despite protest",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4787802/oxford-united-new-stadium-boost-local-protest-appeal-fail/",
-      "image": null
-    },
-    {
-      "id": "story-17",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 24",
-      "headline": "Moving the Goalposts | Brighton plot landmark women’s stadium with hope that ‘others follow suit’",
-      "excerpt": "<p>Legacy of battle for Amex ground has paved way for historic project that Seagulls will…",
-      "link": "https://www.theguardian.com/football/2026/dec/24/brighton-womens-stadium-moving-the-goalposts-newsletter",
-      "image": "https://i.guim.co.uk/img/media/b472e0a9dcfdeca96c1257d5569466af850f8a8a/2025_907_3270_2616/master/3270.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e8c440f3353873d305de0b12c3f69e8e"
-    },
-    {
-      "id": "story-18",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "BBC Sport",
-      "time": "Dec 24",
-      "headline": "Quiz: Can you guess our EFL festive footballers XI?",
-      "excerpt": "Can you guess our EFL Festive Footballer XI?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg"
-    },
-    {
-      "id": "story-19",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 24",
-      "headline": "Browns new stadium hits major $600m legal roadblock putting 2029 opening date in jeopardy",
-      "excerpt": "",
-      "link": "https://talksport.com/nfl/4787500/cleveland-browns-new-stadium-brook-park-public-funding-injunction/",
-      "image": null
-    },
-    {
-      "id": "story-20",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 24",
-      "headline": "Norwich appoint Tomasson until end of season after Clement’s cancer diagnosis",
-      "excerpt": "<ul><li><p>Tomasson has not worked since sacking by Sweden</p></li><li><p>He coached in Championship with Blackburn</p></li></ul><p>Norwich have appointed…",
-      "link": "https://www.theguardian.com/football/2026/dec/24/norwich-jon-dahl-tomasson-head-coach-philippe-clement-cancer",
-      "image": "https://i.guim.co.uk/img/media/2d988c81e2546c3b418b5b100fdb6d0c5a3683be/0_106_4672_3738/master/4672.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d1d990541e811cadea23f0def36c4062"
-    },
-    {
-      "id": "story-21",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 24",
-      "headline": "January transfer window: What every Premier League club needs",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4785312/what-every-club-needs-january-transfer/",
-      "image": null
-    },
-    {
-      "id": "story-22",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 24",
-      "headline": "Liverpool favour Fajardo as new technical director",
-      "excerpt": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg"
-    },
-    {
       "id": "story-23",
       "league": "Football",
       "dot": "#AFC4AC",
-      "source": "BBC Sport",
+      "source": "Sky Sports",
       "time": "Dec 24",
-      "headline": "Norwich appoint Tomasson head coach in Clement's absence",
-      "excerpt": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg"
+      "headline": "Price, Clayton, Aspinall... why the exodus of star names at the Worlds?",
+      "excerpt": "'The seeds have not played well enough' - Sky Sports' pundit Mark Webster explains why…",
+      "link": "https://www.skysports.com/darts/news/12040/13627180/world-darts-championship-sky-sports-pundit-mark-webster-on-luke-littler-and-luke-humphries-and-he-explains-the-mass-exodus-of-star-names",
+      "image": null
     }
   ],
   "scoreboard": []
