@@ -1,19 +1,63 @@
 {
-  "updatedAt": "2026-12-24T00:50:45.572Z",
+  "updatedAt": "2026-12-24T06:50:01.892Z",
   "hero": {
     "id": "story-0",
-    "league": "Premier League",
-    "dot": "#9CC0F0",
-    "source": "The Guardian",
-    "time": "Dec 23",
-    "headline": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
-    "excerpt": "<ul><li><p>Hoult had been diagnosed with stage four cancer</p></li><li><p>Baggies, Derby and Leicester pay tribute to star</p></li></ul><p>Russell…",
-    "link": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
-    "image": "https://i.guim.co.uk/img/media/ac264c354e74f087d86c6b2f785c41237146353a/0_0_1511_1208/master/1511.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=52ddbc2e1b33fd74314b1649b63f7f07"
+    "league": "Football",
+    "dot": "#AFC4AC",
+    "source": "BBC Sport",
+    "time": "Dec 24",
+    "headline": "Who am I? Plus today's other quizzes",
+    "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/crlyy454l2dlo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 24",
+      "headline": "Premier League cult heroes - tell us your stories",
+      "excerpt": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png"
+    },
+    {
+      "id": "story-2",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 24",
+      "headline": "The 2026 Formula 1 awards",
+      "excerpt": "Formula 1 crowned its 36th different and youngest world champion this year as Kimi Antonelli…",
+      "link": "https://www.skysports.com/f1/news/12040/13622670/f1-2026-awards-best-race-best-radio-biggest-shock-best-grid-walk-moment-and-more-from-this-season-in-formula-1",
+      "image": null
+    },
+    {
+      "id": "story-3",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Dec 24",
+      "headline": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
+      "excerpt": "<ul><li><p>Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait</p></li><li><p>Former Socceroos and Tottenham…",
+      "link": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty",
+      "image": "https://i.guim.co.uk/img/media/eb15043e85f0bd25a9885b16fa3be957dc510300/613_0_3333_2667/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=32422a3cafa30c6ff113ccb320fbbbca"
+    },
+    {
+      "id": "story-4",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Dec 23",
+      "headline": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+      "excerpt": "<ul><li><p>Hoult had been diagnosed with stage four cancer</p></li><li><p>Baggies, Derby and Leicester pay tribute to star</p></li></ul><p>Russell…",
+      "link": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+      "image": "https://i.guim.co.uk/img/media/ac264c354e74f087d86c6b2f785c41237146353a/0_0_1511_1208/master/1511.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=52ddbc2e1b33fd74314b1649b63f7f07"
+    },
+    {
+      "id": "story-5",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "talkSPORT",
@@ -24,7 +68,7 @@
       "image": null
     },
     {
-      "id": "story-2",
+      "id": "story-6",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -35,7 +79,7 @@
       "image": null
     },
     {
-      "id": "story-3",
+      "id": "story-7",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -46,7 +90,7 @@
       "image": "https://i.guim.co.uk/img/media/f4f89413c9659fea46ebd93e47f8138fe72a08c9/282_0_3111_2489/master/3111.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fb388e253dd60e8899d29232e1dd62ee"
     },
     {
-      "id": "story-4",
+      "id": "story-8",
       "league": "La Liga",
       "dot": "#E3B4F5",
       "source": "talkSPORT",
@@ -57,7 +101,7 @@
       "image": null
     },
     {
-      "id": "story-5",
+      "id": "story-9",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -68,7 +112,7 @@
       "image": null
     },
     {
-      "id": "story-6",
+      "id": "story-10",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -79,7 +123,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-11",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -90,7 +134,7 @@
       "image": null
     },
     {
-      "id": "story-8",
+      "id": "story-12",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -101,7 +145,7 @@
       "image": null
     },
     {
-      "id": "story-9",
+      "id": "story-13",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -112,7 +156,7 @@
       "image": null
     },
     {
-      "id": "story-10",
+      "id": "story-14",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -123,7 +167,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg"
     },
     {
-      "id": "story-11",
+      "id": "story-15",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -134,7 +178,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png"
     },
     {
-      "id": "story-12",
+      "id": "story-16",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -145,7 +189,7 @@
       "image": null
     },
     {
-      "id": "story-13",
+      "id": "story-17",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -156,7 +200,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg"
     },
     {
-      "id": "story-14",
+      "id": "story-18",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -167,7 +211,7 @@
       "image": null
     },
     {
-      "id": "story-15",
+      "id": "story-19",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "talkSPORT",
@@ -178,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-16",
+      "id": "story-20",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -189,7 +233,7 @@
       "image": null
     },
     {
-      "id": "story-17",
+      "id": "story-21",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -200,7 +244,7 @@
       "image": null
     },
     {
-      "id": "story-18",
+      "id": "story-22",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -211,7 +255,7 @@
       "image": null
     },
     {
-      "id": "story-19",
+      "id": "story-23",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -220,50 +264,6 @@
       "excerpt": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr…",
       "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&amp;at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg"
-    },
-    {
-      "id": "story-20",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 23",
-      "headline": "Cody Gakpo divides opinion but he is a very effective player for Liverpool",
-      "excerpt": "<p>The forward has never felt like a main character but his display against Spurs was…",
-      "link": "https://www.theguardian.com/football/2026/dec/23/cody-gakpo-liverpool-spurs-forward-player",
-      "image": "https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8baabfd096748969234f3798ecf3f44b"
-    },
-    {
-      "id": "story-21",
-      "league": "Serie A",
-      "dot": "#A9E6A0",
-      "source": "Sky Sports",
-      "time": "Dec 23",
-      "headline": "Audition time - can 'matured' Richardson revive NFL career?",
-      "excerpt": "Anthony Richardson wants to be the future of the Indianapolis Colts. For the purposes of…",
-      "link": "https://www.skysports.com/nfl/news/12040/13627095/the-indianapolis-colts-need-anthony-richardson-to-be-success-as-they-seek-quarterback-solution-says-neil-reynolds",
-      "image": null
-    },
-    {
-      "id": "story-22",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 23",
-      "headline": "Cristiano Ronaldo moves a step closer to 1,000 goals and wins trophy he&#8217;s never won before",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4786485/cristiano-ronaldo-closes-on-goal-milestone-win-trophy/",
-      "image": null
-    },
-    {
-      "id": "story-23",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 23",
-      "headline": "Who are these Premier League stars backing to win Worlds?",
-      "excerpt": "Mason Mount, Phil Foden and more give their predictions for who they think will win…",
-      "link": "https://www.skysports.com/watch/video/13627136/world-darts-championship-who-are-these-premier-league-stars-backing-to-win-sid-waddell-trophy",
-      "image": null
     }
   ],
   "scoreboard": []
