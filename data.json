@@ -1,19 +1,206 @@
 {
-  "updatedAt": "2026-12-23T20:43:08.542Z",
+  "updatedAt": "2026-12-24T00:50:45.572Z",
   "hero": {
     "id": "story-0",
-    "league": "Football",
-    "dot": "#AFC4AC",
-    "source": "talkSPORT",
+    "league": "Premier League",
+    "dot": "#9CC0F0",
+    "source": "The Guardian",
     "time": "Dec 23",
-    "headline": "Wrexham boosted by return of £2m forward in transfer bombshell",
-    "excerpt": "",
-    "link": "https://talksport.com/football/4786227/wrexham-boost-davis-keillor-dunn-return-transfer/",
-    "image": null
+    "headline": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+    "excerpt": "<ul><li><p>Hoult had been diagnosed with stage four cancer</p></li><li><p>Baggies, Derby and Leicester pay tribute to star</p></li></ul><p>Russell…",
+    "link": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+    "image": "https://i.guim.co.uk/img/media/ac264c354e74f087d86c6b2f785c41237146353a/0_0_1511_1208/master/1511.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=52ddbc2e1b33fd74314b1649b63f7f07"
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "talkSPORT",
+      "time": "Dec 23",
+      "headline": "‘Do it’ &#8211; Man United told £50m star is the perfect Bruno Fernandes replacement",
+      "excerpt": "",
+      "link": "https://talksport.com/football/4787306/bruno-fernandes-nico-paz-manchester-united-transfers/",
+      "image": null
+    },
+    {
+      "id": "story-2",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 23",
+      "headline": "Barkley's season over after being placed on injured reserve by Eagles",
+      "excerpt": "",
+      "link": "https://www.skysports.com/nfl/live-blog/12040/13572639/nfl-news-trades-injuries-and-rumours-latest-updates-and-highlights-from-2026-pre-season-regular-season-playoffs-and-super-bowl",
+      "image": null
+    },
+    {
+      "id": "story-3",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Dec 23",
+      "headline": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+      "excerpt": "<p>The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at…",
+      "link": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+      "image": "https://i.guim.co.uk/img/media/f4f89413c9659fea46ebd93e47f8138fe72a08c9/282_0_3111_2489/master/3111.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fb388e253dd60e8899d29232e1dd62ee"
+    },
+    {
+      "id": "story-4",
+      "league": "La Liga",
+      "dot": "#E3B4F5",
+      "source": "talkSPORT",
+      "time": "Dec 23",
+      "headline": "Real Madrid star goes undercover at darts dressed with Grinch fancy dress",
+      "excerpt": "",
+      "link": "https://talksport.com/darts/4787157/world-darts-championship-dean-huijsen-real-madrid-undercover-grinch/",
+      "image": null
+    },
+    {
+      "id": "story-5",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 23",
+      "headline": "World Darts Championship: Latest results and confirmed third-round schedule",
+      "excerpt": "Latest fixtures, results and day-by-day schedule at the 2026/27 World Darts Championship, live from the…",
+      "link": "https://www.skysports.com/darts/news/12040/13622245/world-darts-championship-2027-schedule-fixtures-results-and-order-of-play-from-alexandra-palace-as-luke-littler-defends-title",
+      "image": null
+    },
+    {
+      "id": "story-6",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "Sky Sports",
+      "time": "Dec 23",
+      "headline": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
+      "excerpt": "The top stories and transfer rumours from Thursday's newspapers...",
+      "link": "https://www.skysports.com/football/news/12040/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
+      "image": null
+    },
+    {
+      "id": "story-7",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 23",
+      "headline": "EFL club sign Edu’s son two months after shock appointment",
+      "excerpt": "",
+      "link": "https://talksport.com/football/4786849/edu-gaspars-son-joins-northampton-town/",
+      "image": null
+    },
+    {
+      "id": "story-8",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 23",
+      "headline": "Van Gerwen battles past Barry as FOUR seeds make shock Ally Pally exits",
+      "excerpt": "Michael van Gerwen claimed a battling 3-1 victory over Keane Barry to reach the third…",
+      "link": "https://www.skysports.com/darts/news/12040/13627120/world-darts-championship-michael-van-gerwen-battles-past-keane-barry-as-more-seeds-make-shock-exits-at-alexandra-palace",
+      "image": null
+    },
+    {
+      "id": "story-9",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 23",
+      "headline": "Woods could play extended PGA Tour schedule after taking up exemption",
+      "excerpt": "Tiger Woods is to use his top-25 career money exemption to play on the PGA…",
+      "link": "https://www.skysports.com/golf/news/12040/13627158/tiger-woods-could-play-extended-pga-tour-schedule-in-2027-after-taking-up-career-money-exemption",
+      "image": null
+    },
+    {
+      "id": "story-10",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 23",
+      "headline": "Rogers joins Bellingham in receiving council's highest honour",
+      "excerpt": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
+      "link": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg"
+    },
+    {
+      "id": "story-11",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 23",
+      "headline": "Man Utd push for January Nunez deal - Thursday's gossip",
+      "excerpt": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png"
+    },
+    {
+      "id": "story-12",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 23",
+      "headline": "'That's magic!'  - Barry takes out four ton-plus finishes against MvG!",
+      "excerpt": "Keane Barry pinned four ton-plus finishes in his second-round match against Michael van Gerwen.",
+      "link": "https://www.skysports.com/watch/video/13627157/world-darts-championship-keane-barry-takes-out-four-ton-plus-finishes-against-mvg",
+      "image": null
+    },
+    {
+      "id": "story-13",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 23",
+      "headline": "West Brom 'great escape' hero Hoult dies aged 54",
+      "excerpt": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg"
+    },
+    {
+      "id": "story-14",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 23",
+      "headline": "Crabtree celebrates Ally Pally upset | 'I want to be like Wade!'",
+      "excerpt": "",
+      "link": "https://www.skysports.com/darts/live-blog/12040/13626458/world-darts-championship-nitin-kumar-ryan-searle-michael-van-gerwen-and-damon-heta-all-in-second-round-action-at-alexandra-palace",
+      "image": null
+    },
+    {
+      "id": "story-15",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "talkSPORT",
+      "time": "Dec 23",
+      "headline": "Nico O&#8217;Reilly&#8217;s new Man City deal branded meaningless amid impending verdict",
+      "excerpt": "",
+      "link": "https://talksport.com/football/4786718/nico-oreilly-man-city-contract-appeal-verdict-charges/",
+      "image": null
+    },
+    {
+      "id": "story-16",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 23",
+      "headline": "Another upset! Crabtree pins bullseye to stun Searle!",
+      "excerpt": "Cam Crabtree takes out 81 on the bullseye to stun Ryan Searle and move into…",
+      "link": "https://www.skysports.com/watch/video/13627150/world-darts-championship-cam-crabtree-pins-81-on-the-bullseye-to-knockout-ryan-searle",
+      "image": null
+    },
+    {
+      "id": "story-17",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 23",
+      "headline": "Wrexham boosted by return of £2m forward in transfer bombshell",
+      "excerpt": "",
+      "link": "https://talksport.com/football/4786227/wrexham-boost-davis-keillor-dunn-return-transfer/",
+      "image": null
+    },
+    {
+      "id": "story-18",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -24,29 +211,7 @@
       "image": null
     },
     {
-      "id": "story-2",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 23",
-      "headline": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
-      "excerpt": "<p>The Arsenal manager wants to ‘minimise every risk’ with Bukayo Saka’s return, which he feels…",
-      "link": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
-      "image": "https://i.guim.co.uk/img/media/05cd2466bea4b88f39f4530f5d21cb190750eeaa/0_0_6254_5002/master/6254.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ed515288971ec731108c47c7c4bf4601"
-    },
-    {
-      "id": "story-3",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 23",
-      "headline": "World Darts Championship LIVE! Searle level after Hopp stuns Nijman",
-      "excerpt": "",
-      "link": "https://www.skysports.com/darts/live-blog/12040/13626458/world-darts-championship-nitin-kumar-ryan-searle-michael-van-gerwen-and-damon-heta-all-in-second-round-action-at-alexandra-palace",
-      "image": null
-    },
-    {
-      "id": "story-4",
+      "id": "story-19",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -57,7 +222,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg"
     },
     {
-      "id": "story-5",
+      "id": "story-20",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -68,7 +233,7 @@
       "image": "https://i.guim.co.uk/img/media/1dab8dd72f55fd3b0edb728e37ac04a1d71f2098/407_0_4282_3424/master/4282.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8baabfd096748969234f3798ecf3f44b"
     },
     {
-      "id": "story-6",
+      "id": "story-21",
       "league": "Serie A",
       "dot": "#A9E6A0",
       "source": "Sky Sports",
@@ -79,18 +244,7 @@
       "image": null
     },
     {
-      "id": "story-7",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 23",
-      "headline": "Ronaldo edges closer to goal 1,000 in Super Cup triumph",
-      "excerpt": "",
-      "link": "https://www.skysports.com/football/live-blog/12040/12507208/football-latest-news-gossip",
-      "image": null
-    },
-    {
-      "id": "story-8",
+      "id": "story-22",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -101,191 +255,16 @@
       "image": null
     },
     {
-      "id": "story-9",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 23",
-      "headline": "Bill Belichick closes in on appointment of key ally after former GM&#8217;s resignation",
-      "excerpt": "",
-      "link": "https://talksport.com/nfl/4785418/university-north-carlona-gm-austin-thomas-bill-belichick/",
-      "image": null
-    },
-    {
-      "id": "story-10",
+      "id": "story-23",
       "league": "Premier League",
       "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 23",
-      "headline": "Erling Haaland transfer would ruin Premier League and expose brutal reality",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4786197/erling-haaland-transfer-ruins-premier-league/",
-      "image": null
-    },
-    {
-      "id": "story-11",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 23",
-      "headline": "Jake Paul vs Cedric Doumbe betting tips and predictions plus talkSPORT BET free bet offer",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4785980/talksport-betting-tips-paul-vs-doumbe-cameron-vs-mayer/",
-      "image": null
-    },
-    {
-      "id": "story-12",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "101 Great Goals",
-      "time": "Dec 23",
-      "headline": "Al-Ahli 1-3 Al-Nassr: Ronaldo grabs goal 992 to hand Saudi champions first trophy of the season",
-      "excerpt": "Cristiano Ronaldo was on target as Al-Nassr avenged last year's defeat to Al-Ahli in the…",
-      "link": "https://www.101greatgoals.com/football/al-ahli-1-3-al-nassr-ronaldo-grabs-goal-992-report-stats-goals/",
-      "image": null
-    },
-    {
-      "id": "story-13",
-      "league": "Football",
-      "dot": "#AFC4AC",
       "source": "Sky Sports",
       "time": "Dec 23",
-      "headline": "Hitchens to fight Rodriguez on February 5 live on Sky Sports",
-      "excerpt": "Undefeated former world champion Richardson Hitchins will take on Julian Rodriguez in a 10-round welterweight…",
-      "link": "https://www.skysports.com/boxing/news/12040/13627124/richardson-hitchens-to-fight-julian-rodriguez-in-atlantic-city-on-friday-february-5-live-on-sky-sports",
-      "image": null
-    },
-    {
-      "id": "story-14",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 23",
-      "headline": "Darts star gives himself retirement deadline days after brutal World Championship exit",
-      "excerpt": "",
-      "link": "https://talksport.com/darts/4785624/william-oconnor-world-championship-retirement-deadline/",
-      "image": null
-    },
-    {
-      "id": "story-15",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "BBC Sport",
-      "time": "Dec 23",
-      "headline": "Who is in Ballon d'Or contention at halfway point?",
-      "excerpt": "We are only halfway through the season but some are wondering who might be in…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg"
-    },
-    {
-      "id": "story-16",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 23",
-      "headline": "EFL club banned from signing players for a fee in January",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4785844/oxford-united-banned-signing-players-fee-january-transfer-window/",
-      "image": null
-    },
-    {
-      "id": "story-17",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 23",
-      "headline": "New Premier League star requests mask for celebration if he scores against Chelsea",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4785718/jack-rudoni-mask-coventry-chelsea-jason-cundy/",
-      "image": null
-    },
-    {
-      "id": "story-18",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 23",
-      "headline": "NFL betting tips & predictions: Three Christmas crackers headline Week 16 slate",
-      "excerpt": "",
-      "link": "https://talksport.com/betting/4780788/nfl-betting-tips-week-16-christmas-games-2026/",
-      "image": null
-    },
-    {
-      "id": "story-19",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "101 Great Goals",
-      "time": "Dec 23",
-      "headline": "WATCH: Al-Nassr strike first in Saudi Super Cup final but Ronaldo squanders opportunity to double advantage",
-      "excerpt": "Cristiano Ronaldo goes in search of goal number 992 while Al-Nassr look to win the…",
-      "link": "https://www.101greatgoals.com/football/watch-al-nassr-strike-first-in-saudi-super-cup-final-but-ronaldo-squanders-opportunity-to-double-advantage/",
-      "image": null
-    },
-    {
-      "id": "story-20",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 23",
-      "headline": "Wrexham announce major $8.2m boost after beating Real Madrid and Liverpool to global award",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4785595/wrexham-community-impact-report-award-championship-realmadrid-liverpool-barcelona/",
-      "image": null
-    },
-    {
-      "id": "story-21",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 23",
-      "headline": "Jeff Stelling fumes at horror National League schedule over Christmas",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4785396/jeff-stelling-slams-national-league-christmas-schedule/",
-      "image": null
-    },
-    {
-      "id": "story-22",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 23",
-      "headline": "Jake Paul vs Cedric Doumbe free bets and bet boosts",
-      "excerpt": "",
-      "link": "https://talksport.com/betting/4784891/jake-paul-vs-cedric-doumbe-free-bets-bet-boosts/",
-      "image": null
-    },
-    {
-      "id": "story-23",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 23",
-      "headline": "England trio given damning review by Italian football expert after blockbuster moves",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4785432/djed-spence-john-stones-curtis-jones-rating-inter-milan/",
+      "headline": "Who are these Premier League stars backing to win Worlds?",
+      "excerpt": "Mason Mount, Phil Foden and more give their predictions for who they think will win…",
+      "link": "https://www.skysports.com/watch/video/13627136/world-darts-championship-who-are-these-premier-league-stars-backing-to-win-sid-waddell-trophy",
       "image": null
     }
   ],
-  "scoreboard": [
-    {
-      "id": "score-560701",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "time": "Dec 21",
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
-      "homeScore": 0,
-      "awayScore": 2
-    },
-    {
-      "id": "score-564788",
-      "league": "La Liga",
-      "dot": "#E3B4F5",
-      "time": "Dec 21",
-      "home": "Athletic Club",
-      "away": "Real Betis Balompié",
-      "homeScore": 2,
-      "awayScore": 1
-    }
-  ]
+  "scoreboard": []
 }
