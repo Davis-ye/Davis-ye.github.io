@@ -1,19 +1,74 @@
 {
-  "updatedAt": "2026-12-25T12:41:15.762Z",
+  "updatedAt": "2026-12-25T19:00:29.951Z",
   "hero": {
     "id": "story-0",
-    "league": "Football",
-    "dot": "#AFC4AC",
-    "source": "BBC Sport",
+    "league": "Premier League",
+    "dot": "#9CC0F0",
+    "source": "101 Great Goals",
     "time": "Dec 25",
-    "headline": "66 goals in 10 games - the most remarkable day in English football history?",
-    "excerpt": "If you're on social media at this time of year, it's almost impossible to avoid…",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&amp;at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg"
+    "headline": "Full list of Boxing Day Premier League fixtures, where to watch and start times",
+    "excerpt": "Man City must win to have a chance of overhauling Arsenal before 2027",
+    "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/",
+    "image": null
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "101 Great Goals",
+      "time": "Dec 25",
+      "headline": "Which Premier League matches are live on Sky Sports and TNT Sports on Boxing Day?",
+      "excerpt": "The lowdown on the Boxing Day Premier League TV schedule",
+      "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-football-on-tv-games-live-sky-sports-tnt-fixtures-schedule-teams-matches-christmas/",
+      "image": null
+    },
+    {
+      "id": "story-2",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Dec 25",
+      "headline": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
+      "excerpt": "<p>While few teams bottom at Christmas have escaped relegation, there are variations that can give…",
+      "link": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
+      "image": "https://i.guim.co.uk/img/media/bc8425d11804868d0ae955e6c232dd4f324890d5/929_0_5025_4022/master/5025.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1e871ad8102961c62741975f9d9a7298"
+    },
+    {
+      "id": "story-3",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "Sky Sports",
+      "time": "Dec 25",
+      "headline": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
+      "excerpt": "The top stories and transfer rumours from Saturday's newspapers...",
+      "link": "https://www.skysports.com/football/news/12040/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
+      "image": null
+    },
+    {
+      "id": "story-4",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 25",
+      "headline": "66 goals in 10 games - the most remarkable day in English football history?",
+      "excerpt": "If you're on social media at this time of year, it's almost impossible to avoid…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg"
+    },
+    {
+      "id": "story-5",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Dec 25",
+      "headline": "‘No doubt’: Iraola insists Szoboszlai still has a place in Liverpool’s midfield",
+      "excerpt": "<ul><li><p>Hungary captain filled in at right-back against Spurs</p></li><li><p>Head coach ‘loves’ 26-year-old for his versatility</p></li></ul><p>Andoni Iraola…",
+      "link": "https://www.theguardian.com/football/2026/dec/25/dominik-szoboszlai-liverpool-andoni-iraola-position-tactics-midfield",
+      "image": "https://i.guim.co.uk/img/media/4a98cd3f25f8479b545613a5f35de90886b0d7f9/251_0_4416_3534/master/4416.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fe4411cfe7b0b8cffa8d088812db8219"
+    },
+    {
+      "id": "story-6",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -24,7 +79,7 @@
       "image": "https://i.guim.co.uk/img/media/5436b42e5804b1181d893601c6bac4754950ed3c/585_0_4560_3649/master/4560.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e1b97cdab0bbf9797fe22985cb8ad4b4"
     },
     {
-      "id": "story-2",
+      "id": "story-7",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -35,7 +90,7 @@
       "image": null
     },
     {
-      "id": "story-3",
+      "id": "story-8",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -46,7 +101,7 @@
       "image": null
     },
     {
-      "id": "story-4",
+      "id": "story-9",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -57,7 +112,7 @@
       "image": null
     },
     {
-      "id": "story-5",
+      "id": "story-10",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -68,7 +123,7 @@
       "image": null
     },
     {
-      "id": "story-6",
+      "id": "story-11",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -79,7 +134,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-12",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -90,7 +145,7 @@
       "image": "https://i.guim.co.uk/img/media/28182ef6ffed5b46aa965baca1b977b1e988f76a/1008_154_1831_1465/master/1831.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ee248789498599cd78d9a5d2fe12c63c"
     },
     {
-      "id": "story-8",
+      "id": "story-13",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -101,7 +156,7 @@
       "image": "https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8903ae5d55caa2aabb715eaa70a012a2"
     },
     {
-      "id": "story-9",
+      "id": "story-14",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -112,7 +167,7 @@
       "image": null
     },
     {
-      "id": "story-10",
+      "id": "story-15",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -123,7 +178,7 @@
       "image": null
     },
     {
-      "id": "story-11",
+      "id": "story-16",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -134,7 +189,7 @@
       "image": null
     },
     {
-      "id": "story-12",
+      "id": "story-17",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -145,7 +200,7 @@
       "image": null
     },
     {
-      "id": "story-13",
+      "id": "story-18",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -156,7 +211,7 @@
       "image": null
     },
     {
-      "id": "story-14",
+      "id": "story-19",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -167,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-15",
+      "id": "story-20",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -178,7 +233,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png"
     },
     {
-      "id": "story-16",
+      "id": "story-21",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -189,7 +244,7 @@
       "image": null
     },
     {
-      "id": "story-17",
+      "id": "story-22",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -200,7 +255,7 @@
       "image": null
     },
     {
-      "id": "story-18",
+      "id": "story-23",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -208,61 +263,6 @@
       "headline": "UFC legend Alistair Overeem, 46, delivers brutal KO in boxing debut on Jake Paul undercard",
       "excerpt": "",
       "link": "https://talksport.com/boxing/4788446/ufc-alistair-overeem-ko-boxing-debut-jake-paul/",
-      "image": null
-    },
-    {
-      "id": "story-19",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 24",
-      "headline": "Bright US prospect Jahmal Harvey scores sickening first-round body shot KO on Jake Paul undercard",
-      "excerpt": "",
-      "link": "https://talksport.com/boxing/4788386/jahmal-harvey-jake-paul-cedric-doumbe-undercard/",
-      "image": null
-    },
-    {
-      "id": "story-20",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 24",
-      "headline": "Premier League: 10 things to look out for this weekend",
-      "excerpt": "<p>History favours Hull at home to Liverpool, and Manchester United hope to launch their relegation…",
-      "link": "https://www.theguardian.com/football/2026/dec/24/premier-league-10-things-to-look-out-for-this-weekend",
-      "image": "https://i.guim.co.uk/img/media/8064d72b8906ec78c5c306a8ea0e8443f01788c4/0_0_4868_3895/master/4868.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2f4d954cc23a4a2b771c30630e8807fc"
-    },
-    {
-      "id": "story-21",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 24",
-      "headline": "Arsenal back in for Vinicius Jr - Friday's gossip",
-      "excerpt": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png"
-    },
-    {
-      "id": "story-22",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 24",
-      "headline": "Draper to skip Australian Open as comeback delayed",
-      "excerpt": "Jack Draper has decided to skip the Australian Open in January as he continues his…",
-      "link": "https://www.skysports.com/tennis/news/12040/13627322/jack-draper-british-tennis-player-to-miss-australian-open-as-comeback-from-arm-injury-delayed",
-      "image": null
-    },
-    {
-      "id": "story-23",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 24",
-      "headline": "World title challenger suffers horrific injury on Jake Paul vs Cedric Doumbe undercard",
-      "excerpt": "",
-      "link": "https://talksport.com/boxing/4788308/brook-sibrian-yokasta-valle-jake-paul-cedric-doumbe-undercard/",
       "image": null
     }
   ],
