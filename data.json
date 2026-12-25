@@ -1,19 +1,52 @@
 {
-  "updatedAt": "2026-12-25T19:00:29.951Z",
+  "updatedAt": "2026-12-25T23:21:50.753Z",
   "hero": {
     "id": "story-0",
-    "league": "Premier League",
-    "dot": "#9CC0F0",
-    "source": "101 Great Goals",
+    "league": "Football",
+    "dot": "#AFC4AC",
+    "source": "Sky Sports",
     "time": "Dec 25",
-    "headline": "Full list of Boxing Day Premier League fixtures, where to watch and start times",
-    "excerpt": "Man City must win to have a chance of overhauling Arsenal before 2027",
-    "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/",
+    "headline": "Bears beat Packers to clinch NFL playoff spot on Christmas Day",
+    "excerpt": "D'Andre Swift rushed for two touchdowns in the second half as Chicago held off Jordan…",
+    "link": "https://www.skysports.com/nfl/news/12040/13627423/nfl-chicago-bears-beat-green-bay-packers-on-christmas-day-to-clinch-playoff-spot-after-dandre-swift-double",
     "image": null
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Dec 25",
+      "headline": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "excerpt": "<ul><li><p>‘Arsenal, Liverpool won and they spent money’</p></li><li><p>Backs Dominic Solanke to find goalscoring form</p></li></ul><p>Roberto De Zerbi…",
+      "link": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition",
+      "image": "https://i.guim.co.uk/img/media/75dbfed541a841a93580e2f466e870ce06b931a9/291_0_2920_2336/master/2920.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4216105282dc50c792afc64e1c696bc8"
+    },
+    {
+      "id": "story-2",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Dec 25",
+      "headline": "United in struggle: how Lausanne, another Ineos club, also sit rock bottom",
+      "excerpt": "<p>Manchester United are not the only team in the stable looking up at the rest…",
+      "link": "https://www.theguardian.com/football/2026/dec/25/united-in-struggle-how-lausanne-another-ineos-club-also-sit-rock-bottom",
+      "image": "https://i.guim.co.uk/img/media/c36d5372c7b827366bf43340cfdf8131805db990/664_0_4618_3695/master/4618.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=273d95d900fee62869118a5f2f148da1"
+    },
+    {
+      "id": "story-3",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "101 Great Goals",
+      "time": "Dec 25",
+      "headline": "Full list of Boxing Day Premier League fixtures, where to watch and start times",
+      "excerpt": "Man City must win to have a chance of overhauling Arsenal before 2027",
+      "link": "https://www.101greatgoals.com/football/premier-league/boxing-day-fixtures-schedule-kick-off-times-where-to-watch-matches-live-tv-online-streams/",
+      "image": null
+    },
+    {
+      "id": "story-4",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "101 Great Goals",
@@ -24,18 +57,7 @@
       "image": null
     },
     {
-      "id": "story-2",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 25",
-      "headline": "Manchester United are in a tough spot in battle against drop – but history shows it is not over yet",
-      "excerpt": "<p>While few teams bottom at Christmas have escaped relegation, there are variations that can give…",
-      "link": "https://www.theguardian.com/football/2026/dec/25/manchester-united-bottom-at-christmas-relegation-data-statistics",
-      "image": "https://i.guim.co.uk/img/media/bc8425d11804868d0ae955e6c232dd4f324890d5/929_0_5025_4022/master/5025.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1e871ad8102961c62741975f9d9a7298"
-    },
-    {
-      "id": "story-3",
+      "id": "story-5",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -46,7 +68,7 @@
       "image": null
     },
     {
-      "id": "story-4",
+      "id": "story-6",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -57,7 +79,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg"
     },
     {
-      "id": "story-5",
+      "id": "story-7",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -68,7 +90,7 @@
       "image": "https://i.guim.co.uk/img/media/4a98cd3f25f8479b545613a5f35de90886b0d7f9/251_0_4416_3534/master/4416.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fe4411cfe7b0b8cffa8d088812db8219"
     },
     {
-      "id": "story-6",
+      "id": "story-8",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -79,7 +101,7 @@
       "image": "https://i.guim.co.uk/img/media/5436b42e5804b1181d893601c6bac4754950ed3c/585_0_4560_3649/master/4560.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e1b97cdab0bbf9797fe22985cb8ad4b4"
     },
     {
-      "id": "story-7",
+      "id": "story-9",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -90,7 +112,7 @@
       "image": null
     },
     {
-      "id": "story-8",
+      "id": "story-10",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -101,7 +123,7 @@
       "image": null
     },
     {
-      "id": "story-9",
+      "id": "story-11",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -112,7 +134,7 @@
       "image": null
     },
     {
-      "id": "story-10",
+      "id": "story-12",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -123,7 +145,7 @@
       "image": null
     },
     {
-      "id": "story-11",
+      "id": "story-13",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -134,7 +156,7 @@
       "image": null
     },
     {
-      "id": "story-12",
+      "id": "story-14",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -145,7 +167,7 @@
       "image": "https://i.guim.co.uk/img/media/28182ef6ffed5b46aa965baca1b977b1e988f76a/1008_154_1831_1465/master/1831.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ee248789498599cd78d9a5d2fe12c63c"
     },
     {
-      "id": "story-13",
+      "id": "story-15",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -156,7 +178,7 @@
       "image": "https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8903ae5d55caa2aabb715eaa70a012a2"
     },
     {
-      "id": "story-14",
+      "id": "story-16",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -167,7 +189,7 @@
       "image": null
     },
     {
-      "id": "story-15",
+      "id": "story-17",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -178,7 +200,7 @@
       "image": null
     },
     {
-      "id": "story-16",
+      "id": "story-18",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -189,7 +211,7 @@
       "image": null
     },
     {
-      "id": "story-17",
+      "id": "story-19",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -200,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-18",
+      "id": "story-20",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -211,7 +233,7 @@
       "image": null
     },
     {
-      "id": "story-19",
+      "id": "story-21",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -222,7 +244,7 @@
       "image": null
     },
     {
-      "id": "story-20",
+      "id": "story-22",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -233,7 +255,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png"
     },
     {
-      "id": "story-21",
+      "id": "story-23",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -241,28 +263,6 @@
       "headline": "Jake Paul flattened by Cedric Doumbe in brutal KO defeat before agreeing to fight KSI",
       "excerpt": "",
       "link": "https://talksport.com/boxing/4788489/jake-paul-ko-cedric-doumbe-ksi/",
-      "image": null
-    },
-    {
-      "id": "story-22",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 24",
-      "headline": "Jake Paul knocked out by Cedric Doumbe RESULT: KSI clashes with rival in chaos after KO",
-      "excerpt": "",
-      "link": "https://talksport.com/boxing/4784646/jake-paul-cedric-doumbe-live-result-ko/",
-      "image": null
-    },
-    {
-      "id": "story-23",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 24",
-      "headline": "UFC legend Alistair Overeem, 46, delivers brutal KO in boxing debut on Jake Paul undercard",
-      "excerpt": "",
-      "link": "https://talksport.com/boxing/4788446/ufc-alistair-overeem-ko-boxing-debut-jake-paul/",
       "image": null
     }
   ],
