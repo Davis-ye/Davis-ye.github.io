@@ -1,19 +1,30 @@
 {
-  "updatedAt": "2026-12-25T23:21:50.753Z",
+  "updatedAt": "2026-12-26T03:09:19.024Z",
   "hero": {
     "id": "story-0",
     "league": "Football",
     "dot": "#AFC4AC",
     "source": "Sky Sports",
-    "time": "Dec 25",
-    "headline": "Bears beat Packers to clinch NFL playoff spot on Christmas Day",
-    "excerpt": "D'Andre Swift rushed for two touchdowns in the second half as Chicago held off Jordan…",
-    "link": "https://www.skysports.com/nfl/news/12040/13627423/nfl-chicago-bears-beat-green-bay-packers-on-christmas-day-to-clinch-playoff-spot-after-dandre-swift-double",
+    "time": "Dec 26",
+    "headline": "NFL: Allen heroics help Bills end Broncos record on Christmas Day",
+    "excerpt": "Josh Allen threw a 46-yard touchdown pass to DJ Moore with 1:10 remaining to send…",
+    "link": "https://www.skysports.com/nfl/news/12040/13627425/nfl-buffalo-bills-end-denver-broncos-record-to-take-control-of-no-1-seed-after-josh-allens-late-touchdown-pass-to-dj-moore",
     "image": null
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 25",
+      "headline": "Bears beat Packers to clinch NFL playoff spot on Christmas Day",
+      "excerpt": "D'Andre Swift rushed for two touchdowns in the second half as Chicago held off Jordan…",
+      "link": "https://www.skysports.com/nfl/news/12040/13627423/nfl-chicago-bears-beat-green-bay-packers-on-christmas-day-to-clinch-playoff-spot-after-dandre-swift-double",
+      "image": null
+    },
+    {
+      "id": "story-2",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -24,7 +35,7 @@
       "image": "https://i.guim.co.uk/img/media/75dbfed541a841a93580e2f466e870ce06b931a9/291_0_2920_2336/master/2920.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4216105282dc50c792afc64e1c696bc8"
     },
     {
-      "id": "story-2",
+      "id": "story-3",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -35,7 +46,7 @@
       "image": "https://i.guim.co.uk/img/media/c36d5372c7b827366bf43340cfdf8131805db990/664_0_4618_3695/master/4618.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=273d95d900fee62869118a5f2f148da1"
     },
     {
-      "id": "story-3",
+      "id": "story-4",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "101 Great Goals",
@@ -46,7 +57,7 @@
       "image": null
     },
     {
-      "id": "story-4",
+      "id": "story-5",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "101 Great Goals",
@@ -57,7 +68,7 @@
       "image": null
     },
     {
-      "id": "story-5",
+      "id": "story-6",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -68,7 +79,7 @@
       "image": null
     },
     {
-      "id": "story-6",
+      "id": "story-7",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "BBC Sport",
@@ -79,7 +90,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg"
     },
     {
-      "id": "story-7",
+      "id": "story-8",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -90,7 +101,7 @@
       "image": "https://i.guim.co.uk/img/media/4a98cd3f25f8479b545613a5f35de90886b0d7f9/251_0_4416_3534/master/4416.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fe4411cfe7b0b8cffa8d088812db8219"
     },
     {
-      "id": "story-8",
+      "id": "story-9",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -101,7 +112,7 @@
       "image": "https://i.guim.co.uk/img/media/5436b42e5804b1181d893601c6bac4754950ed3c/585_0_4560_3649/master/4560.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e1b97cdab0bbf9797fe22985cb8ad4b4"
     },
     {
-      "id": "story-9",
+      "id": "story-10",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -112,7 +123,7 @@
       "image": null
     },
     {
-      "id": "story-10",
+      "id": "story-11",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -123,7 +134,7 @@
       "image": null
     },
     {
-      "id": "story-11",
+      "id": "story-12",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -134,7 +145,7 @@
       "image": null
     },
     {
-      "id": "story-12",
+      "id": "story-13",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -145,7 +156,7 @@
       "image": null
     },
     {
-      "id": "story-13",
+      "id": "story-14",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -156,7 +167,7 @@
       "image": null
     },
     {
-      "id": "story-14",
+      "id": "story-15",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -167,7 +178,7 @@
       "image": "https://i.guim.co.uk/img/media/28182ef6ffed5b46aa965baca1b977b1e988f76a/1008_154_1831_1465/master/1831.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ee248789498599cd78d9a5d2fe12c63c"
     },
     {
-      "id": "story-15",
+      "id": "story-16",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -176,17 +187,6 @@
       "excerpt": "<p> The Guardian’s fans’ network on 2026-27 at the halfway stage: best games, worst setbacks,…",
       "link": "https://www.theguardian.com/football/2026/dec/25/thats-why-were-everyones-second-team-premier-league-fans-assess-the-season-so-far",
       "image": "https://i.guim.co.uk/img/media/cf56ec86ba33868815c37732d5b7ad5d9f068c8d/210_0_1832_1466/master/1832.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8903ae5d55caa2aabb715eaa70a012a2"
-    },
-    {
-      "id": "story-16",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 25",
-      "headline": "The stories that defined sport in 2026",
-      "excerpt": "England's World Cup shortcomings, Rory McIlroy's back-to-back Masters titles and Luke Littler's history-making season were…",
-      "link": "https://www.skysports.com/football/news/12040/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
-      "image": null
     },
     {
       "id": "story-17",
@@ -234,17 +234,6 @@
     },
     {
       "id": "story-21",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 25",
-      "headline": "Best tries from the 2026 Super League season!",
-      "excerpt": "Check out the top tries from the 2026 Super League season.",
-      "link": "https://www.skysports.com/watch/video/13607926/super-league-top-tries-from-the-2026-season",
-      "image": null
-    },
-    {
-      "id": "story-22",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -255,7 +244,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png"
     },
     {
-      "id": "story-23",
+      "id": "story-22",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -263,6 +252,17 @@
       "headline": "Jake Paul flattened by Cedric Doumbe in brutal KO defeat before agreeing to fight KSI",
       "excerpt": "",
       "link": "https://talksport.com/boxing/4788489/jake-paul-ko-cedric-doumbe-ksi/",
+      "image": null
+    },
+    {
+      "id": "story-23",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
+      "time": "Dec 24",
+      "headline": "Jake Paul knocked out by Cedric Doumbe RESULT: KSI clashes with rival in chaos after KO",
+      "excerpt": "",
+      "link": "https://talksport.com/boxing/4784646/jake-paul-cedric-doumbe-live-result-ko/",
       "image": null
     }
   ],
