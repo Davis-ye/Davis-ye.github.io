@@ -1,19 +1,118 @@
 {
-  "updatedAt": "2026-12-27T02:29:37.468Z",
+  "updatedAt": "2026-12-27T09:15:19.843Z",
   "hero": {
     "id": "story-0",
     "league": "Premier League",
     "dot": "#9CC0F0",
-    "source": "BBC Sport",
+    "source": "The Guardian",
     "time": "Dec 27",
-    "headline": "Is the injury time out law flawed?",
-    "excerpt": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down…",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&amp;at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9b1/live/60b0d100-0187-11f2-83aa-1be806eb3ef7.jpg"
+    "headline": "Manchester United v Nottingham Forest buildup, Palace host Arsenal – matchday live",
+    "excerpt": "<p>⚽ Latest news and interviews ahead of the action<br>⚽ <a href=\"mailto:matchday.live@guardian.co.uk\">Get in touch</a> | <a…",
+    "link": "https://www.theguardian.com/football/live/2026/dec/27/manchester-united-v-nottingham-forest-buildup-palace-host-arsenal-matchday-live",
+    "image": "https://i.guim.co.uk/img/media/5c7617eb2fd1d2e66d8b52cc07acdbd10e3ae4bd/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=42c376b0285630f34f94246f75fe1a98"
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 27",
+      "headline": "Chiakha ready for move amid links to Celtic - gossip",
+      "excerpt": "Injury issues for Celtic as linked striker says he is ready to move away from…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c64gg37v8nv2o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ec/live/8efb35c0-01d0-11f2-857b-116d6e26972c.png"
+    },
+    {
+      "id": "story-2",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 27",
+      "headline": "Five WSL players we should all know about for 2027",
+      "excerpt": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a7/live/c0c094d0-fd55-11f1-b462-6bbda1ac84cb.png"
+    },
+    {
+      "id": "story-3",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 27",
+      "headline": "'England have a problem!' - South Africa rip through top order early on day two!",
+      "excerpt": "The perfect start for South Africa as Kagiso Rabada and Dane Paterson combine to dismiss…",
+      "link": "https://www.skysports.com/watch/video/13627793/south-africa-vs-england-2nd-test-duckett-removed-early-after-beauty-from-rabada",
+      "image": null
+    },
+    {
+      "id": "story-4",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 27",
+      "headline": "England bowling coach Simons on Fleming, tactics and pace attack",
+      "excerpt": "Sky Sports' Mark Wood caught up with England bowling coach Eric Simons to discuss life…",
+      "link": "https://www.skysports.com/watch/video/13627789/bowling-coach-eric-simons-on-working-with-fleming-tactics-englands-bowlers",
+      "image": null
+    },
+    {
+      "id": "story-5",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 27",
+      "headline": "England stumble to 37-3 in reply to South Africa's 247 all out LIVE!",
+      "excerpt": "",
+      "link": "https://www.skysports.com/cricket/live-blog/12040/13627769/south-africa-vs-england-second-test-day-two-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+      "image": null
+    },
+    {
+      "id": "story-6",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "Sky Sports",
+      "time": "Dec 27",
+      "headline": "Donnarumma might 'need a rest' after latest error, admits Maresca",
+      "excerpt": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out…",
+      "link": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+      "image": null
+    },
+    {
+      "id": "story-7",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 27",
+      "headline": "History-chasing Greaves reveals she 'didn't want to play again' before Worlds",
+      "excerpt": "Beau Greaves has revealed she \"didn't want to play again\" in the lead up to…",
+      "link": "https://www.skysports.com/darts/news/12040/13627534/beau-greaves-reveals-she-didnt-want-to-play-again-before-world-darts-championship-as-she-chases-history",
+      "image": null
+    },
+    {
+      "id": "story-8",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 27",
+      "headline": "Who am I? Plus today's other quizzes",
+      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6kggnredy42o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+    },
+    {
+      "id": "story-9",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 27",
+      "headline": "Is the injury time out law flawed?",
+      "excerpt": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9b1/live/60b0d100-0187-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "story-10",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -24,7 +123,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e535/live/1e04b5d0-0185-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "story-2",
+      "id": "story-11",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -35,7 +134,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-3",
+      "id": "story-12",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "101 Great Goals",
@@ -46,7 +145,7 @@
       "image": "https://www.101greatgoals.com/wp-content/uploads/2026/08/3BCD24T-1-1.jpg"
     },
     {
-      "id": "story-4",
+      "id": "story-13",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -57,7 +156,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e10/live/64a95500-017f-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "story-5",
+      "id": "story-14",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "101 Great Goals",
+      "time": "Dec 26",
+      "headline": "Liverpool boss Iraola reveals official was &#8216;sorry&#8217; after Hull goal controversy",
+      "excerpt": "Liverpool's draw at Hull was their sixth of the season",
+      "link": "https://www.101greatgoals.com/football/premier-league/liverpool-iraola-hull-goal/",
+      "image": "https://www.101greatgoals.com/wp-content/uploads/2026/06/3DKDF91-1-1.jpg"
+    },
+    {
+      "id": "story-15",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -68,7 +178,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d26c/live/1a770e20-0178-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "story-6",
+      "id": "story-16",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -79,7 +189,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fc1/live/fa23fb90-016a-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-7",
+      "id": "story-17",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -90,7 +200,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac2d/live/20566ba0-0151-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-8",
+      "id": "story-18",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -101,7 +211,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700c/live/6139aa80-014f-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-9",
+      "id": "story-19",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -112,7 +222,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4859/live/69cdd280-014e-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "story-10",
+      "id": "story-20",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -123,7 +233,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/152a/live/db65d420-014d-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "story-11",
+      "id": "story-21",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -134,7 +244,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/09f8/live/2d25a310-0141-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-12",
+      "id": "story-22",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -145,125 +255,15 @@
       "image": "https://i.guim.co.uk/img/media/e379f4d73ed56bb3070d518b7279a6015f51b5ea/360_95_2886_2309/master/2886.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=72f1a2719bc21c376530453a4a453afc"
     },
     {
-      "id": "story-13",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 26",
-      "headline": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-      "excerpt": "Manchester City boss Enzo Maresca has said he will consider taking goalkeeper Gianluigi Donnarumma out…",
-      "link": "https://www.skysports.com/football/news/12040/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
-      "image": null
-    },
-    {
-      "id": "story-14",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 26",
-      "headline": "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
-      "excerpt": "Highlights from the Premier League match between Newcastle and Manchester City.",
-      "link": "https://www.skysports.com/watch/video/13627748/newcastle-1-2-manchester-city-premier-league-highlights",
-      "image": null
-    },
-    {
-      "id": "story-15",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 26",
-      "headline": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
-      "excerpt": "<p>For Gianluigi Donnarumma the consolation was that Manchester City won and his latest error was…",
-      "link": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/9d7765e784cc778b55f3463efbd040d3dccc57fb/63_0_1384_1108/master/1384.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d1fb2f72322ca15ab9ea827c2333cdd3"
-    },
-    {
-      "id": "story-16",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 26",
-      "headline": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-      "excerpt": "How Newcastle and Man City players rated following their Premier League match.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20c2/live/b04ad9c0-017a-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "id": "story-17",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 26",
-      "headline": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-      "excerpt": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "story-18",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 26",
-      "headline": "Hull latest: Jakirovic skips press conference due to illness",
-      "excerpt": "",
-      "link": "https://www.skysports.com/football/live-blog/12040/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": null
-    },
-    {
-      "id": "story-19",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 26",
-      "headline": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
-      "excerpt": "",
-      "link": "https://www.skysports.com/football/live-blog/12040/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": null
-    },
-    {
-      "id": "story-20",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 26",
-      "headline": "Hull assistant head coach Holden 'surprised' ref blew whistle in Gomez incident",
-      "excerpt": "Hull City's Assistant Head-Coach Dean Holden says he understand why Liverpool are unhappy with the…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c6lyygm9drw9o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9352/live/e74f3410-016c-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "story-21",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 26",
-      "headline": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-      "excerpt": "Liverpool boss Andoni Iraola says referee Darren England \"made a lot of mistakes in a…",
-      "link": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-      "image": null
-    },
-    {
-      "id": "story-22",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "BBC Sport",
-      "time": "Dec 26",
-      "headline": "Wide open title race & Ramsey decision - Aaron McLean's EFL takeaways",
-      "excerpt": "BBC Final Score pundit Aaron McLean looks at Saturday's talking points in the EFL, including…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c5evvgmkw97zo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86f8/live/785fef60-801f-11f0-ab3e-bd52082cd0ae.png"
-    },
-    {
       "id": "story-23",
       "league": "Premier League",
       "dot": "#9CC0F0",
-      "source": "BBC Sport",
+      "source": "101 Great Goals",
       "time": "Dec 26",
-      "headline": "The referee 'panicked' - Iraola critical over Hull equaliser",
-      "excerpt": "Andoni Iraola is unhappy with a decision to force Joe Gomez off the pitch after…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/c3ewwx9d49nlo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc9/live/55218280-0169-11f2-857b-116d6e26972c.jpg"
+      "headline": "Aston Villa 2-0 Leeds United: Jackson strike and Gruev howler give Villans victory",
+      "excerpt": "Villa beat Leeds and recorded a third straight clean sheet",
+      "link": "https://www.101greatgoals.com/match-reports/aston-villa-leeds-united-report-result-goals-jackson-gruev-own-goal/",
+      "image": "https://www.101greatgoals.com/wp-content/uploads/2026/10/Jackson-Manzambi.jpg"
     }
   ],
   "scoreboard": [
