@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-27T20:39:33.553Z",
+  "updatedAt": "2026-12-28T00:15:07.209Z",
   "hero": {
     "id": "story-0",
     "league": "Premier League",
     "dot": "#9CC0F0",
-    "source": "The Guardian",
+    "source": "BBC Sport",
     "time": "Dec 27",
-    "headline": "Crystal Palace v Arsenal: Premier League – live",
-    "excerpt": "<p>⚽️ Premier League updates from 7pm GMT kick-off<br>⚽️ <a href=\"https://theguardian.com/football/premierleague/table\">Premier League table</a> | <a href=\"https://www.theguardian.com/football/2026/sep/10/premier-league-top-scorers-2026-27-race-for-golden-boot\">Top…",
-    "link": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
-    "image": "https://i.guim.co.uk/img/media/1897bd8891067807da7a7453cab06f3d37435ce0/354_0_3033_2426/master/3033.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3890a3160cae7e07b8067633cdcef226"
+    "headline": "Who has made Troy's Premier League team of the week?",
+    "excerpt": "After every round of Premier League matches this season, Troy Deeney gives us his team…",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&amp;at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png"
   },
   "topStories": [
     {
       "id": "story-1",
       "league": "Football",
       "dot": "#AFC4AC",
-      "source": "Sky Sports",
+      "source": "The Guardian",
       "time": "Dec 27",
-      "headline": "Majestic Martin! Schindler hits first NINE DARTER at Ally Pally in TWO YEARS",
-      "excerpt": "Martin Schindler produced perfect darts to hit the first nine-darter on the Ally Pally stage…",
-      "link": "https://www.skysports.com/watch/video/13627937/majestic-martin-schindler-hits-first-9-darter-at-ally-pally-since-2025",
-      "image": null
+      "headline": "Tony Popovic steps down to leave FA scrambling to find new Socceroos coach",
+      "excerpt": "<ul><li><p>Coach was contracted until after now-postponed Asian Cup</p></li><li><p>Socceroos next play in March; World Cup qualifying…",
+      "link": "https://www.theguardian.com/football/2026/dec/28/tony-popovic-socceroos-coach-successor-search-begins-football",
+      "image": "https://i.guim.co.uk/img/media/e8f984ebf609cc28b41a29206945b43f9133a575/0_0_4064_3253/master/4064.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c3a6abf5326cb847f2cbf8951c137234"
     },
     {
       "id": "story-2",
@@ -29,156 +29,200 @@
       "dot": "#9CC0F0",
       "source": "BBC Sport",
       "time": "Dec 27",
-      "headline": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-      "excerpt": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6001/live/0f25d4d0-0230-11f2-b0d5-f1fb5f5cb783.jpg"
+      "headline": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+      "excerpt": "Arsenal are top of the Premier League, but nine games without a clean sheet has…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg"
     },
     {
       "id": "story-3",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 27",
+      "headline": "How Rashford gave Man Utd something different in number nine role",
+      "excerpt": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "story-4",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
       "time": "Dec 27",
-      "headline": "Schindler hits spectacular nine-darter with Greaves, Littler to come",
-      "excerpt": "",
-      "link": "https://www.skysports.com/darts/live-blog/12040/13627281/world-darts-championship-rob-cross-beau-greaves-and-luke-littler-in-third-round-action-at-alexandra-palace",
-      "image": null
-    },
-    {
-      "id": "story-4",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "101 Great Goals",
-      "time": "Dec 27",
-      "headline": "Harry Maguire hails Old Trafford as &#8216;always with us&#8217; as Manchester United enjoy Christmas boost",
-      "excerpt": "Harry Maguire says Manchester United are determined to give supporters something to smile about after…",
-      "link": "https://www.101greatgoals.com/football/premier-league/harry-maguire-old-trafford-man-utd-christmas-win/",
+      "headline": "Littler continues title charge after Greaves makes Ally Pally history",
+      "excerpt": "Beau Greaves made more history at the World Darts Championship, as Luke Littler continued his…",
+      "link": "https://www.skysports.com/darts/news/12040/13627847/world-darts-championship-luke-littler-reaches-fourth-round-after-beau-greaves-historic-win-and-martin-schindlers-nine-darter",
       "image": null
     },
     {
       "id": "story-5",
       "league": "Premier League",
       "dot": "#9CC0F0",
-      "source": "The Guardian",
+      "source": "BBC Sport",
       "time": "Dec 27",
-      "headline": "Freedom and desire: Pochettino instils new belief in Manchester United attack | Will Unwin",
-      "excerpt": "<p>Fernandes and Rashford among those to show they are up for relegation battle in win…",
-      "link": "https://www.theguardian.com/football/2026/dec/27/freedom-and-desire-pochettino-instills-new-belief-in-manchester-united-attack",
-      "image": "https://i.guim.co.uk/img/media/6ec8e60ece87375904366288616dfa5b27e99b5b/464_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6debf567623d5846700ac56d585a7242"
+      "headline": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "excerpt": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg"
     },
     {
       "id": "story-6",
       "league": "Premier League",
       "dot": "#9CC0F0",
-      "source": "Sky Sports",
+      "source": "BBC Sport",
       "time": "Dec 27",
-      "headline": "Pochettino says Rashford Man Utd exit 'not on the table'",
-      "excerpt": "Manchester United boss Mauricio Pochettino has insisted Marcus Rashford's departure is \"not on the table\"…",
-      "link": "https://www.skysports.com/football/news/12040/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
-      "image": null
+      "headline": "Should Arsenal's goal have been ruled out for handball?",
+      "excerpt": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "id": "story-7",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
       "time": "Dec 27",
-      "headline": "Chelsea star ordered by Xabi Alonso to apologise amid boos from fans",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4790895/chelsea-xabi-alonso-wesley-fofana-booed-fans/",
+      "headline": "Highlights: Greaves makes history with sensational win over Drayton",
+      "excerpt": "Beau Greaves became the first woman to reach the fourth round of the World Darts…",
+      "link": "https://www.skysports.com/watch/video/13627973/highlights-beau-greaves-makes-history-with-sensational-win-over-jack-drayton",
       "image": null
     },
     {
       "id": "story-8",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
       "time": "Dec 27",
-      "headline": "Wood: England have the edge over SA  - but it'll be a grandstand finish",
-      "excerpt": "Mark Wood says England have the edge over South Africa despite the hosts taking a…",
-      "link": "https://www.skysports.com/cricket/news/12040/13627913/mark-wood-believes-england-have-the-edge-over-south-africa-in-the-second-test-despite-hosts-taking-the-lead-on-day-two",
-      "image": null
+      "headline": "Dowman may prove answer to Arteta’s problems but Carragher’s canteen warning rings true | Ed Aarons",
+      "excerpt": "<p>Teenager could not take his chance against Crystal Palace with the champions needing to find…",
+      "link": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
+      "image": "https://i.guim.co.uk/img/media/5ca397bd1d6d656c23bfa820c7d66f6caf8858c4/248_0_4515_3613/master/4515.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=181baf5501131bc31eae7166c7ec8926"
     },
     {
       "id": "story-9",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "talkSPORT",
       "time": "Dec 27",
-      "headline": "Pochettino 'so happy' with win over Forest",
-      "excerpt": "Manchester United head coach Mauricio Pochettino says he is \"so happy\" after his side take…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cwr775eg352lo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1ca/live/d7740900-0228-11f2-857b-116d6e26972c.jpg"
+      "headline": "Beau Greaves makes PDC World Championship history as fairy tale run continues",
+      "excerpt": "",
+      "link": "https://talksport.com/darts/4791042/beau-greaves-pdc-world-championship-history/",
+      "image": null
     },
     {
       "id": "story-10",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 27",
-      "headline": "Set up 'not good enough' - Glasner takes blame for Man Utd defeat",
-      "excerpt": "Nottingham Forest head coach Oliver Glasner admits his side's set was \"not good enough\" during…",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cqg778zl7rg4o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01ce/live/6558df90-0227-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "id": "story-11",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
       "time": "Dec 27",
-      "headline": "Kim lands MONSTER 32-foot putt to deny McIlroy's Boston Common hole win",
-      "excerpt": "Motor City's Si Woo Kim lands a monster 32-foot birdie putt to level the hole…",
-      "link": "https://www.skysports.com/watch/video/13627921/tgl-si-woo-kim-lands-monster-32-foot-putt-to-deny-rory-mcilroys-boston-common-hole-win",
+      "headline": "History for Greaves! Beau savours 'mind-blowing' win to extend Ally Pally run",
+      "excerpt": "Beau Greaves admits it's \"mind-blowing\" to have created history at the World Darts Championship by…",
+      "link": "https://www.skysports.com/darts/news/12040/13627845/world-darts-championship-beau-greaves-continues-historic-run-and-becomes-first-woman-to-reach-fourth-round-at-alexandra-palace",
+      "image": null
+    },
+    {
+      "id": "story-11",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "Sky Sports",
+      "time": "Dec 27",
+      "headline": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
+      "excerpt": "Roy Keane accused Arsenal off \"slacking off\" and \"giving teams hope\" after throwing away their…",
+      "link": "https://www.skysports.com/football/news/12040/13627908/arsenal-accused-of-complacency-after-crystal-palace-draw-as-premier-league-lead-cut-to-four-points",
       "image": null
     },
     {
       "id": "story-12",
       "league": "Premier League",
       "dot": "#9CC0F0",
-      "source": "talkSPORT",
+      "source": "Sky Sports",
       "time": "Dec 27",
-      "headline": "Bruno Fernandes and Marcus Rashford create Man United history to lift club out of relegation zone",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4790866/manchester-united-beat-nottingham-forest-fernandes-rashford-history/",
+      "headline": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
+      "excerpt": "The top stories and transfer rumours from Monday's newspapers...",
+      "link": "https://www.skysports.com/football/news/12040/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
       "image": null
     },
     {
       "id": "story-13",
       "league": "Premier League",
       "dot": "#9CC0F0",
-      "source": "The Guardian",
+      "source": "BBC Sport",
       "time": "Dec 27",
-      "headline": "Manchester United off the bottom after Tielemans and Rashford floor Nottingham Forest",
-      "excerpt": "<p>Marcus Rashford’s first goal for Manchester United for more than two years came on 51…",
-      "link": "https://www.theguardian.com/football/2026/dec/27/manchester-united-nottingham-forest-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/ed74be8ec0f6ee3b797b76644642af93778a0dfe/568_160_2842_2274/master/2842.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=46eca14437297ed59cd3bcbe6eae92a2"
+      "headline": "Arsenal goal was handball - Frank",
+      "excerpt": "Crystal Palace head coach Thomas Frank says it was \"clear\" Arsenal's goal came after a…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61df/live/972021c0-023e-11f2-857b-116d6e26972c.jpg"
     },
     {
       "id": "story-14",
       "league": "Premier League",
       "dot": "#9CC0F0",
-      "source": "Sky Sports",
+      "source": "BBC Sport",
       "time": "Dec 27",
-      "headline": "Rashford to the rescue as Man Utd win to move out of drop zone",
-      "excerpt": "Marcus Rashford came to his boyhood club's aid to score in a precious 2-0 win…",
-      "link": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
-      "image": null
+      "headline": "Arteta unhappy with 'messy' Arsenal performance",
+      "excerpt": "Arsenal head coach Mikel Arteta says he is unhappy with the \"messy\" performance of his…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1dce/live/0a481230-023e-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "id": "story-15",
       "league": "Premier League",
       "dot": "#9CC0F0",
-      "source": "101 Great Goals",
+      "source": "BBC Sport",
       "time": "Dec 27",
-      "headline": "Manchester United 2-0 Nottingham Forest: Rashford ends Premier League goal drought as Red Devils climb out of relegation zone",
-      "excerpt": "Catch up with all the action from Manchester United vs Nottingham Forest in the Premier…",
-      "link": "https://www.101greatgoals.com/match-reports/manchester-united-2-0-nottingham-forest-report-result-goals/",
-      "image": null
+      "headline": "Disasi header earns Palace deserved draw against Arsenal",
+      "excerpt": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
       "id": "story-16",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 27",
+      "headline": "Rashford scores stunner as Man Utd beat Forest",
+      "excerpt": "Manchester United climb out of the relegation zone after picking up just their third win…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "story-17",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 27",
+      "headline": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+      "excerpt": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap…",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg"
+    },
+    {
+      "id": "story-18",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 27",
+      "headline": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "excerpt": "Joao Pedro marked his Chelsea return after two months out with a goal - did…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7775/live/92a883b0-023b-11f2-b462-6bbda1ac84cb.jpg"
+    },
+    {
+      "id": "story-19",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 27",
+      "headline": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
+      "excerpt": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg"
+    },
+    {
+      "id": "story-20",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -189,59 +233,15 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-17",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 27",
-      "headline": "Endrick drops January transfer hint amid Arsenal interest in Real Madrid star",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4790754/endrick-transfer-real-madrid-arsenal-ac-milan/",
-      "image": null
-    },
-    {
-      "id": "story-18",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 27",
-      "headline": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-      "excerpt": "Joao Pedro marked his Chelsea return after two months out with a goal.",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc1/live/fce56440-0214-11f2-bd56-651598cca0c5.jpg"
-    },
-    {
-      "id": "story-19",
-      "league": "Champions League",
-      "dot": "#F0C878",
-      "source": "101 Great Goals",
-      "time": "Dec 27",
-      "headline": "Al-Nassr 1-2 Al Wasl: Postecoglou&#8217;s men suffer shock defeat despite late consolation",
-      "excerpt": "Catch up with all the action from Al-Nassr vs Al-Wasl in the AFC Champions League.",
-      "link": "https://www.101greatgoals.com/match-reports/al-nassr-1-2-al-wasl-report-result-goals/",
-      "image": null
-    },
-    {
-      "id": "story-20",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "101 Great Goals",
-      "time": "Dec 27",
-      "headline": "Crystal Palace v Arsenal: Confirmed team news and line-ups from Selhurst Park",
-      "excerpt": "Catch up with all the team news ahead of Crystal Palace vs Arsenal in the…",
-      "link": "https://www.101greatgoals.com/football/premier-league/crystal-palace-v-arsenal-confirmed-team-news-line-ups/",
-      "image": null
-    },
-    {
       "id": "story-21",
       "league": "Premier League",
       "dot": "#9CC0F0",
-      "source": "101 Great Goals",
+      "source": "The Guardian",
       "time": "Dec 27",
-      "headline": "WATCH: Marcus Rashford scores stunning long-range strike as Manchester United double lead",
-      "excerpt": "Watch the opening goal between Manchester United and Nottingham Forest in the Premier League.",
-      "link": "https://www.101greatgoals.com/football/premier-league/watch-marcus-rashford-scores-stunning-long-range-strike-manchester-united/",
-      "image": null
+      "headline": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
+      "excerpt": "<p>It was easy to wonder where the goal was coming from, the spark to blow…",
+      "link": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
+      "image": "https://i.guim.co.uk/img/media/343a73efd690e599404acf7656c006f03cb50599/1242_487_3192_2555/master/3192.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5fec353d156a8030e57d7e372cb4ac3c"
     },
     {
       "id": "story-22",
@@ -249,24 +249,54 @@
       "dot": "#9CC0F0",
       "source": "talkSPORT",
       "time": "Dec 27",
-      "headline": "Unseen footage shows Dominik Szoboszlai scold Liverpool teammate for touching his hair",
+      "headline": "Premier League explain why Kai Havertz&#8217;s controversial goal stood as Arsenal drop more points",
       "excerpt": "",
-      "link": "https://talksport.com/football/4790675/liverpool-dominik-szoboszlai-hull-city-milos-kerkez/",
+      "link": "https://talksport.com/football/4790977/arsenal-crystal-palace-draw-kai-havertz-statement/",
       "image": null
     },
     {
       "id": "story-23",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
       "time": "Dec 27",
-      "headline": "South Africa apologise after Markram's bat hits England fan",
-      "excerpt": "South Africa have apologised to an England cricket fan who was accidentally struck by a…",
-      "link": "https://www.skysports.com/cricket/news/12040/13627900/south-africa-apologise-after-aiden-markrams-bat-hits-england-fan-at-centurion-following-dismissal-by-jofra-archer",
-      "image": null
+      "headline": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+      "excerpt": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8c2/live/e28a4700-0232-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
   "scoreboard": [
+    {
+      "id": "score-560704",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "time": "Dec 27",
+      "home": "Crystal Palace FC",
+      "away": "Arsenal FC",
+      "homeScore": 1,
+      "awayScore": 1
+    },
+    {
+      "id": "score-560703",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "time": "Dec 27",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "id": "score-560706",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "time": "Dec 27",
+      "home": "Coventry City FC",
+      "away": "Chelsea FC",
+      "homeScore": 1,
+      "awayScore": 3
+    },
     {
       "id": "score-560707",
       "league": "Premier League",
@@ -296,36 +326,6 @@
       "away": "Sunderland AFC",
       "homeScore": 0,
       "awayScore": 2
-    },
-    {
-      "id": "score-560708",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "time": "Dec 26",
-      "home": "Fulham FC",
-      "away": "Brighton & Hove Albion FC",
-      "homeScore": 0,
-      "awayScore": 4
-    },
-    {
-      "id": "score-560709",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "time": "Dec 26",
-      "home": "Tottenham Hotspur FC",
-      "away": "AFC Bournemouth",
-      "homeScore": 1,
-      "awayScore": 0
-    },
-    {
-      "id": "score-560711",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "time": "Dec 26",
-      "home": "Ipswich Town FC",
-      "away": "Brentford FC",
-      "homeScore": 0,
-      "awayScore": 0
     }
   ]
 }
