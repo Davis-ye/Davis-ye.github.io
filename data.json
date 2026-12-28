@@ -1,19 +1,41 @@
 {
-  "updatedAt": "2026-12-28T00:15:07.209Z",
+  "updatedAt": "2026-12-28T06:37:47.600Z",
   "hero": {
     "id": "story-0",
-    "league": "Premier League",
-    "dot": "#9CC0F0",
+    "league": "Football",
+    "dot": "#AFC4AC",
     "source": "BBC Sport",
-    "time": "Dec 27",
-    "headline": "Who has made Troy's Premier League team of the week?",
-    "excerpt": "After every round of Premier League matches this season, Troy Deeney gives us his team…",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&amp;at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png"
+    "time": "Dec 28",
+    "headline": "'Totally obsessed' Fabregas tipped for top as coach",
+    "excerpt": "Como's head of development tips Cesc Fabregas to rise to the very top of the…",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&amp;at_campaign=rss",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png"
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 28",
+      "headline": "Football Daily",
+      "excerpt": "It’s been a bleak midwinter. Matt Jones & Adam Clery join Rick & Lloyd for…",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pwc3dz?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwc3fc.jpg"
+    },
+    {
+      "id": "story-2",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 27",
+      "headline": "Who has made Troy's Premier League team of the week?",
+      "excerpt": "After every round of Premier League matches this season, Troy Deeney gives us his team…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png"
+    },
+    {
+      "id": "story-3",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "The Guardian",
@@ -24,7 +46,7 @@
       "image": "https://i.guim.co.uk/img/media/e8f984ebf609cc28b41a29206945b43f9133a575/0_0_4064_3253/master/4064.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c3a6abf5326cb847f2cbf8951c137234"
     },
     {
-      "id": "story-2",
+      "id": "story-4",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -35,7 +57,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-3",
+      "id": "story-5",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -46,7 +68,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "story-4",
+      "id": "story-6",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 27",
+      "headline": "Highlights: Littler wins battle of the showboaters!",
+      "excerpt": "Luke Littler showed his class as defending champion as he held off a strong challenge…",
+      "link": "https://www.skysports.com/watch/video/13627975/highlights-littler-wins-battle-of-the-showboaters-beats-scott-williams-4-2",
+      "image": null
+    },
+    {
+      "id": "story-7",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -57,7 +90,7 @@
       "image": null
     },
     {
-      "id": "story-5",
+      "id": "story-8",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -68,7 +101,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg"
     },
     {
-      "id": "story-6",
+      "id": "story-9",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -79,7 +112,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "story-7",
+      "id": "story-10",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -90,7 +123,7 @@
       "image": null
     },
     {
-      "id": "story-8",
+      "id": "story-11",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -101,7 +134,29 @@
       "image": "https://i.guim.co.uk/img/media/5ca397bd1d6d656c23bfa820c7d66f6caf8858c4/248_0_4515_3613/master/4515.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=181baf5501131bc31eae7166c7ec8926"
     },
     {
-      "id": "story-9",
+      "id": "story-12",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "The Guardian",
+      "time": "Dec 27",
+      "headline": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+      "excerpt": "<ul><li><p>‘We didn’t defend well enough and they scored’</p></li><li><p>Frank hits out over Havertz’s controversial opener</p></li></ul><p>Mikel Arteta…",
+      "link": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+      "image": "https://i.guim.co.uk/img/media/ea3e1c2068156da16c8c03d683722922bfdc4fd9/325_349_5094_4078/master/5094.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f1a380af91dad66ab643164b57fdf738"
+    },
+    {
+      "id": "story-13",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 27",
+      "headline": "Debutants Motor City upset McIlroy's Boston Common for first win",
+      "excerpt": "Highlights of the TGL match between the Boston Common Golf and Motor City Golf Club.",
+      "link": "https://www.skysports.com/watch/video/13627966/tgl-highlights-debutants-motor-city-upset-mcilroys-boston-common-for-first-win",
+      "image": null
+    },
+    {
+      "id": "story-14",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -112,7 +167,18 @@
       "image": null
     },
     {
-      "id": "story-10",
+      "id": "story-15",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 27",
+      "headline": "LA holds off Woods' Jupiter Links to take season opener win",
+      "excerpt": "Highlights of the TGL match between Jupiter Links GC and Los Angeles Golf Club.",
+      "link": "https://www.skysports.com/watch/video/13627961/tgl-highlights-la-holds-off-woods-jupiter-links-to-take-season-opener-win",
+      "image": null
+    },
+    {
+      "id": "story-16",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -123,7 +189,7 @@
       "image": null
     },
     {
-      "id": "story-11",
+      "id": "story-17",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -134,7 +200,7 @@
       "image": null
     },
     {
-      "id": "story-12",
+      "id": "story-18",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -145,7 +211,7 @@
       "image": null
     },
     {
-      "id": "story-13",
+      "id": "story-19",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -156,7 +222,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61df/live/972021c0-023e-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-14",
+      "id": "story-20",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -167,7 +233,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1dce/live/0a481230-023e-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "story-15",
+      "id": "story-21",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -178,7 +244,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "story-16",
+      "id": "story-22",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -189,7 +255,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/389e/live/0a895330-0239-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-17",
+      "id": "story-23",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -198,105 +264,9 @@
       "excerpt": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap…",
       "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&amp;at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "story-18",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 27",
-      "headline": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-      "excerpt": "Joao Pedro marked his Chelsea return after two months out with a goal - did…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7775/live/92a883b0-023b-11f2-b462-6bbda1ac84cb.jpg"
-    },
-    {
-      "id": "story-19",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 27",
-      "headline": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
-      "excerpt": "Nottingham Forest boss Oliver Glasner says he is to blame for Manchester United's goals in…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d904/live/261fa960-0238-11f2-83aa-1be806eb3ef7.jpg"
-    },
-    {
-      "id": "story-20",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 27",
-      "headline": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-      "excerpt": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d183/live/4975cf50-0230-11f2-857b-116d6e26972c.jpg"
-    },
-    {
-      "id": "story-21",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "The Guardian",
-      "time": "Dec 27",
-      "headline": "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
-      "excerpt": "<p>It was easy to wonder where the goal was coming from, the spark to blow…",
-      "link": "https://www.theguardian.com/football/2026/dec/27/crystal-palace-arsenal-premier-league-match-report",
-      "image": "https://i.guim.co.uk/img/media/343a73efd690e599404acf7656c006f03cb50599/1242_487_3192_2555/master/3192.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5fec353d156a8030e57d7e372cb4ac3c"
-    },
-    {
-      "id": "story-22",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "talkSPORT",
-      "time": "Dec 27",
-      "headline": "Premier League explain why Kai Havertz&#8217;s controversial goal stood as Arsenal drop more points",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4790977/arsenal-crystal-palace-draw-kai-havertz-statement/",
-      "image": null
-    },
-    {
-      "id": "story-23",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "BBC Sport",
-      "time": "Dec 27",
-      "headline": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-      "excerpt": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8c2/live/e28a4700-0232-11f2-83aa-1be806eb3ef7.jpg"
     }
   ],
   "scoreboard": [
-    {
-      "id": "score-560704",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "time": "Dec 27",
-      "home": "Crystal Palace FC",
-      "away": "Arsenal FC",
-      "homeScore": 1,
-      "awayScore": 1
-    },
-    {
-      "id": "score-560703",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "time": "Dec 27",
-      "home": "Manchester United FC",
-      "away": "Nottingham Forest FC",
-      "homeScore": 2,
-      "awayScore": 0
-    },
-    {
-      "id": "score-560706",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "time": "Dec 27",
-      "home": "Coventry City FC",
-      "away": "Chelsea FC",
-      "homeScore": 1,
-      "awayScore": 3
-    },
     {
       "id": "score-560707",
       "league": "Premier League",
@@ -326,6 +296,36 @@
       "away": "Sunderland AFC",
       "homeScore": 0,
       "awayScore": 2
+    },
+    {
+      "id": "score-560708",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "time": "Dec 26",
+      "home": "Fulham FC",
+      "away": "Brighton & Hove Albion FC",
+      "homeScore": 0,
+      "awayScore": 4
+    },
+    {
+      "id": "score-560709",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "time": "Dec 26",
+      "home": "Tottenham Hotspur FC",
+      "away": "AFC Bournemouth",
+      "homeScore": 1,
+      "awayScore": 0
+    },
+    {
+      "id": "score-560711",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "time": "Dec 26",
+      "home": "Ipswich Town FC",
+      "away": "Brentford FC",
+      "homeScore": 0,
+      "awayScore": 0
     }
   ]
 }
