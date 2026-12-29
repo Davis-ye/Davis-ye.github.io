@@ -1,19 +1,118 @@
 {
-  "updatedAt": "2026-12-29T01:04:59.554Z",
+  "updatedAt": "2026-12-29T08:08:57.522Z",
   "hero": {
     "id": "story-0",
     "league": "Football",
     "dot": "#AFC4AC",
-    "source": "Sky Sports",
-    "time": "Dec 28",
-    "headline": "Highlights: Gurney produces epic comeback to stun World No 2 Van Veen!",
-    "excerpt": "Highlights of Daryl Gurney's epic comeback against Gian van Veen in the third round of…",
-    "link": "https://www.skysports.com/watch/video/13628227/highlights-daryl-gurney-stuns-gian-van-veen-with-epic-comeback-at-world-championships",
+    "source": "talkSPORT",
+    "time": "Dec 29",
+    "headline": "South Africa vs England Second Test LIVE commentary: Day 4 delayed as Root and co face huge total to win series",
+    "excerpt": "",
+    "link": "https://talksport.com/sport/4780936/south-africa-england-second-test-commentary-scorecard-toss-teams/",
     "image": null
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 29",
+      "headline": "Rain delays start to day four as South Africa lead England by 385 LIVE!",
+      "excerpt": "",
+      "link": "https://www.skysports.com/cricket/live-blog/12040/13628240/south-africa-vs-england-second-test-day-four-live-latest-cricket-score-updates-video-and-analysis-as-joe-roots-side-play-at-centurion",
+      "image": null
+    },
+    {
+      "id": "story-2",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 29",
+      "headline": "The amateur goalkeepers with millions of online fans",
+      "excerpt": "In years gone by, most amateur players would play to a crowd of three men…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png"
+    },
+    {
+      "id": "story-3",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 29",
+      "headline": "Gibbs stars as Lions beat Giants to set up Bears showdown",
+      "excerpt": "Jahmyr Gibbs ran for 94 yards and scored two touchdowns as the Detroit Lions held…",
+      "link": "https://www.skysports.com/nfl/news/12040/13628245/nfl-jahmyr-gibbs-stars-as-detroit-lions-beat-new-york-giants-17-10-to-set-up-nfc-north-showdown-against-chicago-bears",
+      "image": null
+    },
+    {
+      "id": "story-4",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 29",
+      "headline": "Van Veen 'just didn't perform' in shock defeat to resilient Gurney",
+      "excerpt": "Mark Webster says Gian van Veen \"didn't perform\" and credit must be given to Daryl…",
+      "link": "https://www.skysports.com/darts/news/12040/13628096/world-darts-championship-mark-webster-says-gian-van-veen-just-didnt-perform-in-surprise-defeat-to-daryl-gurney",
+      "image": null
+    },
+    {
+      "id": "story-5",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "Sky Sports",
+      "time": "Dec 29",
+      "headline": "How to watch every midweek PL game on Sky Sports this week",
+      "excerpt": "The festive football continues with a full midweek round of Premier League fixtures on December…",
+      "link": "https://www.skysports.com/football/news/12040/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
+      "image": null
+    },
+    {
+      "id": "story-6",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Dec 29",
+      "headline": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+      "excerpt": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7565/live/354d9440-02cb-11f2-abcf-c1c05d62fe1b.jpg"
+    },
+    {
+      "id": "story-7",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 29",
+      "headline": "Who am I? Plus today's other quizzes",
+      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw8dd91qg11ro?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+    },
+    {
+      "id": "story-8",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Dec 29",
+      "headline": "The Welshman trying to improve world's second-worst team",
+      "excerpt": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg"
+    },
+    {
+      "id": "story-9",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "Sky Sports",
+      "time": "Dec 28",
+      "headline": "Highlights: Gurney produces epic comeback to stun World No 2 Van Veen!",
+      "excerpt": "Highlights of Daryl Gurney's epic comeback against Gian van Veen in the third round of…",
+      "link": "https://www.skysports.com/watch/video/13628227/highlights-daryl-gurney-stuns-gian-van-veen-with-epic-comeback-at-world-championships",
+      "image": null
+    },
+    {
+      "id": "story-10",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -24,7 +123,7 @@
       "image": null
     },
     {
-      "id": "story-2",
+      "id": "story-11",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -35,7 +134,7 @@
       "image": "https://i.guim.co.uk/img/media/d62b876faee0b88a406dcf71a2f3688aae341d4f/698_0_4798_3840/master/4798.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=179a0684a4f9a47aa0cda78eca83982d"
     },
     {
-      "id": "story-3",
+      "id": "story-12",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -46,7 +145,7 @@
       "image": null
     },
     {
-      "id": "story-4",
+      "id": "story-13",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "talkSPORT",
@@ -57,7 +156,7 @@
       "image": null
     },
     {
-      "id": "story-5",
+      "id": "story-14",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -68,7 +167,7 @@
       "image": null
     },
     {
-      "id": "story-6",
+      "id": "story-15",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -79,7 +178,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-16",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -90,7 +189,7 @@
       "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwgdss.jpg"
     },
     {
-      "id": "story-8",
+      "id": "story-17",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "talkSPORT",
@@ -101,7 +200,7 @@
       "image": null
     },
     {
-      "id": "story-9",
+      "id": "story-18",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "The Guardian",
@@ -112,7 +211,7 @@
       "image": "https://i.guim.co.uk/img/media/b9fb1dccf84139523f22a983d180ac7a021176a0/647_187_3353_2683/master/3353.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b7e043af0d061b715a601a8adf5e1b70"
     },
     {
-      "id": "story-10",
+      "id": "story-19",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -123,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-11",
+      "id": "story-20",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "talkSPORT",
@@ -134,7 +233,7 @@
       "image": null
     },
     {
-      "id": "story-12",
+      "id": "story-21",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -145,7 +244,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22dd/live/d9f36730-02f4-11f2-b972-61ff98af3d16.png"
     },
     {
-      "id": "story-13",
+      "id": "story-22",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "101 Great Goals",
@@ -156,7 +255,7 @@
       "image": null
     },
     {
-      "id": "story-14",
+      "id": "story-23",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -165,105 +264,6 @@
       "excerpt": "Everton's absent owners are at the heart of the club's latest crisis - but manager…",
       "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&amp;at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5338/live/0ee6d650-02fc-11f2-996e-cb8d17a9da07.jpg"
-    },
-    {
-      "id": "story-15",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "BBC Sport",
-      "time": "Dec 28",
-      "headline": "EFL preview: Goodbye or good riddance to 2026?",
-      "excerpt": "BBC Sport highlights five things to look out for in the last English Football League…",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&amp;at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ec8/live/c7fa6ea0-02d3-11f2-b462-6bbda1ac84cb.png"
-    },
-    {
-      "id": "story-16",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "101 Great Goals",
-      "time": "Dec 28",
-      "headline": "Barcelona defender&#8217;s agent rules out move amid Man United and Liverpool interest",
-      "excerpt": "The left-back has struggled for minutes at Camp Nou.",
-      "link": "https://www.101greatgoals.com/football/la-liga/barcelona-defenders-agent-rules-out-move-amid-man-united-and-liverpool-interest/",
-      "image": null
-    },
-    {
-      "id": "story-17",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 28",
-      "headline": "Cristiano Ronaldo makes bold Ballon d&#8217;Or claim as he closes in on 1,000-goal record",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4791651/cristiano-ronaldo-ballon-dor-career-goals/",
-      "image": null
-    },
-    {
-      "id": "story-18",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "101 Great Goals",
-      "time": "Dec 28",
-      "headline": "Marmoush set for Tottenham return following De Zerbi criticism",
-      "excerpt": "Marmoush has struggled to make an impact at Spurs.",
-      "link": "https://www.101greatgoals.com/football/premier-league/marmoush-set-for-tottenham-return-following-de-zerbi-criticism/",
-      "image": null
-    },
-    {
-      "id": "story-19",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 28",
-      "headline": "Humphries too superstitious to change darts during Worlds",
-      "excerpt": "",
-      "link": "https://www.skysports.com/darts/live-blog/12040/13627284/world-darts-championship-live-latest-scores-highlights-as-luke-humphries-gary-anderson-archie-self-feature-at-alexandra-palace",
-      "image": null
-    },
-    {
-      "id": "story-20",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "Sky Sports",
-      "time": "Dec 28",
-      "headline": "Athers: Root and Fleming's tactics 'under scrutiny' for first time",
-      "excerpt": "Michael Atherton has suggested England's tactics are \"under scrutiny\" for the first time under the…",
-      "link": "https://www.skysports.com/cricket/news/12040/13628059/michael-atherton-says-joe-root-and-stephen-flemings-tactics-are-under-scrutiny-as-england-face-defeat-in-second-test-against-south-africa",
-      "image": null
-    },
-    {
-      "id": "story-21",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "talkSPORT",
-      "time": "Dec 28",
-      "headline": "EFL club issues statement after away supporter gets drum confiscated in viral footage",
-      "excerpt": "",
-      "link": "https://talksport.com/football/4791598/efl-league-two-barnet-colchester-drum-fans/",
-      "image": null
-    },
-    {
-      "id": "story-22",
-      "league": "Football",
-      "dot": "#AFC4AC",
-      "source": "The Guardian",
-      "time": "Dec 28",
-      "headline": "In the US, the 2026 World Cup already feels like little more than a moment in time | Alexander Abnos",
-      "excerpt": "<p>I treasure the memories and mementos (even the dead grass), and I have to believe…",
-      "link": "https://www.theguardian.com/football/2026/dec/28/in-the-us-the-2026-world-cup-already-feels-like-little-more-than-a-moment-in-time",
-      "image": "https://i.guim.co.uk/img/media/13f345546cb61325fe0ad9f4fb905950a45540c8/1443_1361_4238_3392/master/4238.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2578edf2dea6cd5eda70563a42376b60"
-    },
-    {
-      "id": "story-23",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Dec 28",
-      "headline": "PL Predictions: How will your team fare this midweek?",
-      "excerpt": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across…",
-      "link": "https://www.skysports.com/football/news/12040/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
-      "image": null
     }
   ],
   "scoreboard": [
