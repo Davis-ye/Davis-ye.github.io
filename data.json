@@ -1,19 +1,52 @@
 {
-  "updatedAt": "2027-01-02T00:56:32.107Z",
+  "updatedAt": "2027-01-02T07:25:01.060Z",
   "hero": {
     "id": "story-0",
-    "league": "Premier League",
-    "dot": "#9CC0F0",
-    "source": "BBC Sport",
-    "time": "Jan 1",
-    "headline": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-    "excerpt": "Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting…",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&amp;at_campaign=rss",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg"
+    "league": "Football",
+    "dot": "#AFC4AC",
+    "source": "Sky Sports",
+    "time": "Jan 2",
+    "headline": "Littler eyes 'revenge' over Humphries in semi-final showdown",
+    "excerpt": "Luke Littler wants \"revenge\" over Luke Humphries when the pair meet in Saturday's semi-finals at…",
+    "link": "https://www.skysports.com/darts/news/12040/13629114/luke-littler-eyes-revenge-over-luke-humphries-in-world-darts-championship-semi-final-showdown",
+    "image": null
   },
   "topStories": [
     {
       "id": "story-1",
+      "league": "Football",
+      "dot": "#AFC4AC",
+      "source": "BBC Sport",
+      "time": "Jan 2",
+      "headline": "Who am I? Plus today's other quizzes",
+      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq788x075nzjo?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png"
+    },
+    {
+      "id": "story-2",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Jan 2",
+      "headline": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "excerpt": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg"
+    },
+    {
+      "id": "story-3",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "source": "BBC Sport",
+      "time": "Jan 1",
+      "headline": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "excerpt": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting…",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&amp;at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg"
+    },
+    {
+      "id": "story-4",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -24,7 +57,7 @@
       "image": "https://i.guim.co.uk/img/media/16fd7bd8ea71041ef883e6cafc6555fd02501d72/381_0_3232_2586/master/3232.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8a7f5417413717a807f0a8487660bd76"
     },
     {
-      "id": "story-2",
+      "id": "story-5",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -35,18 +68,18 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg"
     },
     {
-      "id": "story-3",
+      "id": "story-6",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
       "time": "Jan 1",
       "headline": "Littler reveals doubts over Premier League Darts participation",
-      "excerpt": "Luke Littler has admitted he is considering joining Gerwyn Price in pulling out of competing…",
+      "excerpt": "Luke Littler is considering joining Gerwyn Price in pulling out of competing in this year's…",
       "link": "https://www.skysports.com/darts/news/12040/13629252/luke-littler-reveals-doubts-over-premier-league-darts-2027-participation-after-reaching-world-championship-semi-finals",
       "image": null
     },
     {
-      "id": "story-4",
+      "id": "story-7",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -57,7 +90,7 @@
       "image": null
     },
     {
-      "id": "story-5",
+      "id": "story-8",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -68,7 +101,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg"
     },
     {
-      "id": "story-6",
+      "id": "story-9",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -79,7 +112,7 @@
       "image": null
     },
     {
-      "id": "story-7",
+      "id": "story-10",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "101 Great Goals",
@@ -90,7 +123,7 @@
       "image": "https://www.101greatgoals.com/wp-content/uploads/2026/12/2YTMB8E-1-min-2.jpg"
     },
     {
-      "id": "story-8",
+      "id": "story-11",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -101,7 +134,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4841/live/3f9ef790-0636-11f2-857b-116d6e26972c.jpg"
     },
     {
-      "id": "story-9",
+      "id": "story-12",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -112,7 +145,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbc/live/1a5702d0-0635-11f2-83aa-1be806eb3ef7.jpg"
     },
     {
-      "id": "story-10",
+      "id": "story-13",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "BBC Sport",
@@ -123,7 +156,7 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg"
     },
     {
-      "id": "story-11",
+      "id": "story-14",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "talkSPORT",
@@ -134,7 +167,7 @@
       "image": null
     },
     {
-      "id": "story-12",
+      "id": "story-15",
       "league": "La Liga",
       "dot": "#E3B4F5",
       "source": "101 Great Goals",
@@ -145,7 +178,7 @@
       "image": "https://www.101greatgoals.com/wp-content/uploads/2026/12/3G9W3YY-3.jpg"
     },
     {
-      "id": "story-13",
+      "id": "story-16",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "talkSPORT",
@@ -156,7 +189,7 @@
       "image": null
     },
     {
-      "id": "story-14",
+      "id": "story-17",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "The Guardian",
@@ -167,7 +200,7 @@
       "image": "https://i.guim.co.uk/img/media/9446096e9212b2e4be0d5cef8f5cb7f47ad6b406/1025_86_4265_3412/master/4265.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cd98e9911c60e3a84616b9a980beaaaf"
     },
     {
-      "id": "story-15",
+      "id": "story-18",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -178,7 +211,7 @@
       "image": null
     },
     {
-      "id": "story-16",
+      "id": "story-19",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -189,7 +222,7 @@
       "image": null
     },
     {
-      "id": "story-17",
+      "id": "story-20",
       "league": "Football",
       "dot": "#AFC4AC",
       "source": "Sky Sports",
@@ -200,7 +233,7 @@
       "image": null
     },
     {
-      "id": "story-18",
+      "id": "story-21",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "talkSPORT",
@@ -211,7 +244,7 @@
       "image": null
     },
     {
-      "id": "story-19",
+      "id": "story-22",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -222,7 +255,7 @@
       "image": null
     },
     {
-      "id": "story-20",
+      "id": "story-23",
       "league": "Premier League",
       "dot": "#9CC0F0",
       "source": "Sky Sports",
@@ -231,40 +264,18 @@
       "excerpt": "The top stories and transfer rumours from Saturday's newspapers...",
       "link": "https://www.skysports.com/football/news/12040/13629206/man-utd-open-talks-with-paris-fc-to-sign-defender-mohamed-sylla-with-psg-also-interested-paper-talk",
       "image": null
-    },
-    {
-      "id": "story-21",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "101 Great Goals",
-      "time": "Jan 1",
-      "headline": "Leeds 3-1 Everton: Report, result, goals as &#8216;magnificent&#8217; hosts go fourth in Premier League",
-      "excerpt": "Leeds beat Everton for their ninth Premier League win this season",
-      "link": "https://www.101greatgoals.com/football/premier-league/leeds-everton-report-result-goals/",
-      "image": null
-    },
-    {
-      "id": "story-22",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Jan 1",
-      "headline": "Leeds dominate Everton as Calvert-Lewin haunts former side",
-      "excerpt": "FREE TO WATCH: Highlights from the Premier League match between Leeds and Everton.",
-      "link": "https://www.skysports.com/watch/video/13629236/leeds-united-3-1-everton-premier-league-highlights",
-      "image": null
-    },
-    {
-      "id": "story-23",
-      "league": "Premier League",
-      "dot": "#9CC0F0",
-      "source": "Sky Sports",
-      "time": "Jan 1",
-      "headline": "Calvert-Lewin shines as Leeds beat Everton on poor night for Pickford",
-      "excerpt": "Dominic Calvert-Lewin shone against his former club as Leeds comfortably beat Everton 3-1 on a…",
-      "link": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
-      "image": null
     }
   ],
-  "scoreboard": []
+  "scoreboard": [
+    {
+      "id": "score-560724",
+      "league": "Premier League",
+      "dot": "#9CC0F0",
+      "time": "Jan 1",
+      "home": "Leeds United FC",
+      "away": "Everton FC",
+      "homeScore": 3,
+      "awayScore": 1
+    }
+  ]
 }
